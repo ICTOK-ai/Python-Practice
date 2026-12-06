@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Grade 12 · Chapter 3 · Program 2</p>
+<p class="label">Experiment 72 · Grade 12</p>
 <h1>Encapsulation with a private variable</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 36</span></p>
 <p class="task">Keep data private with a double underscore (__) and change it only through methods.</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 <p class="try"><b>Try this:</b> Remove the # from the last line to see the error when you try to reach the private variable directly.</p>
-<nav class="pager"><a href="../../../g12/ch03/p01/">&larr; Previous</a><a href="../../../g12/ch03/">All programs in this chapter</a><a href="../../../g12/ch04/p07/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g12/ch03/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p07/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "class Wallet:\n    def __init__(self, money):\n        self.__money = money          # private variable\n\n    def add(self, amount):\n        self.__money += amount\n\n    def spend(self, amount):\n        if amount <= self.__money:\n            self.__money -= amount\n        else:\n            print(\"Not enough money\")\n\n    def get_money(self):\n        return self.__money\n\nmy_wallet = Wallet(500)\nmy_wallet.add(200)\nmy_wallet.spend(150)\nmy_wallet.spend(1000)\nprint(\"Money left:\", my_wallet.get_money())\n# print(my_wallet.__money)    # error: private variable\n"; const PAGE_KEY = "g12/ch03/p02/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

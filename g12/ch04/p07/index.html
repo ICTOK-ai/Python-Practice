@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Grade 12 · Chapter 4 · Program 7</p>
+<p class="label">Experiment 73 · Grade 12</p>
 <h1>SQLite: create a table, insert and show records</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 54</span></p>
 <p class="task">Connect to an SQLite database, create a table, insert records, then read them back with SELECT and fetchall().</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch03/p02/">&larr; Previous</a><a href="../../../g12/ch04/">All programs in this chapter</a><a href="../../../g12/ch04/p08/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g12/ch03/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p12/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\n\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS students\n                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Hassan', 78)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Talha', 66)\")\nconnection.commit()\n\ncursor.execute(\"SELECT * FROM students\")\nrows = cursor.fetchall()\nfor row in rows:\n    print(row)\n\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p07/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

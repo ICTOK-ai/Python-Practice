@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Grade 12 · Chapter 4 · Program 9</p>
+<p class="label">Experiment 76 · Grade 12</p>
 <h1>SQL CRUD: Create, Read, Update, Delete</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 55</span></p>
 <p class="task">Run all four CRUD commands (INSERT, SELECT, UPDATE, DELETE) from Python.</p>
@@ -32,8 +32,8 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch04/p08/">&larr; Previous</a><a href="../../../g12/ch04/">All programs in this chapter</a><a href="../../../g12/ch04/p12/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"CREATE TABLE IF NOT EXISTS teachers (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)\")\n\n# Create\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')\")\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (2, 'Kamran', 'Computer')\")\n# Read\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After insert:\", cursor.fetchall())\n# Update\ncursor.execute(\"UPDATE teachers SET subject = 'Mathematics' WHERE id = 1\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After update:\", cursor.fetchall())\n# Delete\ncursor.execute(\"DELETE FROM teachers WHERE id = 2\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After delete:\", cursor.fetchall())\n\nconnection.commit()\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p09/";</script>
+<nav class="pager"><a href="../../../g12/ch04/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><span></span></nav>
+<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS teachers\")    # start with a fresh table every run\ncursor.execute(\"CREATE TABLE IF NOT EXISTS teachers (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)\")\n\n# Create\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')\")\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (2, 'Kamran', 'Computer')\")\n# Read\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After insert:\", cursor.fetchall())\n# Update\ncursor.execute(\"UPDATE teachers SET subject = 'Mathematics' WHERE id = 1\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After update:\", cursor.fetchall())\n# Delete\ncursor.execute(\"DELETE FROM teachers WHERE id = 2\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After delete:\", cursor.fetchall())\n\nconnection.commit()\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p09/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

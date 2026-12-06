@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Grade 12 · Chapter 4 · Program 8</p>
+<p class="label">Experiment 75 · Grade 12</p>
 <h1>SQLite: delete a record</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 56</span></p>
 <p class="task">Delete one record with DELETE ... WHERE, then show the table again.</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch04/p07/">&larr; Previous</a><a href="../../../g12/ch04/">All programs in this chapter</a><a href="../../../g12/ch04/p09/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g12/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p09/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS students\n                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Hassan', 78)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)\")\nconnection.commit()\n\n# Delete the student with id 1\ncursor.execute(\"DELETE FROM students WHERE id = 1\")\nconnection.commit()\nprint(\"Record deleted\")\n\ncursor.execute(\"SELECT * FROM students\")\nprint(cursor.fetchall())\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p08/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

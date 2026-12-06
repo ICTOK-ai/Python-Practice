@@ -56,9 +56,19 @@ def parse(path):
     for pr in programs:
         pr["code"] = "\n".join(pr["code"]).rstrip() + "\n"
         pr["path"] = f'{pr["grade"]}/{pr["ch"]}/{pr["p"]}/'
-        pr["label"] = f'{GRADES[pr["grade"]]} · Chapter {int(pr["ch"][2:])} · Program {int(pr["p"][1:])}'
+        pr["label"] = None
         for k in ("title", "page", "type", "task"):
             assert pr.get(k), f"{pr['path']} has no {k}"
+    exp = {}
+    with open(os.path.join(ROOT, "tools", "experiments.txt")) as f:
+        for line in f:
+            if line.strip():
+                n, pid = line.split()
+                exp[pid.strip("/") + "/"] = int(n)
+    for pr in programs:
+        assert pr["path"] in exp, f"{pr['path']} has no experiment number in experiments.txt"
+        pr["exp"] = exp[pr["path"]]
+    programs.sort(key=lambda pr: pr["exp"])
     paths = [p["path"] for p in programs]
     assert len(paths) == len(set(paths)), "duplicate program ids"
     return programs
@@ -99,14 +109,14 @@ def program_page(pr, prev, nxt):
     tryit = f'<p class="try"><b>Try this:</b> {esc(pr["try"])}</p>' if pr.get("try") else ""
     nav = []
     nav.append(f'<a href="{base}{prev["path"]}">&larr; Previous</a>' if prev else "<span></span>")
-    nav.append(f'<a href="{base}{pr["grade"]}/{pr["ch"]}/">All programs in this chapter</a>')
+    nav.append(f'<a href="{base}index.html">All experiments</a>')
     nav.append(f'<a href="{base}{nxt["path"]}">Next &rarr;</a>' if nxt else "<span></span>")
     code_json = json.dumps(pr["code"]).replace("</", "<\\/")
     uses_input = "input(" in pr["code"]
     input_hint = ('<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>'
                   if uses_input else "")
     body = f"""<nav class="crumbs"><a href="{base}index.html">Home</a> › <a href="{base}{pr['grade']}/{pr['ch']}/">{GRADES[pr['grade']]}, Ch {int(pr['ch'][2:])}: {esc(ch_name)}</a></nav>
-<p class="label">{esc(pr['label'])}</p>
+<p class="label">Experiment {pr['exp']} · {GRADES[pr['grade']]}</p>
 <h1>{esc(pr['title'])}</h1>
 <p class="tags"><span class="tag">{esc(pr['type'])}</span><span class="tag book">See {GRADES[pr['grade']]} textbook, p. {esc(pr['page'])}</span></p>
 <p class="task">{esc(pr['task'])}</p>
@@ -135,8 +145,15 @@ def program_page(pr, prev, nxt):
 def chapter_list(progs, base):
     items = []
     for pr in progs:
-        items.append(f'<li><span class="num">{int(pr["p"][1:])}</span><a href="{base}{pr["path"]}">{esc(pr["title"])}</a>'
-                     f' <span class="small">{esc(pr["type"])} · p. {esc(pr["page"])}</span></li>')
+        items.append(f'<li><a href="{base}{pr["path"]}">{esc(pr["title"])}</a>'
+                     f' <span class="small">Experiment {pr["exp"]} · textbook p. {esc(pr["page"])}</span></li>')
+    return '<ol class="plist">' + "\n".join(items) + "</ol>"
+
+
+def experiment_list(progs, base):
+    items = []
+    for pr in progs:
+        items.append(f'<li><span class="num">{pr["exp"]}</span><a href="{base}{pr["path"]}">{esc(pr["title"])}</a></li>')
     return '<ol class="plist">' + "\n".join(items) + "</ol>"
 
 
@@ -152,33 +169,33 @@ def build(programs):
         with open(out, "w", encoding="utf-8") as f:
             f.write(program_page(pr, prev, nxt))
 
-    # chapter pages and home page
+    # home page (experiment order), chapter pages and grade pages
     home = [f'<h1>{esc(SITE_NAME)}</h1><p class="lead">{esc(SITE_TAGLINE)}</p>',
-            '<p>Pick a program, change the code and press <b>Run</b>. Python runs inside your browser, '
+            '<p>Pick an experiment, change the code and press <b>Run</b>. Python runs inside your browser, '
             'so it works on phones too. The first run needs internet to load Python (about 10 MB, then it is saved by the browser).</p>']
+    chapters_html = []
     for g, gname in GRADES.items():
-        home.append(f'<h2>{gname}</h2>')
+        gprogs = [p for p in programs if p["grade"] == g]
+        home.append(f'<h2>{gname}</h2>' + experiment_list(gprogs, ""))
         for (gg, ch), cname in CHAPTERS.items():
             if gg != g:
                 continue
-            progs = [p for p in programs if p["grade"] == g and p["ch"] == ch]
+            progs = sorted([p for p in gprogs if p["ch"] == ch], key=lambda p: p["p"])
             if not progs:
                 continue
-            home.append(f'<details class="chapter"><summary>Chapter {int(ch[2:])}: {esc(cname)} '
-                        f'<span class="small">({len(progs)} program{"s" if len(progs) != 1 else ""})</span></summary>'
-                        f'{chapter_list(progs, "")}</details>')
+            chapters_html.append(f'<details class="chapter"><summary>{gname}, Chapter {int(ch[2:])}: {esc(cname)} '
+                                 f'<span class="small">({len(progs)} program{"s" if len(progs) != 1 else ""})</span></summary>'
+                                 f'{chapter_list(progs, "")}</details>')
             body = (f'<nav class="crumbs"><a href="../../index.html">Home</a></nav>'
                     f'<p class="label">{gname}</p><h1>Chapter {int(ch[2:])}: {esc(cname)}</h1>'
                     f'{chapter_list(progs, "../../")}')
             with open(os.path.join(ROOT, g, ch, "index.html"), "w", encoding="utf-8") as f:
                 f.write(page(f"{gname} Chapter {int(ch[2:])}: {cname} | {SITE_NAME}", body, 2))
-        # grade page redirects to home section
         with open(os.path.join(ROOT, g, "index.html"), "w", encoding="utf-8") as f:
             f.write(page(f"{gname} | {SITE_NAME}",
-                         f'<h1>{gname}</h1>' + "".join(
-                             f'<h2>Chapter {int(ch[2:])}: {esc(cn)}</h2>' + chapter_list(
-                                 [p for p in programs if p["grade"] == g and p["ch"] == ch], "../")
-                             for (gg, ch), cn in CHAPTERS.items() if gg == g), 1))
+                         f'<nav class="crumbs"><a href="../index.html">Home</a></nav><h1>{gname}</h1>'
+                         + experiment_list(gprogs, "../"), 1))
+    home.append('<h2>Browse by textbook chapter</h2>' + "".join(chapters_html))
     home.append('<p class="small">Programs are written for practice and follow the topics of the Punjab Computer Science textbooks. '
                 'Topics removed by the 2026-27 smart syllabus (ALP) are not included. Page numbers point to the textbook.</p>')
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
