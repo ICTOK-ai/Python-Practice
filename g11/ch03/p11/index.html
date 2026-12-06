@@ -33,7 +33,7 @@
 <pre id="output" class="output" aria-live="polite"></pre>
 
 <nav class="pager"><a href="../../../g11/ch03/p09/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p06/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "numbers = [4, 9, 15, 22, 31, 40, 56, 63]\ntarget = 56\nlow = 0\nhigh = len(numbers) - 1\nwhile low <= high:\n    mid = (low + high) // 2\n    print(\"Checking middle item\", numbers[mid])\n    if numbers[mid] == target:\n        print(target, \"found at index\", mid)\n        break\n    elif numbers[mid] < target:\n        low = mid + 1\n    else:\n        high = mid - 1\nelse:\n    print(target, \"not found\")\n"; const PAGE_KEY = "g11/ch03/p11/";</script>
+<script>const ORIGINAL_CODE = "# Binary search in a sorted list\nnumbers = [21, 34, 43, 57, 66, 78]\ntarget = 78\nlow = 0\nhigh = len(numbers) - 1\nfound = False\nwhile low <= high:\n    mid = (low + high) // 2\n    print(\"Checking middle item\", numbers[mid])\n    if numbers[mid] == target:\n        print(target, \"found at index\", mid)\n        found = True\n        break\n    elif numbers[mid] < target:\n        low = mid + 1      # search the right half\n    else:\n        high = mid - 1     # search the left half\nif not found:\n    print(target, \"is not in the list\")\n"; const PAGE_KEY = "g11/ch03/p11/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

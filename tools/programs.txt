@@ -655,11 +655,14 @@ page: 44
 type: Algorithm in Python
 task: Find the greatest common divisor (GCD) of two numbers. Keep replacing (a, b) with (b, a mod b) until b is 0.
 code:
+# Find the GCD of two numbers (Euclidean algorithm)
 a = 48
 b = 36
 print("Finding GCD of", a, "and", b)
 while b != 0:
-    a, b = b, a % b
+    remainder = a % b      # divide a by b and keep the remainder
+    a = b                  # b becomes the new a
+    b = remainder          # the remainder becomes the new b
     print("a =", a, " b =", b)
 print("GCD is", a)
 
@@ -667,31 +670,35 @@ print("GCD is", a)
 title: Merge sort
 page: 49
 type: Algorithm in Python
-task: Divide and conquer: split the list into halves until each part has one item, then merge the parts back in order.
+task: Divide and conquer: split the list into two halves, sort each half, then merge the halves back in order.
 code:
-def merge_sort(items):
-    if len(items) <= 1:
-        return items
-    middle = len(items) // 2
-    left = merge_sort(items[:middle])
-    right = merge_sort(items[middle:])
-    # Merge the two sorted halves
-    result = []
-    i = 0
-    j = 0
-    while i < len(left) and j < len(right):
-        if left[i] <= right[j]:
-            result.append(left[i])
-            i += 1
-        else:
-            result.append(right[j])
-            j += 1
-    result = result + left[i:] + right[j:]
-    print("Merged", left, "and", right, "->", result)
-    return result
+# Merge sort: divide the list, sort the halves, then merge them
+numbers = [14, 7, 3, 12]
+print("List:", numbers)
 
-numbers = [38, 27, 43, 3, 9, 82]
-print("Sorted:", merge_sort(numbers))
+# Step 1: Divide the list into two halves
+left = numbers[0:2]
+right = numbers[2:4]
+print("Left half:", left, " Right half:", right)
+
+# Step 2: Sort each half (swap the two items if needed)
+if left[0] > left[1]:
+    left = [left[1], left[0]]
+if right[0] > right[1]:
+    right = [right[1], right[0]]
+print("Sorted halves:", left, right)
+
+# Step 3: Merge, always taking the smaller front item
+result = []
+while len(left) > 0 and len(right) > 0:
+    if left[0] <= right[0]:
+        item = left.pop(0)
+    else:
+        item = right.pop(0)
+    result.append(item)
+    print("Take", item, "->", result)
+result = result + left + right     # add the items that are left
+print("Sorted list:", result)
 
 @@ g11 ch03 p06
 title: Greedy algorithm: coin change
@@ -782,22 +789,25 @@ page: 52
 type: Algorithm in Python
 task: In a sorted list, check the middle item, then search only the left or right half. Repeat until found.
 code:
-numbers = [4, 9, 15, 22, 31, 40, 56, 63]
-target = 56
+# Binary search in a sorted list
+numbers = [21, 34, 43, 57, 66, 78]
+target = 78
 low = 0
 high = len(numbers) - 1
+found = False
 while low <= high:
     mid = (low + high) // 2
     print("Checking middle item", numbers[mid])
     if numbers[mid] == target:
         print(target, "found at index", mid)
+        found = True
         break
     elif numbers[mid] < target:
-        low = mid + 1
+        low = mid + 1      # search the right half
     else:
-        high = mid - 1
-else:
-    print(target, "not found")
+        high = mid - 1     # search the left half
+if not found:
+    print(target, "is not in the list")
 
 @@ g11 ch03 p12
 title: Breadth-first search (BFS)
@@ -805,21 +815,17 @@ page: 52
 type: Algorithm in Python
 task: Visit a tree level by level, using a queue.
 code:
-# Each node and its children
-tree = {
-    "A": ["B", "C"],
-    "B": ["D", "E"],
-    "C": ["F", "G"],
-    "D": [], "E": [], "F": [], "G": []
-}
-queue = ["A"]
-order = []
-while queue:
-    node = queue.pop(0)        # take from the front
-    order.append(node)
-    for child in tree[node]:
-        queue.append(child)    # add to the back
-print("BFS order:", order)
+# Breadth-first search (BFS) using a queue
+# children[0] holds the children of node 0, children[1] of node 1, and so on
+children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
+queue = [0]                    # start from the root node 0
+visited = []
+while len(queue) > 0:
+    node = queue.pop(0)        # take the node at the front
+    visited.append(node)
+    print("Visit", node)
+    queue = queue + children[node]     # add its children at the back
+print("BFS order:", visited)
 
 @@ g11 ch03 p13
 title: Depth-first search (DFS)
@@ -827,21 +833,17 @@ page: 53
 type: Algorithm in Python
 task: Go as deep as possible down one branch before going back, using a stack.
 code:
-tree = {
-    "A": ["B", "C"],
-    "B": ["D", "E"],
-    "C": ["F", "G"],
-    "D": [], "E": [], "F": [], "G": []
-}
-stack = ["A"]
-order = []
-while stack:
-    node = stack.pop()          # take from the top
-    order.append(node)
-    # push children in reverse so the left child comes out first
-    for child in reversed(tree[node]):
-        stack.append(child)
-print("DFS order:", order)
+# Depth-first search (DFS) using a stack
+# children[0] holds the children of node 0, children[1] of node 1, and so on
+children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
+stack = [0]                    # start from the root node 0
+visited = []
+while len(stack) > 0:
+    node = stack.pop(0)        # take the node on top (front of the list)
+    visited.append(node)
+    print("Visit", node)
+    stack = children[node] + stack     # put its children on top
+print("DFS order:", visited)
 
 @@ g11 ch04 p01
 title: List: create and print

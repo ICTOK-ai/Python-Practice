@@ -33,7 +33,7 @@
 <pre id="output" class="output" aria-live="polite"></pre>
 
 <nav class="pager"><a href="../../../g11/ch03/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p05/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "tree = {\n    \"A\": [\"B\", \"C\"],\n    \"B\": [\"D\", \"E\"],\n    \"C\": [\"F\", \"G\"],\n    \"D\": [], \"E\": [], \"F\": [], \"G\": []\n}\nstack = [\"A\"]\norder = []\nwhile stack:\n    node = stack.pop()          # take from the top\n    order.append(node)\n    # push children in reverse so the left child comes out first\n    for child in reversed(tree[node]):\n        stack.append(child)\nprint(\"DFS order:\", order)\n"; const PAGE_KEY = "g11/ch03/p13/";</script>
+<script>const ORIGINAL_CODE = "# Depth-first search (DFS) using a stack\n# children[0] holds the children of node 0, children[1] of node 1, and so on\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nstack = [0]                    # start from the root node 0\nvisited = []\nwhile len(stack) > 0:\n    node = stack.pop(0)        # take the node on top (front of the list)\n    visited.append(node)\n    print(\"Visit\", node)\n    stack = children[node] + stack     # put its children on top\nprint(\"DFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p13/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
