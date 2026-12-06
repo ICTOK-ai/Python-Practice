@@ -733,18 +733,17 @@ page: 50
 type: Algorithm in Python
 task: Compare neighbouring items and swap them if they are in the wrong order. Repeat passes until no swap is needed.
 code:
-numbers = [6, 2, 9, 1, 5]
+# Bubble sort: compare two neighbours and swap them if they are in the wrong order
+numbers = [5, 3, 8, 4, 2]
 print("Start :", numbers)
 n = len(numbers)
 for p in range(n - 1):
-    swapped = False
-    for i in range(n - 1 - p):
+    for i in range(n - 1):
         if numbers[i] > numbers[i + 1]:
-            numbers[i], numbers[i + 1] = numbers[i + 1], numbers[i]
-            swapped = True
+            temp = numbers[i]              # swap the two numbers
+            numbers[i] = numbers[i + 1]
+            numbers[i + 1] = temp
     print("Pass", p + 1, ":", numbers)
-    if not swapped:
-        break
 print("Sorted:", numbers)
 
 @@ g11 ch03 p09
@@ -753,15 +752,18 @@ page: 51
 type: Algorithm in Python
 task: Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.
 code:
-numbers = [33, 12, 25, 8, 19]
+# Selection sort: find the smallest number and bring it to the front
+numbers = [29, 10, 14, 37, 13]
 print("Start :", numbers)
 n = len(numbers)
 for i in range(n - 1):
-    smallest = i
+    smallest = i                       # position of the smallest number
     for j in range(i + 1, n):
         if numbers[j] < numbers[smallest]:
             smallest = j
-    numbers[i], numbers[smallest] = numbers[smallest], numbers[i]
+    temp = numbers[i]                  # swap it with the first unsorted number
+    numbers[i] = numbers[smallest]
+    numbers[smallest] = temp
     print("Pass", i + 1, ":", numbers)
 print("Sorted:", numbers)
 
@@ -1080,6 +1082,7 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
 
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
@@ -1106,6 +1109,7 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
 cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
@@ -1162,6 +1166,7 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
 cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
@@ -1176,3 +1181,4 @@ connection.commit()
 
 print("After :", cursor.execute("SELECT * FROM students").fetchall())
 connection.close()
+
