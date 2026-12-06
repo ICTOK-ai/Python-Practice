@@ -33,7 +33,7 @@
 <pre id="output" class="output" aria-live="polite"></pre>
 
 <nav class="pager"><a href="../../../g11/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p13/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Breadth-first search (BFS) using a queue\n# children[0] holds the children of node 0, children[1] of node 1, and so on\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nqueue = [0]                    # start from the root node 0\nvisited = []\nwhile len(queue) > 0:\n    node = queue.pop(0)        # take the node at the front\n    visited.append(node)\n    print(\"Visit\", node)\n    queue = queue + children[node]     # add its children at the back\nprint(\"BFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p12/";</script>
+<script>const ORIGINAL_CODE = "# Breadth-first search (BFS) using a queue\n# children[n] is the list of children of node n\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nqueue = [0]                    # start from the root node 0\nvisited = []\nwhile len(queue) > 0:\n    node = queue.pop(0)        # take the node at the front\n    visited.append(node)\n    print(\"Visit\", node)\n    queue = queue + children[node]     # add its children at the back\nprint(\"BFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p12/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

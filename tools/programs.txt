@@ -653,7 +653,7 @@ else:
 title: GCD with the Euclidean algorithm
 page: 44
 type: Algorithm in Python
-task: Find the greatest common divisor (GCD) of two numbers. Keep replacing (a, b) with (b, a mod b) until b is 0.
+task: Find the greatest common divisor (GCD) of two numbers. Divide a by b and keep the remainder. Repeat until the remainder is 0.
 code:
 # Find the GCD of two numbers (Euclidean algorithm)
 a = 48
@@ -731,9 +731,9 @@ print("First", n, "Fibonacci numbers:", fib)
 title: Bubble sort
 page: 50
 type: Algorithm in Python
-task: Compare neighbouring items and swap them if they are in the wrong order. Repeat passes until no swap is needed.
+task: Compare neighbouring items and swap them if they are in the wrong order. Repeat the passes until the list is sorted.
 code:
-# Bubble sort: compare two neighbours and swap them if they are in the wrong order
+# Bubble sort: swap two neighbours if they are in the wrong order
 numbers = [5, 3, 8, 4, 2]
 print("Start :", numbers)
 n = len(numbers)
@@ -818,7 +818,7 @@ type: Algorithm in Python
 task: Visit a tree level by level, using a queue.
 code:
 # Breadth-first search (BFS) using a queue
-# children[0] holds the children of node 0, children[1] of node 1, and so on
+# children[n] is the list of children of node n
 children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
 queue = [0]                    # start from the root node 0
 visited = []
@@ -836,12 +836,12 @@ type: Algorithm in Python
 task: Go as deep as possible down one branch before going back, using a stack.
 code:
 # Depth-first search (DFS) using a stack
-# children[0] holds the children of node 0, children[1] of node 1, and so on
+# children[n] is the list of children of node n
 children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
 stack = [0]                    # start from the root node 0
 visited = []
 while len(stack) > 0:
-    node = stack.pop(0)        # take the node on top (front of the list)
+    node = stack.pop(0)        # take the top node (front of the list)
     visited.append(node)
     print("Visit", node)
     stack = children[node] + stack     # put its children on top
@@ -1082,7 +1082,8 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
-cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
 
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
@@ -1109,7 +1110,8 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
-cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
 cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
@@ -1135,8 +1137,10 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
-cursor.execute("DROP TABLE IF EXISTS teachers")    # start with a fresh table every run
-cursor.execute("CREATE TABLE IF NOT EXISTS teachers (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)")
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS teachers")
+cursor.execute("""CREATE TABLE IF NOT EXISTS teachers
+                  (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)""")
 
 # Create
 cursor.execute("INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')")
@@ -1166,7 +1170,8 @@ import sqlite3
 
 connection = sqlite3.connect("college.db")
 cursor = connection.cursor()
-cursor.execute("DROP TABLE IF EXISTS students")    # start with a fresh table every run
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
 cursor.execute("""CREATE TABLE IF NOT EXISTS students
                   (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
 cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
