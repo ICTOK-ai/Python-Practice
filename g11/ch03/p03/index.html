@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCD with the Euclidean algorithm | Python Practice</title>
+<meta name="description" content="Find the greatest common divisor (GCD) of two numbers. Keep replacing (a, b) with (b, a mod b) until b is 0.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
+<p class="label">Grade 11 · Chapter 3 · Program 3</p>
+<h1>GCD with the Euclidean algorithm</h1>
+<p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 44</span></p>
+<p class="task">Find the greatest common divisor (GCD) of two numbers. Keep replacing (a, b) with (b, a mod b) until b is 0.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g11/ch03/p01/">&larr; Previous</a><a href="../../../g11/ch03/">All programs in this chapter</a><a href="../../../g11/ch03/p05/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "a = 48\nb = 36\nprint(\"Finding GCD of\", a, \"and\", b)\nwhile b != 0:\n    a, b = b, a % b\n    print(\"a =\", a, \" b =\", b)\nprint(\"GCD is\", a)\n"; const PAGE_KEY = "g11/ch03/p03/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

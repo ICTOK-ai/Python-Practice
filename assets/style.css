@@ -1,0 +1,61 @@
+:root {
+  --bg: #f7f8fa; --card: #ffffff; --text: #1d2430; --muted: #5b6575; --line: #d9dee6;
+  --accent: #1f6feb; --accent-text: #ffffff; --run: #1a7f37; --code-bg: #ffffff;
+  --out-bg: #0f1720; --out-text: #e6edf3; --err: #ff7b72; --note-bg: #fff8e1; --try-bg: #eaf3ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #9aa4b2; --line: #30363d;
+    --accent: #4493f8; --run: #2ea043; --code-bg: #0d1117; --out-bg: #010409;
+    --note-bg: #2d2611; --try-bg: #11233d;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: var(--accent); }
+.top { background: var(--card); border-bottom: 1px solid var(--line); padding: 10px 16px; }
+.brand { font-weight: 700; text-decoration: none; color: var(--text); font-size: 18px; }
+.logo { display: inline-block; background: var(--accent); color: #fff; border-radius: 6px;
+  padding: 0 6px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; }
+main { max-width: 860px; margin: 0 auto; padding: 14px 16px 30px; }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px 16px 30px; }
+h1 { font-size: 1.5em; line-height: 1.25; margin: 4px 0 8px; }
+h2 { font-size: 1.2em; margin: 22px 0 8px; }
+.crumbs { font-size: 14px; color: var(--muted); }
+.label { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+.lead { color: var(--muted); margin-top: 0; }
+.tags { margin: 0 0 8px; }
+.tag { display: inline-block; font-size: 13px; border: 1px solid var(--line); background: var(--card);
+  border-radius: 999px; padding: 1px 10px; margin: 0 6px 6px 0; }
+.tag.book { border-color: var(--accent); color: var(--accent); }
+.task { margin: 6px 0 10px; }
+.note { background: var(--note-bg); border-left: 4px solid #d4a72c; padding: 8px 12px; border-radius: 6px; font-size: 15px; }
+.try { background: var(--try-bg); border-left: 4px solid var(--accent); padding: 8px 12px; border-radius: 6px; font-size: 15px; }
+.hint, .saved { font-size: 14px; color: var(--muted); margin: 6px 0; }
+.editor-wrap { display: flex; border: 1px solid var(--line); border-radius: 8px; background: var(--code-bg); overflow: hidden; }
+.gutter, textarea#code { font: 15px/1.5 ui-monospace, Menlo, Consolas, "Courier New", monospace; padding: 10px 0; margin: 0; }
+.gutter { min-width: 2.6em; text-align: right; padding-right: 8px; padding-left: 6px; color: var(--muted);
+  border-right: 1px solid var(--line); user-select: none; overflow: hidden; white-space: pre; background: var(--bg); }
+textarea#code { flex: 1; border: 0; outline: none; resize: vertical; min-height: 220px; padding-left: 10px; padding-right: 10px;
+  background: transparent; color: var(--text); white-space: pre; overflow: auto; tab-size: 4; }
+@media (max-width: 600px) { .gutter, textarea#code { font-size: 16px; } }
+.buttons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 4px; }
+button { font: inherit; font-size: 16px; border: 1px solid var(--line); background: var(--card); color: var(--text);
+  border-radius: 8px; padding: 8px 16px; cursor: pointer; min-height: 44px; }
+button.run { background: var(--run); color: #fff; border-color: var(--run); font-weight: 600; padding: 8px 22px; }
+button:disabled { opacity: .55; cursor: wait; }
+.status { font-size: 14px; color: var(--muted); }
+.out-h { font-size: 1em; margin: 14px 0 6px; }
+.output { background: var(--out-bg); color: var(--out-text); border-radius: 8px; padding: 12px; min-height: 60px;
+  font: 15px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-word; margin: 0; }
+.output .err { color: var(--err); }
+.pager { display: flex; justify-content: space-between; gap: 10px; margin-top: 24px; font-size: 15px; flex-wrap: wrap; }
+.chapter { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin: 8px 0; padding: 8px 12px; }
+.chapter summary { cursor: pointer; font-weight: 600; }
+.plist { padding-left: 0; list-style: none; margin: 8px 0; }
+.plist li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.plist li:last-child { border-bottom: 0; }
+.plist .num { display: inline-block; min-width: 2em; color: var(--muted); }
+.small { font-size: 13px; color: var(--muted); font-weight: 400; }

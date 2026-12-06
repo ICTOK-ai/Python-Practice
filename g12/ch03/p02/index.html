@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encapsulation with a private variable | Python Practice</title>
+<meta name="description" content="Keep data private with a double underscore (__) and change it only through methods.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
+<p class="label">Grade 12 · Chapter 3 · Program 2</p>
+<h1>Encapsulation with a private variable</h1>
+<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 36</span></p>
+<p class="task">Keep data private with a double underscore (__) and change it only through methods.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+<p class="try"><b>Try this:</b> Remove the # from the last line to see the error when you try to reach the private variable directly.</p>
+<nav class="pager"><a href="../../../g12/ch03/p01/">&larr; Previous</a><a href="../../../g12/ch03/">All programs in this chapter</a><a href="../../../g12/ch04/p07/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "class Wallet:\n    def __init__(self, money):\n        self.__money = money          # private variable\n\n    def add(self, amount):\n        self.__money += amount\n\n    def spend(self, amount):\n        if amount <= self.__money:\n            self.__money -= amount\n        else:\n            print(\"Not enough money\")\n\n    def get_money(self):\n        return self.__money\n\nmy_wallet = Wallet(500)\nmy_wallet.add(200)\nmy_wallet.spend(150)\nmy_wallet.spend(1000)\nprint(\"Money left:\", my_wallet.get_money())\n# print(my_wallet.__money)    # error: private variable\n"; const PAGE_KEY = "g12/ch03/p02/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>
