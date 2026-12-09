@@ -126,6 +126,34 @@
     "os.makedirs('/home/pyodide/work', exist_ok=True)"
   ].join("\n");
 
+  // plt.show() draws the chart as a picture inside the output box
+  var MPL_SETUP = [
+    "import os, io, base64, js",
+    "os.environ['MPLBACKEND'] = 'Agg'",
+    "import matplotlib",
+    "matplotlib.use('Agg')",
+    "import matplotlib.pyplot as _pp_plt",
+    "def _pp_show(*args, **kwargs):",
+    "    for num in _pp_plt.get_fignums():",
+    "        buf = io.BytesIO()",
+    "        _pp_plt.figure(num).savefig(buf, format='png', dpi=100, bbox_inches='tight')",
+    "        js.ppShowImage(base64.b64encode(buf.getvalue()).decode())",
+    "    _pp_plt.close('all')",
+    "_pp_plt.show = _pp_show",
+    "import warnings",
+    "from matplotlib import MatplotlibDeprecationWarning as _pp_mdw",
+    "warnings.filterwarnings('ignore', category=_pp_mdw)"
+  ].join("\n");
+  var mplReady = false;
+  window.ppShowImage = function (b64) {
+    var img = document.createElement("img");
+    img.src = "data:image/png;base64," + b64;
+    img.alt = "Chart drawn by the program";
+    img.className = "chart";
+    output.appendChild(img);
+    output.appendChild(document.createTextNode("\n"));
+  };
+
   var pyPromise = null;
   function loadPython() {
     if (pyPromise) return pyPromise;
@@ -168,7 +196,10 @@
     statusEl.textContent = "Running…";
     var code = editor.value;
     loadPython().then(function (py) {
-      return py.loadPackagesFromImports(code).then(function () {
+      if (/matplotlib|numpy|scipy|sklearn|pandas/.test(code)) statusEl.textContent = "Loading libraries… (first time can take a minute)";
+      return py.loadPackagesFromImports(code, { messageCallback: function () {}, errorCallback: function (m) { write(m + "\n", "err"); } }).then(function () {
+        statusEl.textContent = "Running…";
+        if (!mplReady && /matplotlib/.test(code)) { py.runPython(MPL_SETUP); mplReady = true; }
         // each run starts in a fresh, empty folder (so database files start empty)
         runCount += 1;
         py.runPython("import os\nd = '/home/pyodide/work/run" + runCount + "'\nos.makedirs(d, exist_ok=True)\nos.chdir(d)");
@@ -184,7 +215,7 @@
     }).catch(function (err) {
       write(String(err.message || err) + "\n", "err");
     }).then(function () {
-      if (!output.textContent) write("(The program printed nothing.)\n");
+      if (!output.childNodes.length) write("(The program printed nothing.)\n");
       statusEl.textContent = "";
       running = false;
       runBtn.disabled = false;

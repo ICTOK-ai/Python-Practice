@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOP: student result in a class | Python Practice</title>
+<meta name="description" content="Break a result-card problem into a class with methods for total, percentage and grade.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
+<p class="label">Experiment 80 · Grade 12</p>
+<h1>OOP: student result in a class</h1>
+<p class="tags"><span class="tag">OOP problem</span></p>
+<p class="statement">Write a Python program to make a Student class that finds the total, percentage and grade of a student.</p><p class="task">Break a result-card problem into a class with methods for total, percentage and grade.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g12/ch03/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p07/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "class Student:\n    def __init__(self, name, marks):\n        self.name = name\n        self.marks = marks            # list of subject marks\n\n    def total(self):\n        return sum(self.marks)\n\n    def percentage(self):\n        return self.total() / (len(self.marks) * 100) * 100\n\n    def grade(self):\n        if self.percentage() >= 80:\n            return \"A+\"\n        elif self.percentage() >= 60:\n            return \"A\"\n        else:\n            return \"B\"\n\n    def show(self):\n        print(\"Name:\", self.name)\n        print(\"Total:\", self.total())\n        print(\"Percentage:\", round(self.percentage(), 2))\n        print(\"Grade:\", self.grade())\n\nstudent1 = Student(\"Ayesha\", [85, 78, 92])\nstudent1.show()\n"; const PAGE_KEY = "g12/ch03/p10/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

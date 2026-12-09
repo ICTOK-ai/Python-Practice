@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 73 · Grade 12</p>
+<p class="label">Experiment 81 · Grade 12</p>
 <h1>SQLite: create a table, insert and show records</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 54</span></p>
-<p class="task">Connect to an SQLite database, create a table, insert records, then read them back with SELECT and fetchall().</p>
+<p class="statement">Write a Python program to create a table in SQLite, insert records and show them.</p><p class="task">Connect to an SQLite database, create a table, insert records, then read them back with SELECT and fetchall().</p>
 <p class="note">Here the database file lives only in your browser and starts empty each time you press Run.</p>
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch03/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p12/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g12/ch03/p10/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p20/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\n# Start with a fresh table every time the program runs\ncursor.execute(\"DROP TABLE IF EXISTS students\")\n\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS students\n                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Hassan', 78)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Talha', 66)\")\nconnection.commit()\n\ncursor.execute(\"SELECT * FROM students\")\nrows = cursor.fetchall()\nfor row in rows:\n    print(row)\n\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p07/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

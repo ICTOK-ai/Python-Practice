@@ -59,3 +59,5 @@ button:disabled { opacity: .55; cursor: wait; }
 .plist li:last-child { border-bottom: 0; }
 .plist .num { display: inline-block; min-width: 2em; color: var(--muted); }
 .small { font-size: 13px; color: var(--muted); font-weight: 400; }
+.output img.chart { display: block; max-width: 100%; height: auto; background: #fff; border-radius: 6px; margin: 6px 0; }
+.statement { font-weight: 600; margin: 8px 0 4px; }

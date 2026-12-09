@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQLite: SELECT with WHERE and ORDER BY | Python Practice</title>
+<meta name="description" content="Show only the students who passed, from the highest marks to the lowest, with SELECT, WHERE and ORDER BY.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
+<p class="label">Experiment 82 · Grade 12</p>
+<h1>SQLite: SELECT with WHERE and ORDER BY</h1>
+<p class="tags"><span class="tag">Database</span></p>
+<p class="statement">Write a Python program to show passed students from highest to lowest marks using SELECT with WHERE and ORDER BY.</p><p class="task">Show only the students who passed, from the highest marks to the lowest, with SELECT, WHERE and ORDER BY.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g12/ch04/p07/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p12/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\n# Start with a fresh table every time the program runs\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"\"\"CREATE TABLE students\n                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Hassan', 78)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Talha', 28)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Iqra', 66)\")\nconnection.commit()\n\ncursor.execute(\"SELECT name, marks FROM students WHERE marks >= 33 ORDER BY marks DESC\")\nrows = cursor.fetchall()\nfor row in rows:\n    print(row)\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p20/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

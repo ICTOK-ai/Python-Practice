@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQLite: constraints | Python Practice</title>
+<meta name="description" content="Create a table with PRIMARY KEY, NOT NULL, UNIQUE and CHECK constraints, then insert and show records.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
+<p class="label">Experiment 86 · Grade 12</p>
+<h1>SQLite: constraints</h1>
+<p class="tags"><span class="tag">Database</span></p>
+<p class="statement">Write a Python program to create an SQLite table with PRIMARY KEY, NOT NULL, UNIQUE and CHECK constraints.</p><p class="task">Create a table with PRIMARY KEY, NOT NULL, UNIQUE and CHECK constraints, then insert and show records.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g12/ch04/p09/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p22/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS teachers\")\ncursor.execute(\"\"\"CREATE TABLE teachers\n                  (id INTEGER PRIMARY KEY,\n                   name TEXT NOT NULL,\n                   email TEXT UNIQUE,\n                   age INTEGER CHECK (age >= 20))\"\"\")\ncursor.execute(\"INSERT INTO teachers (name, email, age) VALUES ('Sana', 'sana@school.pk', 30)\")\ncursor.execute(\"INSERT INTO teachers (name, email, age) VALUES ('Kamran', 'kamran@school.pk', 41)\")\nconnection.commit()\n\ncursor.execute(\"SELECT * FROM teachers\")\nprint(cursor.fetchall())\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p21/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

@@ -29,6 +29,8 @@ CHAPTERS = {
     ("g11", "ch05"): "Data Analytics",
     ("g12", "ch03"): "Object-Oriented Programming using Python",
     ("g12", "ch04"): "GUI and Databases",
+    ("g12", "ch06"): "Data and Analytics",
+    ("g12", "ch07"): "Hypothesis Testing",
 }
 
 
@@ -57,18 +59,28 @@ def parse(path):
         pr["code"] = "\n".join(pr["code"]).rstrip() + "\n"
         pr["path"] = f'{pr["grade"]}/{pr["ch"]}/{pr["p"]}/'
         pr["label"] = None
-        for k in ("title", "page", "type", "task"):
+        for k in ("title", "type", "task"):
             assert pr.get(k), f"{pr['path']} has no {k}"
     exp = {}
     with open(os.path.join(ROOT, "tools", "experiments.txt")) as f:
+        n = 0
         for line in f:
             if line.strip():
-                n, pid = line.split()
-                exp[pid.strip("/") + "/"] = int(n)
+                n += 1
+                exp[line.split()[-1].strip("/") + "/"] = n
     for pr in programs:
         assert pr["path"] in exp, f"{pr['path']} has no experiment number in experiments.txt"
         pr["exp"] = exp[pr["path"]]
     programs.sort(key=lambda pr: pr["exp"])
+    stmt_file = os.path.join(ROOT, "tools", "statements.txt")
+    if os.path.exists(stmt_file):
+        with open(stmt_file, encoding="utf-8") as f:
+            for line in f:
+                if "|" in line and not line.startswith("#"):
+                    pid, st = line.split("|", 1)
+                    for pr in programs:
+                        if pr["path"] == pid.strip().strip("/") + "/":
+                            pr["statement"] = st.strip()
     paths = [p["path"] for p in programs]
     assert len(paths) == len(set(paths)), "duplicate program ids"
     return programs
@@ -105,6 +117,9 @@ def program_page(pr, prev, nxt):
     depth = 3
     base = "../" * depth
     ch_name = CHAPTERS[(pr["grade"], pr["ch"])]
+    book_tag = (f'<span class="tag book">See {GRADES[pr["grade"]]} textbook, p. {esc(pr["page"])}</span>'
+                if pr.get("page") else "")
+    statement = f'<p class="statement">{esc(pr["statement"])}</p>' if pr.get("statement") else ""
     note = f'<p class="note">{esc(pr["note"])}</p>' if pr.get("note") else ""
     tryit = f'<p class="try"><b>Try this:</b> {esc(pr["try"])}</p>' if pr.get("try") else ""
     nav = []
@@ -118,8 +133,8 @@ def program_page(pr, prev, nxt):
     body = f"""<nav class="crumbs"><a href="{base}index.html">Home</a> › <a href="{base}{pr['grade']}/{pr['ch']}/">{GRADES[pr['grade']]}, Ch {int(pr['ch'][2:])}: {esc(ch_name)}</a></nav>
 <p class="label">Experiment {pr['exp']} · {GRADES[pr['grade']]}</p>
 <h1>{esc(pr['title'])}</h1>
-<p class="tags"><span class="tag">{esc(pr['type'])}</span><span class="tag book">See {GRADES[pr['grade']]} textbook, p. {esc(pr['page'])}</span></p>
-<p class="task">{esc(pr['task'])}</p>
+<p class="tags"><span class="tag">{esc(pr['type'])}</span>{book_tag}</p>
+{statement}<p class="task">{esc(pr['task'])}</p>
 {note}
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -146,7 +161,7 @@ def chapter_list(progs, base):
     items = []
     for pr in progs:
         items.append(f'<li><a href="{base}{pr["path"]}">{esc(pr["title"])}</a>'
-                     f' <span class="small">Experiment {pr["exp"]} · textbook p. {esc(pr["page"])}</span></li>')
+                     f' <span class="small">Experiment {pr["exp"]}' + (f' · textbook p. {esc(pr["page"])}' if pr.get("page") else "") + '</span></li>')
     return '<ol class="plist">' + "\n".join(items) + "</ol>"
 
 
@@ -217,7 +232,7 @@ def check(programs):
     for pr in programs:
         shutil.rmtree(tmp, ignore_errors=True)
         os.makedirs(tmp)
-        src = "import builtins\nbuiltins.input = lambda m='': (print(m, end=''), print('7'), '7')[2]\n" + pr["code"]
+        src = "import os\nos.environ['MPLBACKEND']='Agg'\nimport builtins\nbuiltins.input = lambda m='': (print(m, end=''), print('7'), '7')[2]\n" + pr["code"]
         r = subprocess.run([sys.executable, "-I", "-c", src], cwd=tmp, capture_output=True, text=True, timeout=20)
         status = "OK " if r.returncode == 0 else "ERR"
         if r.returncode:
@@ -235,7 +250,7 @@ def make_qr(programs, outdir):
         font = ImageFont.truetype("DejaVuSans.ttf", 26)
     except OSError:
         font = ImageFont.load_default()
-    rows = ["id,title,textbook_page,url,file"]
+    rows = ["experiment,id,title,textbook_page,url,file"]
     for pr in programs:
         url = SITE_URL + pr["path"]
         qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=12, border=4)
@@ -251,7 +266,7 @@ def make_qr(programs, outdir):
         d.text(((w - tw) / 2, h - 6), cap, fill="black", font=font)
         name = f'{pr["grade"]}-{pr["ch"]}-{pr["p"]}.png'
         canvas.save(os.path.join(outdir, name), dpi=(300, 300))
-        rows.append(f'{pr["grade"]}/{pr["ch"]}/{pr["p"]},"{pr["title"]}",{pr["page"]},{url},{name}')
+        rows.append(f'{pr["exp"]},{pr["grade"]}/{pr["ch"]}/{pr["p"]},"{pr["title"]}",{pr.get("page", "")},{url},{name}')
     with open(os.path.join(outdir, "qr-index.csv"), "w", encoding="utf-8") as f:
         f.write("\n".join(rows) + "\n")
     print(f"Made {len(programs)} QR codes in {outdir}")

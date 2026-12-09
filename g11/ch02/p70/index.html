@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Result card: percentage and grade | Python Practice</title>
+<meta name="description" content="Take the obtained marks and total marks, then show the percentage and the grade.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
+<p class="label">Experiment 26 · Grade 11</p>
+<h1>Result card: percentage and grade</h1>
+<p class="tags"><span class="tag">Real-world problem</span></p>
+<p class="statement">Write a Python program to take obtained marks and total marks from the user, then find the percentage and the grade.</p><p class="task">Take the obtained marks and total marks, then show the percentage and the grade.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g11/ch02/p47/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p58/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "# Result card: find percentage and grade\nobtained = float(input(\"Enter obtained marks: \"))\ntotal = float(input(\"Enter total marks: \"))\npercentage = obtained / total * 100\nprint(\"Percentage:\", round(percentage, 2))\nif percentage >= 80:\n    print(\"Grade: A+\")\nelif percentage >= 70:\n    print(\"Grade: A\")\nelif percentage >= 60:\n    print(\"Grade: B\")\nelif percentage >= 50:\n    print(\"Grade: C\")\nelif percentage >= 33:\n    print(\"Grade: D\")\nelse:\n    print(\"Grade: Fail\")\n"; const PAGE_KEY = "g11/ch02/p70/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

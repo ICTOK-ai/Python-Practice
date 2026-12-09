@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 76 · Grade 12</p>
+<p class="label">Experiment 85 · Grade 12</p>
 <h1>SQL CRUD: Create, Read, Update, Delete</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 55</span></p>
-<p class="task">Run all four CRUD commands (INSERT, SELECT, UPDATE, DELETE) from Python.</p>
+<p class="statement">Write a Python program to perform CRUD (Create, Read, Update, Delete) operations on an SQLite table.</p><p class="task">Run all four CRUD commands (INSERT, SELECT, UPDATE, DELETE) from Python.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch04/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><span></span></nav>
+<nav class="pager"><a href="../../../g12/ch04/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p21/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\n# Start with a fresh table every time the program runs\ncursor.execute(\"DROP TABLE IF EXISTS teachers\")\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS teachers\n                  (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)\"\"\")\n\n# Create\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')\")\ncursor.execute(\"INSERT INTO teachers (id, name, subject) VALUES (2, 'Kamran', 'Computer')\")\n# Read\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After insert:\", cursor.fetchall())\n# Update\ncursor.execute(\"UPDATE teachers SET subject = 'Mathematics' WHERE id = 1\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After update:\", cursor.fetchall())\n# Delete\ncursor.execute(\"DELETE FROM teachers WHERE id = 2\")\ncursor.execute(\"SELECT * FROM teachers\")\nprint(\"After delete:\", cursor.fetchall())\n\nconnection.commit()\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p09/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

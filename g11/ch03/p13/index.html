@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 69 · Grade 11</p>
+<p class="label">Experiment 74 · Grade 11</p>
 <h1>Depth-first search (DFS)</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 53</span></p>
-<p class="task">Go as deep as possible down one branch before going back, using a stack.</p>
+<p class="statement">Write a Python program to visit all nodes of a tree using depth-first search (DFS).</p><p class="task">Go as deep as possible down one branch before going back, using a stack.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch03/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p05/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch03/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p21/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Depth-first search (DFS) using a stack\n# children[n] is the list of children of node n\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nstack = [0]                    # start from the root node 0\nvisited = []\nwhile len(stack) > 0:\n    node = stack.pop(0)        # take the top node (front of the list)\n    visited.append(node)\n    print(\"Visit\", node)\n    stack = children[node] + stack     # put its children on top\nprint(\"DFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p13/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

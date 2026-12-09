@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data scraping from HTML text | Python Practice</title>
+<meta name="description" content="Take the city names out of a small piece of HTML, the way a scraper collects data from a web page.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch05/">Grade 11, Ch 5: Data Analytics</a></nav>
+<p class="label">Experiment 62 · Grade 11</p>
+<h1>Data scraping from HTML text</h1>
+<p class="tags"><span class="tag">Data collection</span></p>
+<p class="statement">Write a Python program to collect city names from a piece of HTML text (data scraping).</p><p class="task">Take the city names out of a small piece of HTML, the way a scraper collects data from a web page.</p>
+
+<div class="editor-wrap">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
+</div>
+<div class="buttons">
+  <button id="run" class="run" disabled>&#9654; Run</button>
+  <button id="reset">Reset</button>
+  <button id="copy">Copy</button>
+  <span id="status" class="status">Loading Python…</span>
+</div>
+
+<p class="saved" id="saved"></p>
+<h2 class="out-h">Output</h2>
+<pre id="output" class="output" aria-live="polite"></pre>
+
+<nav class="pager"><a href="../../../g11/ch02/p55/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p10/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "# A small piece of a web page (HTML)\nhtml = \"<ul><li>Lahore<\/li><li>Karachi<\/li><li>Quetta<\/li><\/ul>\"\n\ncities = []\nparts = html.split(\"<li>\")          # cut the text at every <li> tag\nfor part in parts:\n    if \"<\/li>\" in part:\n        city = part.split(\"<\/li>\")[0]   # keep the text before <\/li>\n        cities.append(city)\n\nprint(\"Data found:\", cities)\nprint(\"Number of cities:\", len(cities))\n"; const PAGE_KEY = "g11/ch05/p04/";</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>
