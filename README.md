@@ -11,3 +11,7 @@ Live site: https://ictok-ai.github.io/Python-Practice/
 - Page addresses look like `g11/ch02/p05/` (grade, chapter, program number from the notebook's program list). **Do not change or reuse an existing address**: printed QR codes point to them.
 - `python tools/build.py --qr qr-codes` makes one QR code image per program (needs `pip install qrcode pillow`).
 - All links inside the site are relative, so the site keeps working after a move to a custom domain.
+
+## Publishing
+
+GitHub Pages serves the `gh-pages` branch. After a change on `main`, publish it with `git push origin main:gh-pages`.
