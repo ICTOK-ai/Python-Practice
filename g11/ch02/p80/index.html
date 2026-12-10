@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pass or Fail | Python Practice</title>
+<meta name="description" content="Write a Python program that takes marks from the user and displays Pass or Fail. (Pass marks are 33.)">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
+<p class="label">Experiment 8 · Grade 11</p>
+<h1>Pass or Fail</h1>
+<p class="tags"></p>
+<p class="statement">Write a Python program that takes marks from the user and displays Pass or Fail. (Pass marks are 33.)</p>
+
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>45</b>.</p>
+<section class="box" data-box="0"><h2 class="box-h">Using if-else</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section><section class="box" data-box="1"><h2 class="box-h">Using short-hand if-else</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Pass marks 40: change 33 to 40.</li><li>Use percentage: take obtained and total marks, find percentage = obtained / total * 100, then check percentage &gt;= 33.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which operator means &quot;greater than or equal to&quot;?</b><br>&gt;=</li><li><b>Write the short-hand if-else for this program.</b><br>print(&quot;Pass&quot;) if marks &gt;= 33 else print(&quot;Fail&quot;)</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p47/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p81/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p80/", "boxes": [{"code": "marks = int(input(\"Please enter marks: \"))\nif marks >= 33:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")\n", "file": ""}, {"code": "marks = int(input(\"Please enter marks: \"))\nresult = \"Pass\" if marks >= 33 else \"Fail\"\nprint(result)\n", "file": ""}], "inputs": ["45"], "module": ""};</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

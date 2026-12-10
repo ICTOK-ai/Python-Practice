@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Input and output: name, age and percentage | Python Practice</title>
-<meta name="description" content="Write a Python program that takes a student&#x27;s name, age and percentage from the user and displays them.">
+<meta name="description" content="Write a Python program that takes your name, age and percentage from the user and displays them.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -14,26 +14,18 @@
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
 <p class="label">Experiment 2 · Grade 11</p>
 <h1>Input and output: name, age and percentage</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 22</span></p>
-<p class="statement">Write a Python program that takes a student&#x27;s name, age and percentage from the user and displays them.</p><p class="task">Ask the user for their name with input() and display it.</p>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 22</span></p>
+<p class="statement">Write a Python program that takes your name, age and percentage from the user and displays them.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>Ayesha, 17, 85.5</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>What does the input() function do?</b><br>It shows a message, waits for the user to type a value and gives that value to the program.</li><li><b>Why do we use int() and float() with input()?</b><br>input() always gives text. int() changes it into a whole number and float() into a decimal number.</li><li><b>What happens if the user types a word when int() is used?</b><br>The program stops with a ValueError.</li></ol></details>
 <nav class="pager"><a href="../../../g11/ch02/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p08/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Take student details from the user\nname = input(\"Enter your name: \")\nage = int(input(\"Enter your age: \"))\npercentage = float(input(\"Enter your percentage: \"))\n\nprint(\"Name:\", name)\nprint(\"Age:\", age, \"years\")\nprint(\"Percentage:\", percentage, \"%\")\n"; const PAGE_KEY = "g11/ch02/p04/";</script>
+<script>const PAGE = {"key": "g11/ch02/p04/", "boxes": [{"code": "name = input(\"Please enter your name: \")\nage = int(input(\"Please enter your age: \"))\npercentage = float(input(\"Please enter your percentage: \"))\nprint(\"Name:\", name)\nprint(\"Age:\", age)\nprint(\"Percentage:\", percentage)\n", "file": ""}], "inputs": ["Ayesha", "17", "85.5"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

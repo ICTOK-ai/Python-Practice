@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect to a database and create a table | Python Practice</title>
+<meta name="description" content="Write a Python program that connects to an SQLite database and creates a table students.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
+<p class="label">Experiment 58 · Grade 12</p>
+<h1>Connect to a database and create a table</h1>
+<p class="tags"><span class="tag">Basic</span></p>
+<p class="statement">Write a Python program that connects to an SQLite database and creates a table students.</p>
+
+
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which module is used for SQLite?</b><br>sqlite3</li><li><b>What does IF NOT EXISTS do?</b><br>It makes the table only if it is not already there, so there is no error the second time.</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch03/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p27/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch04/p26/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS students\n    (id INTEGER, name TEXT, marks INTEGER)\"\"\")\nprint(\"Database connected and table created\")\nconnection.close()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SQLite: delete a record | Python Practice</title>
+<title>Delete a record | Python Practice</title>
 <meta name="description" content="Write a Python program to delete a record from a database.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 61 · Grade 12</p>
-<h1>SQLite: delete a record</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 56</span></p>
-<p class="statement">Write a Python program to delete a record from a database.</p><p class="task">Delete one record with DELETE ... WHERE, then show the table again.</p>
+<p class="label">Experiment 62 · Grade 12</p>
+<h1>Delete a record</h1>
+<p class="tags"><span class="tag book">See Grade 12 textbook, p. 56</span></p>
+<p class="statement">Write a Python program to delete a record from a database.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g12/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p09/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\n# Start with a fresh table every time the program runs\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"\"\"CREATE TABLE IF NOT EXISTS students\n                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Hassan', 78)\")\ncursor.execute(\"INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)\")\nconnection.commit()\n\n# Delete the student with id 1\ncursor.execute(\"DELETE FROM students WHERE id = 1\")\nconnection.commit()\nprint(\"Record deleted\")\n\ncursor.execute(\"SELECT * FROM students\")\nprint(cursor.fetchall())\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p08/";</script>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Delete by name: WHERE name = &#x27;Hassan&#x27;.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which SQL command removes a record?</b><br>DELETE</li><li><b>Why is WHERE important in DELETE?</b><br>Without WHERE, all the records are deleted.</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p20/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch04/p08/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"\"\"CREATE TABLE students\n    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students VALUES (1, 'Hassan', 78)\")\ncursor.execute(\"INSERT INTO students VALUES (2, 'Mahnoor', 85)\")\nconnection.commit()\ncursor.execute(\"DELETE FROM students WHERE id = 1\")\nconnection.commit()\nprint(\"Record deleted\")\ncursor.execute(\"SELECT * FROM students\")\nprint(cursor.fetchall())\nconnection.close()\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

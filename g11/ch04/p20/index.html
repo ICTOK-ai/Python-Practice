@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linked list: create and traverse | Python Practice</title>
-<meta name="description" content="Write a Python program to create a linked list and visit its nodes.">
+<title>Linked list | Python Practice</title>
+<meta name="description" content="Write a Python program to create a linked list and visit all its nodes.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
-<p class="label">Experiment 48 · Grade 11</p>
-<h1>Linked list: create and traverse</h1>
-<p class="tags"><span class="tag">Data structure</span></p>
-<p class="statement">Write a Python program to create a linked list and visit its nodes.</p><p class="task">Make a linked list in which every node stores data and the position of the next node, then visit the nodes in order.</p>
+<p class="label">Experiment 34 · Grade 11</p>
+<h1>Linked list</h1>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program to create a linked list and visit all its nodes.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a node?</b><br>A part of a linked list that keeps data and the link to the next node.</li><li><b>How do we know the list has ended?</b><br>The last node&#x27;s link is None.</li></ol></details>
 <nav class="pager"><a href="../../../g11/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p21/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Each node is [data, position of the next node]\n# None means there is no next node (end of the list)\nnodes = [[\"Ali\", 2], [\"Usman\", None], [\"Sara\", 1]]\nhead = 0                       # the list starts at node 0\n\ncurrent = head\nwhile current != None:\n    data = nodes[current][0]\n    print(\"Visit\", data)\n    current = nodes[current][1]    # move to the next node\nprint(\"End of linked list\")\n"; const PAGE_KEY = "g11/ch04/p20/";</script>
+<script>const PAGE = {"key": "g11/ch04/p20/", "boxes": [{"code": "# Each node is [data, position of the next node]\nnodes = [[\"Ali\", 2], [\"Usman\", None], [\"Sara\", 1]]\ncurrent = 0                          # start (head) node\nwhile current != None:\n    print(\"Visit\", nodes[current][0])\n    current = nodes[current][1]      # go to the next node\nprint(\"End of linked list\")\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

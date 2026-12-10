@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>if-elif-else statement | Python Practice</title>
-<meta name="description" content="Write a Python program that takes the weather from the user and gives advice using if-elif-else.">
+<title>Weather advice | Python Practice</title>
+<meta name="description" content="Write a Python program that takes the weather from the user. If it is sunny, display &quot;Wear sunglasses&quot;. If it is rainy, display &quot;Take an umbrella&quot;. If it is cold, display &quot;Wear a jacket&quot;. Otherwise display &quot;Enjoy your day&quot;.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 13 · Grade 11</p>
-<h1>if-elif-else statement</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 27</span></p>
-<p class="statement">Write a Python program that takes the weather from the user and gives advice using if-elif-else.</p><p class="task">Check several conditions one after another with if, elif and else.</p>
+<p class="label">Experiment 6 · Grade 11</p>
+<h1>Weather advice</h1>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 27</span></p>
+<p class="statement">Write a Python program that takes the weather from the user. If it is sunny, display &quot;Wear sunglasses&quot;. If it is rainy, display &quot;Take an umbrella&quot;. If it is cold, display &quot;Wear a jacket&quot;. Otherwise display &quot;Enjoy your day&quot;.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch02/p18/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p49/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# if-elif-else: advice for the weather\nweather = input(\"Enter the weather (sunny, rainy or cloudy): \")\nif weather == \"sunny\":\n    print(\"Wear sunglasses\")\nelif weather == \"rainy\":\n    print(\"Take an umbrella\")\nelse:\n    print(\"Enjoy your day!\")\n"; const PAGE_KEY = "g11/ch02/p20/";</script>
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>rainy</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>Why do we use == and not = in the condition?</b><br>== compares two values. = puts a value into a variable.</li><li><b>When does the else block run?</b><br>When none of the conditions above it is True.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p49/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p47/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p20/", "boxes": [{"code": "weather = input(\"Please enter the weather (sunny/rainy/cold): \")\nif weather == \"sunny\":\n    print(\"Wear sunglasses\")\nelif weather == \"rainy\":\n    print(\"Take an umbrella\")\nelif weather == \"cold\":\n    print(\"Wear a jacket\")\nelse:\n    print(\"Enjoy your day\")\n", "file": ""}], "inputs": ["rainy"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

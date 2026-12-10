@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Result card: percentage and grade | Python Practice</title>
-<meta name="description" content="Write a Python program that takes obtained and total marks from the user and prints the percentage and grade.">
+<meta name="description" content="Write a Python program that takes obtained marks and total marks from the user and displays the percentage and grade.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 17 · Grade 11</p>
+<p class="label">Experiment 10 · Grade 11</p>
 <h1>Result card: percentage and grade</h1>
-<p class="tags"><span class="tag">Real-world problem</span></p>
-<p class="statement">Write a Python program that takes obtained and total marks from the user and prints the percentage and grade.</p><p class="task">Take the obtained marks and total marks, then show the percentage and the grade.</p>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program that takes obtained marks and total marks from the user and displays the percentage and grade.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch02/p47/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p22/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Result card: find percentage and grade\nobtained = float(input(\"Enter obtained marks: \"))\ntotal = float(input(\"Enter total marks: \"))\npercentage = obtained / total * 100\nprint(\"Percentage:\", round(percentage, 2))\nif percentage >= 80:\n    print(\"Grade: A+\")\nelif percentage >= 70:\n    print(\"Grade: A\")\nelif percentage >= 60:\n    print(\"Grade: B\")\nelif percentage >= 50:\n    print(\"Grade: C\")\nelif percentage >= 33:\n    print(\"Grade: D\")\nelse:\n    print(\"Grade: Fail\")\n"; const PAGE_KEY = "g11/ch02/p70/";</script>
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>440, 550</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Other grade limits: change the numbers 80, 70, 60, 50 and 33.</li><li>Three subjects: take m1, m2 and m3, then obtained = m1 + m2 + m3 and total = 300.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How is percentage calculated?</b><br>percentage = obtained / total * 100</li><li><b>Why is the order of conditions important here?</b><br>Python checks from the top. If 50 were checked first, a student with 90 would get grade C.</li><li><b>When will &quot;Fail&quot; be printed?</b><br>When the percentage is less than 33.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p81/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p82/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p70/", "boxes": [{"code": "obtained = int(input(\"Please enter obtained marks: \"))\ntotal = int(input(\"Please enter total marks: \"))\npercentage = obtained / total * 100\nprint(\"Percentage:\", percentage)\nif percentage >= 80:\n    print(\"Grade: A+\")\nelif percentage >= 70:\n    print(\"Grade: A\")\nelif percentage >= 60:\n    print(\"Grade: B\")\nelif percentage >= 50:\n    print(\"Grade: C\")\nelif percentage >= 33:\n    print(\"Grade: D\")\nelse:\n    print(\"Fail\")\n", "file": ""}], "inputs": ["440", "550"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

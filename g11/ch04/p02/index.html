@@ -17,23 +17,15 @@
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 57</span></p>
 <p class="task">Add an item at a chosen position with insert(index, item).</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 
 <nav class="pager"><a href="../../../g11/ch04/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p03/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "tasks = [\"Clean room\", \"Do homework\", \"Water plants\"]\ntasks.insert(0, \"Say prayers\")      # add at the start\ntasks.insert(2, \"Eat breakfast\")    # add at index 2\nprint(tasks)\n"; const PAGE_KEY = "g11/ch04/p02/";</script>
+<script>const PAGE = {"key": "g11/ch04/p02/", "boxes": [{"code": "tasks = [\"Clean room\", \"Do homework\", \"Water plants\"]\ntasks.insert(0, \"Say prayers\")      # add at the start\ntasks.insert(2, \"Eat breakfast\")    # add at index 2\nprint(tasks)\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

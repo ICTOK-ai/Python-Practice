@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Population and sample | Python Practice</title>
-<meta name="description" content="Write a Python program to take a sample from a population and compare their means.">
+<meta name="description" content="Write a Python program to take a sample from a population of marks and compare their means.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch05/">Grade 11, Ch 5: Data Analytics</a></nav>
-<p class="label">Experiment 53 · Grade 11</p>
+<p class="label">Experiment 40 · Grade 11</p>
 <h1>Population and sample</h1>
-<p class="tags"><span class="tag">Data analysis</span></p>
-<p class="statement">Write a Python program to take a sample from a population and compare their means.</p><p class="task">Take a random sample from a population of marks and compare the mean of the sample with the mean of the population.</p>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program to take a sample from a population of marks and compare their means.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the difference between a population and a sample?</b><br>Population is the whole group. A sample is a small part of it.</li><li><b>What does random.sample(population, 5) do?</b><br>It picks 5 values at random from the population.</li></ol></details>
 <nav class="pager"><a href="../../../g11/ch05/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p04/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import random\nimport statistics\n\n# Population: marks of all 20 students of a class\npopulation = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,\n              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]\n# Sample: 5 students chosen at random\nsample = random.sample(population, 5)\n\nprint(\"Population size:\", len(population))\nprint(\"Sample:\", sample)\nprint(\"Population mean:\", statistics.mean(population))\nprint(\"Sample mean:\", statistics.mean(sample))\n"; const PAGE_KEY = "g11/ch05/p03/";</script>
+<script>const PAGE = {"key": "g11/ch05/p03/", "boxes": [{"code": "import random\nimport statistics\npopulation = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,\n              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]\nsample = random.sample(population, 5)\nprint(\"Population size:\", len(population))\nprint(\"Sample:\", sample)\nprint(\"Population mean:\", statistics.mean(population))\nprint(\"Sample mean:\", statistics.mean(sample))\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

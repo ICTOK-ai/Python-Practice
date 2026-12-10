@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorial using a class | Python Practice</title>
+<meta name="description" content="Write a Python program using a class and an object that takes a number from the user and displays its factorial.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
+<p class="label">Experiment 48 · Grade 12</p>
+<h1>Factorial using a class</h1>
+<p class="tags"></p>
+<p class="statement">Write a Python program using a class and an object that takes a number from the user and displays its factorial.</p>
+
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>6</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Sum from 1 to n: start total = 0 and use total = total + i.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Why does the method use return?</b><br>It sends the factorial back, so it can be printed outside the class.</li><li><b>What is the factorial of 6?</b><br>720</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch03/p16/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p01/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p17/", "boxes": [{"code": "class Factorial:\n    def __init__(self, n):\n        self.n = n\n    def find(self):\n        fact = 1\n        for i in range(1, self.n + 1):\n            fact = fact * i\n        return fact\n\nnum = int(input(\"Please enter a number: \"))\nobj = Factorial(num)\nprint(\"Factorial of\", num, \"is\", obj.find())\n", "file": ""}], "inputs": ["6"], "module": ""};</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

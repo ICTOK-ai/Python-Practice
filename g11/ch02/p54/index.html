@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Favourite books list | Python Practice</title>
-<meta name="description" content="Write a Python program for the favourite books list: add, replace, remove and merge books.">
+<meta name="description" content="Write a Python program for a list of favourite books. Add a book, replace a book, remove a book and join two lists, then print the list.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 30 · Grade 11</p>
+<p class="label">Experiment 29 · Grade 11</p>
 <h1>Favourite books list</h1>
-<p class="tags"><span class="tag">Class activity</span><span class="tag book">See Grade 11 textbook, p. 33</span></p>
-<p class="statement">Write a Python program for the favourite books list: add, replace, remove and merge books.</p><p class="task">Add, replace and remove books in a list, join it with another list and print the final list.</p>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 33</span></p>
+<p class="statement">Write a Python program for a list of favourite books. Add a book, replace a book, remove a book and join two lists, then print the list.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch02/p36/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p40/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "books = [\"To Kill a Mockingbird\", \"1984\", \"The Great Gatsby\", \"Pride and Prejudice\"]\nbooks.append(\"Moby Dick\")                      # 1. add a book\nposition = books.index(\"1984\")\nbooks[position] = \"Brave New World\"            # 2. replace a book\nbooks.remove(\"The Great Gatsby\")               # 3. remove a book\nbooks = books + [\"War and Peace\", \"Hamlet\"]    # 4. merge two lists\nprint(books)                                   # 5. print the final list\n"; const PAGE_KEY = "g11/ch02/p54/";</script>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Any other list: use fruits, students or cities instead of books.</li><li>Add at a position: books.insert(0, &quot;Alif&quot;) puts a book at the start.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How do we replace an item in a list?</b><br>Give a new value at its index, such as books[1] = &quot;Aangan&quot;.</li><li><b>How do we join two lists?</b><br>With +, such as books + new_books.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p89/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p55/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p54/", "boxes": [{"code": "books = [\"Peer-e-Kamil\", \"Raja Gidh\", \"Udaas Naslain\"]\nprint(\"My books:\", books)\nbooks.append(\"Alif\")\nprint(\"After adding:\", books)\nbooks[1] = \"Aangan\"\nprint(\"After replacing:\", books)\nbooks.remove(\"Udaas Naslain\")\nprint(\"After removing:\", books)\nnew_books = [\"Shahab Nama\", \"Jannat Kay Pattay\"]\nall_books = books + new_books\nprint(\"All books:\", all_books)\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

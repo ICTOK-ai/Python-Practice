@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch05/">Grade 11, Ch 5: Data Analytics</a></nav>
-<p class="label">Experiment 52 · Grade 11</p>
+<p class="label">Experiment 39 · Grade 11</p>
 <h1>Bar chart of product sales</h1>
-<p class="tags"><span class="tag">Data visualization</span></p>
-<p class="statement">Write a Python program to draw a bar chart of product sales.</p><p class="task">Draw a bar chart of the sales of four products with Matplotlib.</p>
-<p class="note">Install Matplotlib once before running in IDLE: open Command Prompt (not IDLE) and type: pip install matplotlib</p>
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program to draw a bar chart of product sales.</p>
+<p class="note">Install Matplotlib once: open Command Prompt (not IDLE) and type: pip install matplotlib</p>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which library is used to draw charts?</b><br>matplotlib (matplotlib.pyplot)</li><li><b>What does plt.show() do?</b><br>It opens the window that shows the chart.</li></ol></details>
 <nav class="pager"><a href="../../../g11/ch05/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p03/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import matplotlib.pyplot as plt\n\nproducts = [\"Product A\", \"Product B\", \"Product C\", \"Product D\"]\nsales = [800, 1000, 600, 400]\n\nplt.bar(products, sales, color=\"skyblue\")\nplt.xlabel(\"Products\")\nplt.ylabel(\"Sales\")\nplt.title(\"Sales of Products\")\nplt.show()\n"; const PAGE_KEY = "g11/ch05/p02/";</script>
+<script>const PAGE = {"key": "g11/ch05/p02/", "boxes": [{"code": "import matplotlib.pyplot as plt\nproducts = [\"A\", \"B\", \"C\", \"D\"]\nsales = [800, 1000, 600, 400]\nplt.bar(products, sales)\nplt.xlabel(\"Products\")\nplt.ylabel(\"Sales\")\nplt.title(\"Sales of Products\")\nplt.show()\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dynamic programming: Fibonacci numbers | Python Practice</title>
-<meta name="description" content="Write a Python program to print the first 10 Fibonacci numbers using dynamic programming.">
+<meta name="description" content="Store each Fibonacci number in a list as it is worked out, so it never has to be calculated again.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 36 · Grade 11</p>
+<p class="label">Extra practice · Grade 11</p>
 <h1>Dynamic programming: Fibonacci numbers</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 49</span></p>
-<p class="statement">Write a Python program to print the first 10 Fibonacci numbers using dynamic programming.</p><p class="task">Store each Fibonacci number in a list as it is worked out, so it never has to be calculated again.</p>
+<p class="task">Store each Fibonacci number in a list as it is worked out, so it never has to be calculated again.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 
-<nav class="pager"><a href="../../../g11/ch03/p06/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p10/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "n = 10\nfib = [0, 1]\nfor i in range(2, n):\n    fib.append(fib[i - 1] + fib[i - 2])\nprint(\"First\", n, \"Fibonacci numbers:\", fib)\n"; const PAGE_KEY = "g11/ch03/p07/";</script>
+<nav class="pager"><a href="../../../g11/ch03/p06/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p08/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch03/p07/", "boxes": [{"code": "n = 10\nfib = [0, 1]\nfor i in range(2, n):\n    fib.append(fib[i - 1] + fib[i - 2])\nprint(\"First\", n, \"Fibonacci numbers:\", fib)\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

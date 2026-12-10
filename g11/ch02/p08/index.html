@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arithmetic operators | Python Practice</title>
+<title>Arithmetic operations on two numbers | Python Practice</title>
 <meta name="description" content="Write a Python program that takes two numbers from the user and performs all arithmetic operations on them.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
@@ -13,27 +13,19 @@
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
 <p class="label">Experiment 3 · Grade 11</p>
-<h1>Arithmetic operators</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 23</span></p>
-<p class="statement">Write a Python program that takes two numbers from the user and performs all arithmetic operations on them.</p><p class="task">Use all seven arithmetic operators: + - * / // % **</p>
+<h1>Arithmetic operations on two numbers</h1>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 23</span></p>
+<p class="statement">Write a Python program that takes two numbers from the user and performs all arithmetic operations on them.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch02/p04/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p09/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Perform all arithmetic operations on two numbers\na = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\n\nprint(a, \"+\", b, \"=\", a + b)\nprint(a, \"-\", b, \"=\", a - b)\nprint(a, \"*\", b, \"=\", a * b)\nprint(a, \"/\", b, \"=\", a / b)\nprint(a, \"//\", b, \"=\", a // b)\nprint(a, \"%\", b, \"=\", a % b)\nprint(a, \"**\", b, \"=\", a ** b)\n"; const PAGE_KEY = "g11/ch02/p08/";</script>
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>17, 5</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Three numbers: add c = int(input(&quot;Please enter third number: &quot;)) and use a + b + c.</li><li>Sum and average only: print(&quot;Sum =&quot;, a + b) and print(&quot;Average =&quot;, (a + b) / 2).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the difference between / and //?</b><br>/ gives the answer with decimals (17 / 5 = 3.4). // gives only the whole number part (17 // 5 = 3).</li><li><b>What does % give?</b><br>The remainder. 17 % 5 = 2.</li><li><b>Which operator is used for power?</b><br>** (2 ** 3 = 8).</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p04/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p61/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p08/", "boxes": [{"code": "a = int(input(\"Please enter first number: \"))\nb = int(input(\"Please enter second number: \"))\nprint(\"Sum =\", a + b)\nprint(\"Difference =\", a - b)\nprint(\"Product =\", a * b)\nprint(\"Division =\", a / b)\nprint(\"Floor Division =\", a // b)\nprint(\"Remainder =\", a % b)\nprint(\"Power =\", a ** b)\n", "file": ""}], "inputs": ["17", "5"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Input validation and access control | Python Practice</title>
-<meta name="description" content="Write a Python program for input validation and access control.">
+<meta name="description" content="Write a Python program that lets only the admin enter marks, and accepts marks from 0 to 100 only.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 67 · Grade 12</p>
+<p class="label">Experiment 68 · Grade 12</p>
 <h1>Input validation and access control</h1>
-<p class="tags"><span class="tag">Data security</span></p>
-<p class="statement">Write a Python program for input validation and access control.</p><p class="task">Let only the admin with the right password enter marks, and accept marks only from 0 to 100.</p>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program that lets only the admin enter marks, and accepts marks from 0 to 100 only.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>admin, ics2027, 120</b>.</p>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is access control?</b><br>Allowing only the right user (here the admin) to use the program.</li><li><b>What is input validation?</b><br>Checking the input before using it, such as marks from 0 to 100 only.</li></ol></details>
 <nav class="pager"><a href="../../../g12/ch04/p24/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch06/p01/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Access control: only the admin can enter marks\nusername = input(\"Username: \")\npassword = input(\"Password: \")\n\nif username == \"admin\" and password == \"ics2027\":\n    print(\"Access granted\")\n    # Input validation: marks must be a number from 0 to 100\n    marks = input(\"Enter marks: \")\n    if marks.isdigit() and int(marks) <= 100:\n        print(\"Marks saved:\", marks)\n    else:\n        print(\"Invalid marks. Enter a number from 0 to 100.\")\nelse:\n    print(\"Access denied\")\n"; const PAGE_KEY = "g12/ch04/p25/";</script>
+<script>const PAGE = {"key": "g12/ch04/p25/", "boxes": [{"code": "username = input(\"Please enter username: \")\npassword = input(\"Please enter password: \")\nif username == \"admin\" and password == \"ics2027\":\n    print(\"Access granted\")\n    marks = int(input(\"Please enter marks: \"))\n    if marks >= 0 and marks <= 100:\n        print(\"Marks saved:\", marks)\n    else:\n        print(\"Invalid marks. Enter marks from 0 to 100.\")\nelse:\n    print(\"Access denied\")\n", "file": ""}], "inputs": ["admin", "ics2027", "120"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

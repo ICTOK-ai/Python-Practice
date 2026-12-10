@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mean, median, mode, variance and standard deviation | Python Practice</title>
+<title>Statistics of homework hours | Python Practice</title>
 <meta name="description" content="Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch05/">Grade 11, Ch 5: Data Analytics</a></nav>
-<p class="label">Experiment 51 · Grade 11</p>
-<h1>Mean, median, mode, variance and standard deviation</h1>
-<p class="tags"><span class="tag">Class activity</span><span class="tag book">See Grade 11 textbook, p. 71</span></p>
-<p class="statement">Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.</p><p class="task">Find the mean, median, mode, variance and standard deviation of weekly homework hours.</p>
+<p class="label">Experiment 38 · Grade 11</p>
+<h1>Statistics of homework hours</h1>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 71</span></p>
+<p class="statement">Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-<p class="try"><b>Try this:</b> Replace the data with the hours of 10 of your classmates.</p>
-<nav class="pager"><a href="../../../g11/ch04/p22/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p02/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import statistics\n\nhours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]\nprint(\"Mean:\", statistics.mean(hours))\nprint(\"Median:\", statistics.median(hours))\nprint(\"Mode:\", statistics.mode(hours))\nprint(\"Variance:\", statistics.pvariance(hours))\nprint(\"Standard deviation:\", round(statistics.pstdev(hours), 2))\n"; const PAGE_KEY = "g11/ch05/p01/";</script>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Other data: use marks or temperatures instead of homework hours.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the median?</b><br>The middle value when the numbers are arranged in order.</li><li><b>What does standard deviation tell us?</b><br>How far the values are spread from the mean.</li><li><b>Which library has mean(), median() and mode()?</b><br>statistics</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch05/p05/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p02/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch05/p01/", "boxes": [{"code": "import statistics\nhours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]\nprint(\"Mean:\", statistics.mean(hours))\nprint(\"Median:\", statistics.median(hours))\nprint(\"Mode:\", statistics.mode(hours))\nprint(\"Variance:\", statistics.pvariance(hours))\nprint(\"Standard deviation:\", statistics.pstdev(hours))\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

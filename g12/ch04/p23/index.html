@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SQLite: JOIN two tables | Python Practice</title>
+<title>JOIN two tables | Python Practice</title>
 <meta name="description" content="Write a Python program to join two tables with JOIN.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 65 · Grade 12</p>
-<h1>SQLite: JOIN two tables</h1>
-<p class="tags"><span class="tag">Database</span></p>
-<p class="statement">Write a Python program to join two tables with JOIN.</p><p class="task">Show each student&#x27;s name with the name of the class, by joining two tables with JOIN.</p>
+<p class="label">Experiment 66 · Grade 12</p>
+<h1>JOIN two tables</h1>
+<p class="tags"><span class="tag">Additional Practice</span></p>
+<p class="statement">Write a Python program to join two tables with JOIN.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>What does JOIN do?</b><br>It joins rows of two tables that have a matching value.</li><li><b>Which columns match in this JOIN?</b><br>students.class_id and classes.class_id</li></ol></details>
 <nav class="pager"><a href="../../../g12/ch04/p22/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p24/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import sqlite3\n\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"DROP TABLE IF EXISTS classes\")\ncursor.execute(\"\"\"CREATE TABLE classes\n                  (class_id INTEGER PRIMARY KEY, class_name TEXT)\"\"\")\ncursor.execute(\"\"\"CREATE TABLE students\n                  (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO classes VALUES (1, 'ICS Part 1')\")\ncursor.execute(\"INSERT INTO classes VALUES (2, 'ICS Part 2')\")\ncursor.execute(\"INSERT INTO students VALUES (1, 'Hassan', 1)\")\ncursor.execute(\"INSERT INTO students VALUES (2, 'Mahnoor', 2)\")\ncursor.execute(\"INSERT INTO students VALUES (3, 'Talha', 1)\")\nconnection.commit()\n\ncursor.execute(\"\"\"SELECT students.name, classes.class_name\n                  FROM students\n                  JOIN classes ON students.class_id = classes.class_id\"\"\")\nrows = cursor.fetchall()\nfor row in rows:\n    print(row)\nconnection.close()\n"; const PAGE_KEY = "g12/ch04/p23/";</script>
+<script>const PAGE = {"key": "g12/ch04/p23/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"DROP TABLE IF EXISTS classes\")\ncursor.execute(\"\"\"CREATE TABLE classes\n    (class_id INTEGER PRIMARY KEY, class_name TEXT)\"\"\")\ncursor.execute(\"\"\"CREATE TABLE students\n    (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO classes VALUES (1, 'ICS Part 1')\")\ncursor.execute(\"INSERT INTO classes VALUES (2, 'ICS Part 2')\")\ncursor.execute(\"INSERT INTO students VALUES (1, 'Hassan', 1)\")\ncursor.execute(\"INSERT INTO students VALUES (2, 'Mahnoor', 2)\")\ncursor.execute(\"INSERT INTO students VALUES (3, 'Talha', 1)\")\nconnection.commit()\ncursor.execute(\"\"\"SELECT students.name, classes.class_name\n    FROM students JOIN classes\n    ON students.class_id = classes.class_id\"\"\")\nrows = cursor.fetchall()\nfor row in rows:\n    print(row)\nconnection.close()\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

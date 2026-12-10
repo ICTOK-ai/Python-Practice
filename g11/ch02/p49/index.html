@@ -12,28 +12,24 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 14 · Grade 11</p>
+<p class="label">Experiment 5 · Grade 11</p>
 <h1>Even or odd</h1>
-<p class="tags"><span class="tag">Class activity</span><span class="tag book">See Grade 11 textbook, p. 27</span></p>
-<p class="statement">Write a Python program that takes a number from the user and checks whether it is even or odd.</p><p class="task">Check whether a number is even or odd, once with if-else and once with short-hand if-else.</p>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 27</span></p>
+<p class="statement">Write a Python program that takes a number from the user and checks whether it is even or odd.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
-<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch02/p20/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p61/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "number = int(input(\"Enter a whole number: \"))\n\n# Using if-else\nif number % 2 == 0:\n    print(number, \"is even\")\nelse:\n    print(number, \"is odd\")\n\n# Using short-hand if-else\nmessage = \"even\" if number % 2 == 0 else \"odd\"\nprint(\"Short-hand answer:\", message)\n"; const PAGE_KEY = "g11/ch02/p49/";</script>
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>8</b>.</p>
+<section class="box" data-box="0"><h2 class="box-h">Using if-else</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section><section class="box" data-box="1"><h2 class="box-h">Using short-hand if-else</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Multiple of 5 or not: change n % 2 == 0 to n % 5 == 0, and the messages.</li><li>Divisible by 3 and 5: use if n % 3 == 0 and n % 5 == 0:</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What does n % 2 give?</b><br>The remainder when n is divided by 2. It is 0 for an even number and 1 for an odd number.</li><li><b>What is short-hand if-else?</b><br>An if-else written in one line: value1 if condition else value2.</li><li><b>How will you check whether a number is a multiple of 5?</b><br>if n % 5 == 0:</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p61/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p20/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p49/", "boxes": [{"code": "n = int(input(\"Please enter a number: \"))\nif n % 2 == 0:\n    print(\"Number is even\")\nelse:\n    print(\"Number is odd\")\n", "file": ""}, {"code": "n = int(input(\"Please enter a number: \"))\nresult = \"even\" if n % 2 == 0 else \"odd\"\nprint(\"Number is\", result)\n", "file": ""}], "inputs": ["8"], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

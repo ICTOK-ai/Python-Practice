@@ -35,12 +35,12 @@ h2 { font-size: 1.2em; margin: 22px 0 8px; }
 .try { background: var(--try-bg); border-left: 4px solid var(--accent); padding: 8px 12px; border-radius: 6px; font-size: 15px; }
 .hint, .saved { font-size: 14px; color: var(--muted); margin: 6px 0; }
 .editor-wrap { display: flex; border: 1px solid var(--line); border-radius: 8px; background: var(--code-bg); overflow: hidden; }
-.gutter, textarea#code { font: 15px/1.5 ui-monospace, Menlo, Consolas, "Courier New", monospace; padding: 10px 0; margin: 0; }
+.gutter, textarea.code { font: 15px/1.5 ui-monospace, Menlo, Consolas, "Courier New", monospace; padding: 10px 0; margin: 0; }
 .gutter { min-width: 2.6em; text-align: right; padding-right: 8px; padding-left: 6px; color: var(--muted);
   border-right: 1px solid var(--line); user-select: none; overflow: hidden; white-space: pre; background: var(--bg); }
-textarea#code { flex: 1; border: 0; outline: none; resize: vertical; min-height: 220px; padding-left: 10px; padding-right: 10px;
+textarea.code { flex: 1; border: 0; outline: none; resize: vertical; min-height: 220px; padding-left: 10px; padding-right: 10px;
   background: transparent; color: var(--text); white-space: pre; overflow: auto; tab-size: 4; }
-@media (max-width: 600px) { .gutter, textarea#code { font-size: 16px; } }
+@media (max-width: 600px) { .gutter, textarea.code { font-size: 16px; } }
 .buttons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 4px; }
 button { font: inherit; font-size: 16px; border: 1px solid var(--line); background: var(--card); color: var(--text);
   border-radius: 8px; padding: 8px 16px; cursor: pointer; min-height: 44px; }
@@ -61,3 +61,9 @@ button:disabled { opacity: .55; cursor: wait; }
 .small { font-size: 13px; color: var(--muted); font-weight: 400; }
 .output img.chart { display: block; max-width: 100%; height: auto; background: #fff; border-radius: 6px; margin: 6px 0; }
 .statement { font-weight: 600; margin: 8px 0 4px; }
+.box { margin: 14px 0 18px; }
+.box-h { font-size: 1.05em; margin: 18px 0 6px; }
+.try ul { margin: 6px 0 4px; padding-left: 20px; }
+.viva { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 14px 0; }
+.viva summary { cursor: pointer; font-weight: 600; }
+.viva li { margin: 8px 0; }

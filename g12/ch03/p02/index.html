@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Encapsulation with a private variable | Python Practice</title>
+<title>Encapsulation: BankAccount | Python Practice</title>
 <meta name="description" content="Write a Python program to show encapsulation with a BankAccount class.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Experiment 56 · Grade 12</p>
-<h1>Encapsulation with a private variable</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 12 textbook, p. 36</span></p>
-<p class="statement">Write a Python program to show encapsulation with a BankAccount class.</p><p class="task">Keep data private with a double underscore (__) and change it only through methods.</p>
+<p class="label">Experiment 50 · Grade 12</p>
+<h1>Encapsulation: BankAccount</h1>
+<p class="tags"><span class="tag book">See Grade 12 textbook, p. 36</span></p>
+<p class="statement">Write a Python program to show encapsulation with a BankAccount class.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g12/ch03/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p10/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "class BankAccount:\n    def __init__(self, balance):\n        self.__balance = balance      # private variable\n\n    def deposit(self, amount):\n        self.__balance += amount\n\n    def withdraw(self, amount):\n        if amount <= self.__balance:\n            self.__balance -= amount\n        else:\n            print(\"Insufficient balance\")\n\n    def get_balance(self):\n        return self.__balance\n\naccount = BankAccount(1000)\naccount.deposit(500)\naccount.withdraw(300)\naccount.withdraw(5000)\nprint(\"Balance:\", account.get_balance())\n# print(account.__balance)    # error: private variable\n"; const PAGE_KEY = "g12/ch03/p02/";</script>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Other amounts: change 1000, 500 and 300.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is encapsulation?</b><br>Keeping data and its methods together in a class and hiding the data from outside.</li><li><b>How do we make a variable private?</b><br>Start its name with two underscores, such as __balance.</li><li><b>How can we see a private balance from outside?</b><br>Through a method, such as get_balance().</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch03/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p18/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p02/", "boxes": [{"code": "class BankAccount:\n    def __init__(self, balance):\n        self.__balance = balance          # private\n    def deposit(self, amount):\n        self.__balance = self.__balance + amount\n    def withdraw(self, amount):\n        if amount <= self.__balance:\n            self.__balance = self.__balance - amount\n        else:\n            print(\"Insufficient balance\")\n    def get_balance(self):\n        return self.__balance\n\naccount = BankAccount(1000)\naccount.deposit(500)\naccount.withdraw(300)\naccount.withdraw(5000)\nprint(\"Balance:\", account.get_balance())\n# print(account.__balance) gives an error\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

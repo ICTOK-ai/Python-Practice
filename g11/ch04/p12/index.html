@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Queue program: insertion and deletion | Python Practice</title>
-<meta name="description" content="Write a simple program to implement a queue (insertion and deletion).">
+<title>Queue: insertion and deletion | Python Practice</title>
+<meta name="description" content="Write a simple Python program to implement a queue (insertion and deletion).">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,24 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
-<p class="label">Experiment 47 · Grade 11</p>
-<h1>Queue program: insertion and deletion</h1>
-<p class="tags"><span class="tag">Exercise</span><span class="tag book">See Grade 11 textbook, p. 66</span></p>
-<p class="statement">Write a simple program to implement a queue (insertion and deletion).</p><p class="task">Write a simple queue with a list: insert (enqueue) at the back and delete (dequeue) from the front.</p>
+<p class="label">Experiment 33 · Grade 11</p>
+<h1>Queue: insertion and deletion</h1>
+<p class="tags"><span class="tag book">See Grade 11 textbook, p. 66</span></p>
+<p class="statement">Write a simple Python program to implement a queue (insertion and deletion).</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
-
-<nav class="pager"><a href="../../../g11/ch04/p07/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p20/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "queue = []\n\n# Insertion (enqueue)\nqueue.append(\"Customer 1\")\nqueue.append(\"Customer 2\")\nqueue.append(\"Customer 3\")\nprint(\"Queue:\", queue)\n\n# Deletion (dequeue)\nfirst = queue.pop(0)\nprint(\"Removed:\", first)\nprint(\"Queue:\", queue)\n"; const PAGE_KEY = "g11/ch04/p12/";</script>
+<section class="box" data-box="0"><h2 class="box-h">Using a list</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section><section class="box" data-box="1"><h2 class="box-h">Using the Queue module</h2>
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<div class="try"><b>Examiner may change it (variants):</b><ul><li>Queue of customers or patients: change the names.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a queue?</b><br>A list where the first item added is removed first (FIFO), like a line at a ticket window.</li><li><b>Why do we use pop(0) for a queue?</b><br>pop(0) removes the first item, which is the front of the queue.</li><li><b>Which methods add and remove items in the Queue module?</b><br>put() adds an item, get() removes the front item.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch04/p11/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p20/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch04/p12/", "boxes": [{"code": "queue = []\nqueue.append(\"Hira\")\nqueue.append(\"Junaid\")\nqueue.append(\"Maryam\")\nprint(\"Queue:\", queue)\nfirst = queue.pop(0)\nprint(\"Removed:\", first)\nprint(\"Queue now:\", queue)\n", "file": ""}, {"code": "from queue import Queue\nq = Queue()\nq.put(\"Hira\")\nq.put(\"Junaid\")\nq.put(\"Maryam\")\nprint(\"Front:\", q.queue[0])\nfirst = q.get()\nprint(\"Removed:\", first)\nprint(\"Queue now:\", list(q.queue))\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

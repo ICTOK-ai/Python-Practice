@@ -1,0 +1,1875 @@
+# Practical notebook, revision 4 (approved 2026-12-10). Single source. File order = page order.
+# Blocks: "@@ section NAME", "@@ concept CPn", "@@ <grade> <ch> <p>" (experiment; QR id).
+# Experiment fields: kind (exp|basic), ap (yes = Additional Practice), title, statement, note, inputs (" ;; " between values),
+#   variants ("- " lines), viva ("Q: ... || A: ..." lines), then code: / codeL: label / codeR: label / module: (left box saved as a file).
+# Concept lines: H: heading, P: paragraph, B: bullet, C: code that is run (output shown) ... END, S: code not run ... END
+
+@@ section GRADE 11
+
+@@ concept CP1
+title: Python Basics: print, comments, variables and input
+P: A program is a set of instructions for the computer. In this note book we write Python programs in IDLE.
+H: 1. print() shows text or values on the screen
+C:
+print("Hello, Pakistan")
+print("I am learning Python")
+END
+H: 2. Comments start with #. Python ignores them. They explain the code.
+S:
+# This line is a comment. Python does not run it.
+END
+H: 3. A variable stores a value. We give it a name.
+C:
+name = "Ali"
+age = 17
+print("Name:", name)
+print("Age:", age)
+END
+H: 4. input() takes a value from the user
+P: input() always gives text. Use int() for a whole number and float() for a decimal number.
+S:
+name = input("Please enter your name: ")
+age = int(input("Please enter your age: "))
+marks = float(input("Please enter your marks: "))
+END
+B: A comma (,) in print() puts a space between items.
+B: + joins two pieces of text: "Good" + " Morning" gives Good Morning.
+
+@@ g11 ch02 p01
+kind: exp
+title: Welcome message and student details
+statement: Write a Python program that shows a welcome message, your name, class, college name and roll number on the screen.
+viva:
+Q: What does the print() function do? || A: It shows text or values on the screen.
+Q: Why do we write text inside quotation marks? || A: Text (a string) must be inside quotes so Python knows it is text and not a command.
+code:
+print("Welcome to Python Programming")
+print("Name: Muhammad Ali")
+print("Class: ICS Part 1")
+print("College: Government College")
+print("Roll Number: 30")
+
+@@ g11 ch02 p04
+kind: exp
+title: Input and output: name, age and percentage
+statement: Write a Python program that takes your name, age and percentage from the user and displays them.
+inputs: Ayesha ;; 17 ;; 85.5
+viva:
+Q: What does the input() function do? || A: It shows a message, waits for the user to type a value and gives that value to the program.
+Q: Why do we use int() and float() with input()? || A: input() always gives text. int() changes it into a whole number and float() into a decimal number.
+Q: What happens if the user types a word when int() is used? || A: The program stops with a ValueError.
+code:
+name = input("Please enter your name: ")
+age = int(input("Please enter your age: "))
+percentage = float(input("Please enter your percentage: "))
+print("Name:", name)
+print("Age:", age)
+print("Percentage:", percentage)
+
+@@ concept CP2
+title: Operators
+P: Operators are symbols that do work on values. a and b are called operands.
+H: 1. Arithmetic operators
+C:
+a = 10
+b = 3
+print(a + b)    # addition
+print(a - b)    # subtraction
+print(a * b)    # multiplication
+print(a / b)    # division
+print(a // b)   # floor division (no decimals)
+print(a % b)    # remainder
+print(a ** b)   # power
+END
+H: 2. Comparison operators give True or False
+P: >  <  ==  !=  >=  <=      Example: 10 > 3 is True, 10 == 3 is False
+H: 3. Assignment operators
+P: =  +=  -=  *=  /=      Example: n = n + 2 can also be written n += 2
+H: 4. Logical operators: and, or, not
+P: and is True only when both sides are True. or is True when any side is True. not changes True to False.
+H: 5. Order of operations
+P: First ( ), then **, then * / // %, then + -.   Example: 5 + 3 * 2 = 11 but (5 + 3) * 2 = 16
+
+@@ g11 ch02 p08
+kind: exp
+title: Arithmetic operations on two numbers
+statement: Write a Python program that takes two numbers from the user and performs all arithmetic operations on them.
+inputs: 17 ;; 5
+variants:
+- Three numbers: add c = int(input("Please enter third number: ")) and use a + b + c.
+- Sum and average only: print("Sum =", a + b) and print("Average =", (a + b) / 2).
+viva:
+Q: What is the difference between / and //? || A: / gives the answer with decimals (17 / 5 = 3.4). // gives only the whole number part (17 // 5 = 3).
+Q: What does % give? || A: The remainder. 17 % 5 = 2.
+Q: Which operator is used for power? || A: ** (2 ** 3 = 8).
+code:
+a = int(input("Please enter first number: "))
+b = int(input("Please enter second number: "))
+print("Sum =", a + b)
+print("Difference =", a - b)
+print("Product =", a * b)
+print("Division =", a / b)
+print("Floor Division =", a // b)
+print("Remainder =", a % b)
+print("Power =", a ** b)
+
+@@ concept CP3
+title: Decisions: if, if-else, short-hand if-else, if-elif-else
+P: A program can choose what to do. It checks a condition. A condition is True or False.
+H: 1. if: runs the lines only when the condition is True
+C:
+temperature = 35
+if temperature > 30:
+    print("It is a hot day")
+END
+H: 2. if-else: one of two choices
+C:
+temperature = 20
+if temperature > 30:
+    print("It is a hot day")
+else:
+    print("It is not a hot day")
+END
+H: 3. Short-hand if-else: if-else in one line
+C:
+temperature = 20
+print("Hot") if temperature > 30 else print("Not hot")
+END
+H: 4. if-elif-else: many choices
+C:
+temperature = 15
+if temperature > 30:
+    print("Hot")
+elif temperature > 20:
+    print("Warm")
+else:
+    print("Cold")
+END
+B: Put a colon (:) at the end of if, elif and else lines.
+B: The lines inside if or else start with 4 spaces (indentation).
+
+@@ g11 ch02 p61
+kind: exp
+title: Positive, negative or zero
+statement: Write a Python program that takes a number from the user and checks whether it is positive, negative or zero using if-elif-else.
+inputs: -7
+viva:
+Q: When do we use if-elif-else? || A: When there are more than two choices.
+Q: How many blocks run in an if-elif-else statement? || A: Only one. Python runs the first block whose condition is True.
+code:
+n = int(input("Please enter a number: "))
+if n > 0:
+    print("Number is positive")
+elif n < 0:
+    print("Number is negative")
+else:
+    print("Number is zero")
+
+@@ g11 ch02 p49
+kind: exp
+title: Even or odd
+statement: Write a Python program that takes a number from the user and checks whether it is even or odd.
+inputs: 8
+variants:
+- Multiple of 5 or not: change n % 2 == 0 to n % 5 == 0, and the messages.
+- Divisible by 3 and 5: use if n % 3 == 0 and n % 5 == 0:
+viva:
+Q: What does n % 2 give? || A: The remainder when n is divided by 2. It is 0 for an even number and 1 for an odd number.
+Q: What is short-hand if-else? || A: An if-else written in one line: value1 if condition else value2.
+Q: How will you check whether a number is a multiple of 5? || A: if n % 5 == 0:
+codeL: Using if-else
+n = int(input("Please enter a number: "))
+if n % 2 == 0:
+    print("Number is even")
+else:
+    print("Number is odd")
+codeR: Using short-hand if-else
+n = int(input("Please enter a number: "))
+result = "even" if n % 2 == 0 else "odd"
+print("Number is", result)
+
+@@ g11 ch02 p20
+kind: exp
+title: Weather advice
+statement: Write a Python program that takes the weather from the user. If it is sunny, display "Wear sunglasses". If it is rainy, display "Take an umbrella". If it is cold, display "Wear a jacket". Otherwise display "Enjoy your day".
+inputs: rainy
+viva:
+Q: Why do we use == and not = in the condition? || A: == compares two values. = puts a value into a variable.
+Q: When does the else block run? || A: When none of the conditions above it is True.
+code:
+weather = input("Please enter the weather (sunny/rainy/cold): ")
+if weather == "sunny":
+    print("Wear sunglasses")
+elif weather == "rainy":
+    print("Take an umbrella")
+elif weather == "cold":
+    print("Wear a jacket")
+else:
+    print("Enjoy your day")
+
+@@ g11 ch02 p47
+kind: exp
+title: BMI (Body Mass Index)
+statement: Write a Python program that takes weight and height from the user and calculates the BMI.
+inputs: 60 ;; 1.7
+variants:
+- Show the BMI category: after the BMI, add if bmi < 18.5: print("Underweight"), elif bmi < 25: print("Normal"), else: print("Overweight").
+viva:
+Q: What is the formula of BMI? || A: BMI = weight / (height x height), with weight in kg and height in metres.
+Q: Why do we use float() here? || A: Weight and height can have decimals, such as 1.7.
+Q: How can we show the BMI with only 2 decimal places? || A: Use round(): print("Your BMI is", round(bmi, 2)).
+code:
+weight = float(input("Please enter your weight in kg: "))
+height = float(input("Please enter your height in metres: "))
+bmi = weight / (height * height)
+print("Your BMI is", bmi)
+
+@@ g11 ch02 p80
+kind: exp
+title: Pass or Fail
+statement: Write a Python program that takes marks from the user and displays Pass or Fail. (Pass marks are 33.)
+inputs: 45
+variants:
+- Pass marks 40: change 33 to 40.
+- Use percentage: take obtained and total marks, find percentage = obtained / total * 100, then check percentage >= 33.
+viva:
+Q: Which operator means "greater than or equal to"? || A: >=
+Q: Write the short-hand if-else for this program. || A: print("Pass") if marks >= 33 else print("Fail")
+codeL: Using if-else
+marks = int(input("Please enter marks: "))
+if marks >= 33:
+    print("Pass")
+else:
+    print("Fail")
+codeR: Using short-hand if-else
+marks = int(input("Please enter marks: "))
+result = "Pass" if marks >= 33 else "Fail"
+print(result)
+
+@@ g11 ch02 p81
+kind: exp
+title: Greatest and smallest of three numbers
+statement: Write a Python program that takes three numbers from the user and displays the greatest number and the smallest number.
+inputs: 12 ;; 45 ;; 7
+variants:
+- Greatest of two numbers: remove c and use if a > b: ... else: ...
+- Greatest of four numbers: add d, and use a > b and a > c and a > d (same for b and c).
+viva:
+Q: What does the and operator do? || A: It gives True only when both conditions are True.
+Q: What will you change to find the smallest number? || A: Change every > into <.
+codeL: Greatest number
+a = int(input("Please enter first number: "))
+b = int(input("Please enter second number: "))
+c = int(input("Please enter third number: "))
+if a > b and a > c:
+    print("Greatest number is", a)
+elif b > c:
+    print("Greatest number is", b)
+else:
+    print("Greatest number is", c)
+codeR: Smallest number
+a = int(input("Please enter first number: "))
+b = int(input("Please enter second number: "))
+c = int(input("Please enter third number: "))
+if a < b and a < c:
+    print("Smallest number is", a)
+elif b < c:
+    print("Smallest number is", b)
+else:
+    print("Smallest number is", c)
+
+@@ g11 ch02 p70
+kind: exp
+ap: yes
+title: Result card: percentage and grade
+statement: Write a Python program that takes obtained marks and total marks from the user and displays the percentage and grade.
+inputs: 440 ;; 550
+variants:
+- Other grade limits: change the numbers 80, 70, 60, 50 and 33.
+- Three subjects: take m1, m2 and m3, then obtained = m1 + m2 + m3 and total = 300.
+viva:
+Q: How is percentage calculated? || A: percentage = obtained / total * 100
+Q: Why is the order of conditions important here? || A: Python checks from the top. If 50 were checked first, a student with 90 would get grade C.
+Q: When will "Fail" be printed? || A: When the percentage is less than 33.
+code:
+obtained = int(input("Please enter obtained marks: "))
+total = int(input("Please enter total marks: "))
+percentage = obtained / total * 100
+print("Percentage:", percentage)
+if percentage >= 80:
+    print("Grade: A+")
+elif percentage >= 70:
+    print("Grade: A")
+elif percentage >= 60:
+    print("Grade: B")
+elif percentage >= 50:
+    print("Grade: C")
+elif percentage >= 33:
+    print("Grade: D")
+else:
+    print("Fail")
+
+@@ g11 ch02 p82
+kind: exp
+title: Vowel or not
+statement: Write a Python program that takes a character from the user and displays whether it is a vowel or not.
+inputs: e
+variants:
+- Vowel or consonant: change the else message to print("It is a consonant").
+- Small letters only: use "aeiou" instead of "aeiouAEIOU".
+viva:
+Q: What does the in operator do? || A: It checks whether a value is present inside a string or list.
+Q: Name the five vowels. || A: a, e, i, o, u
+codeL: Using in
+ch = input("Please enter a character: ")
+if ch in "aeiouAEIOU":
+    print("It is a vowel")
+else:
+    print("It is not a vowel")
+codeR: Using or
+ch = input("Please enter a character: ")
+if ch == "a" or ch == "e" or ch == "i" \
+   or ch == "o" or ch == "u":
+    print("It is a vowel")
+else:
+    print("It is not a vowel")
+
+@@ concept CP4
+title: Loops: while, for and range()
+P: A loop repeats some lines again and again. It saves us from writing the same line many times.
+H: 1. while loop: repeats while the condition is True
+C:
+n = 1
+while n <= 5:
+    print(n)
+    n = n + 1
+END
+B: Always change the variable inside the loop (n = n + 1). Otherwise the loop never stops.
+H: 2. for loop: takes each item one by one
+C:
+friends = ["Ali", "Sara", "Usman"]
+for friend in friends:
+    print("Hello", friend)
+END
+H: 3. range(start, stop, step) gives a series of numbers
+B: range(1, 6) gives 1 2 3 4 5 (the stop value is not included)
+B: range(2, 11, 2) gives 2 4 6 8 10
+B: range(10, 0, -1) gives 10 9 8 7 6 5 4 3 2 1
+H: 4. end=" " prints on the same line
+C:
+for n in range(1, 6):
+    print(n, end=" ")
+END
+
+@@ g11 ch02 p22
+kind: exp
+title: Counting from 1 to 10
+statement: Write a Python program that prints counting from 1 to 10.
+variants:
+- Reverse counting 10 to 1: while: n = 10, while n >= 1, n = n - 1. for: range(10, 0, -1).
+- Counting 1 to N: add N = int(input("Please enter a number: ")) and use n <= N or range(1, N + 1).
+viva:
+Q: What is a loop? || A: A loop repeats some lines again and again.
+Q: Why do we write range(1, 11) and not range(1, 10)? || A: The stop value is not included, so range(1, 11) gives 1 to 10.
+Q: What happens if we forget n = n + 1 in the while loop? || A: n always stays 1, so the loop never stops (infinite loop).
+codeL: Using while loop
+n = 1
+while n <= 10:
+    print(n)
+    n = n + 1
+codeR: Using for loop
+for n in range(1, 11):
+    print(n)
+
+@@ g11 ch02 p62
+kind: exp
+title: Odd numbers from 1 to 100 with count
+statement: Write a Python program using a while loop that prints all the odd numbers between 1 and 100. Also count and print the total number of odd numbers.
+variants:
+- Odd numbers from 11 to 97: change n = 1 to n = 11, and n <= 100 to n <= 97.
+- Even numbers from 2 to 50: change n = 1 to n = 2, and 100 to 50.
+- Sum instead of count: write total = 0 before the loop and total = total + n inside it.
+viva:
+Q: Why do we add 2 to n each time? || A: Odd numbers are 2 apart (1, 3, 5 ...), so n = n + 2 gives the next odd number.
+Q: What is the job of count? || A: It counts how many numbers are printed. It starts at 0 and 1 is added each time.
+Q: What will you change to print odd numbers from 11 to 97? || A: Start with n = 11 and use the condition n <= 97.
+code:
+n = 1
+count = 0
+while n <= 100:
+    print(n, end=" ")
+    count = count + 1
+    n = n + 2
+print()
+print("Total odd numbers:", count)
+
+@@ g11 ch02 p51
+kind: exp
+title: Print even numbers and count odd numbers from 1 to 20
+statement: Write a Python program that prints the even numbers and counts the odd numbers from 1 to 20 using a while loop.
+variants:
+- Print odd and count even: change n % 2 == 0 to n % 2 != 0, and the messages.
+- From 1 to 50: change 20 to 50.
+viva:
+Q: How do we check that a number is even? || A: n % 2 == 0
+Q: Why is n = n + 1 used here and not n = n + 2? || A: We must check every number from 1 to 20, so we move one number at a time.
+code:
+n = 1
+odd_count = 0
+while n <= 20:
+    if n % 2 == 0:
+        print(n, end=" ")
+    else:
+        odd_count = odd_count + 1
+    n = n + 1
+print()
+print("Total odd numbers:", odd_count)
+
+@@ g11 ch02 p52
+kind: exp
+title: range(): even numbers and multiples of 3
+statement: Write a Python program using a for loop and range() that prints the even numbers from 2 to 10 and the first 10 multiples of 3.
+variants:
+- Multiples of 5 up to 50: range(5, 51, 5).
+- Numbers from 10 down to 1: range(10, 0, -1).
+viva:
+Q: What are the three values in range(2, 11, 2)? || A: start = 2, stop = 11 (not included), step = 2.
+Q: Write range() for the first 10 multiples of 4. || A: range(4, 41, 4)
+code:
+print("Even numbers from 2 to 10:")
+for n in range(2, 11, 2):
+    print(n, end=" ")
+print()
+print("First 10 multiples of 3:")
+for n in range(3, 31, 3):
+    print(n, end=" ")
+print()
+
+@@ g11 ch02 p72
+kind: exp
+title: Odd numbers from 17 to 97
+statement: Write a Python program using a while loop that prints all the odd numbers between 17 and 97.
+variants:
+- Odd numbers from 11 to 99: change 17 to 11 and 97 to 99.
+- Even numbers from 18 to 96: change 17 to 18 and 97 to 96.
+- Reverse order (97 down to 17): n = 97, while n >= 17, n = n - 2.
+viva:
+Q: What is the first and the last number printed? || A: First 17, last 97.
+Q: What will you change to print even numbers from 18 to 96? || A: Start with n = 18 and use n <= 96.
+code:
+n = 17
+while n <= 97:
+    print(n, end=" ")
+    n = n + 2
+print()
+
+@@ g11 ch02 p83
+kind: exp
+title: Display series
+statement: Write a Python program that displays these series: 1 2 3 ... 10,  2 4 6 ... 50,  49 47 45 ... 1  and  1 4 9 ... 100.
+variants:
+- Series 5 10 15 ... 100: range(5, 101, 5).
+- Cubes 1 8 27 ... 1000: print(n * n * n, end=" ").
+- Any other series: change the start, stop and step in range().
+viva:
+Q: Why is the step -2 in the third series? || A: The series goes down by 2 each time (49, 47, 45 ...).
+Q: How do we get 1 4 9 ... 100? || A: Take n from 1 to 10 and print n * n.
+Q: Write range() for 3 6 9 ... 30. || A: range(3, 31, 3)
+code:
+for n in range(1, 11):
+    print(n, end=" ")
+print()
+for n in range(2, 51, 2):
+    print(n, end=" ")
+print()
+for n in range(49, 0, -2):
+    print(n, end=" ")
+print()
+for n in range(1, 11):
+    print(n * n, end=" ")
+print()
+
+@@ g11 ch02 p84
+kind: exp
+title: Sum of series
+statement: Write a Python program that displays the sum of these series: 1+2+3+...+10,  2+4+6+...+50,  49+47+...+1  and  1+4+9+...+100.
+variants:
+- 1+2+3+...+100: range(1, 101).
+- 11+13+15+...+97: range(11, 98, 2).
+- Average of a series: count the numbers too, then print(total / count).
+viva:
+Q: Why do we write total = 0 before the loop? || A: total must start from 0. Each number is then added to it.
+Q: What does total = total + n do? || A: It adds the new number n to the old total.
+Q: What will you change for the sum 11 + 13 + ... + 97? || A: Use range(11, 98, 2).
+code:
+total = 0
+for n in range(1, 11):
+    total = total + n
+print("Sum of 1+2+...+10 =", total)
+total = 0
+for n in range(2, 51, 2):
+    total = total + n
+print("Sum of 2+4+...+50 =", total)
+total = 0
+for n in range(49, 0, -2):
+    total = total + n
+print("Sum of 49+47+...+1 =", total)
+total = 0
+for n in range(1, 11):
+    total = total + n * n
+print("Sum of 1+4+9+...+100 =", total)
+
+@@ g11 ch02 p85
+kind: exp
+title: Table of a number
+statement: Write a Python program that takes a number from the user and displays its table.
+inputs: 7
+variants:
+- Table up to 20: change 10 to 20 (range(1, 21)).
+- Table in reverse (10 down to 1): i = 10, while i >= 1, i = i - 1.
+viva:
+Q: How many times does the loop run? || A: 10 times, for i = 1 to 10.
+Q: What will you change to print the table up to 20? || A: Use i <= 20, or range(1, 21).
+codeL: Using while loop
+n = int(input("Please enter a number: "))
+i = 1
+while i <= 10:
+    print(n, "x", i, "=", n * i)
+    i = i + 1
+codeR: Using for loop
+n = int(input("Please enter a number: "))
+for i in range(1, 11):
+    print(n, "x", i, "=", n * i)
+
+@@ g11 ch02 p73
+kind: exp
+title: Factorial of a number
+statement: Write a Python program that takes a number from the user and displays its factorial.
+inputs: 5
+variants:
+- Factorial of a fixed number: write n = 5 instead of input().
+- Sum from 1 to n: start total = 0 and use total = total + i.
+viva:
+Q: What is the factorial of 5? || A: 5! = 5 x 4 x 3 x 2 x 1 = 120
+Q: Why does fact start from 1 and not 0? || A: We multiply. Anything multiplied by 0 is 0, so the answer would always be 0.
+Q: What is the factorial of 0? || A: 1
+codeL: Using while loop
+n = int(input("Please enter a number: "))
+fact = 1
+i = 1
+while i <= n:
+    fact = fact * i
+    i = i + 1
+print("Factorial of", n, "is", fact)
+codeR: Using for loop
+n = int(input("Please enter a number: "))
+fact = 1
+for i in range(1, n + 1):
+    fact = fact * i
+print("Factorial of", n, "is", fact)
+
+@@ concept CP5
+title: Functions and Libraries
+P: A function is a block of code with a name. We write it once and use (call) it many times.
+H: 1. Make a function with def, then call it by its name
+C:
+def welcome():
+    print("Welcome to Python")
+welcome()
+END
+H: 2. Parameter: a value we send to the function
+C:
+def greet(name):
+    print("Hello", name)
+greet("Ali")
+END
+H: 3. return: the function sends an answer back
+C:
+def add(a, b):
+    return a + b
+print(add(4, 6))
+END
+H: 4. Libraries: ready-made functions. We use them with import.
+C:
+import statistics
+print(statistics.mean([2, 4, 6]))
+END
+B: random gives random numbers: random.randint(1, 6)
+B: datetime gives the date and time: datetime.datetime.now()
+B: A package is a folder of modules, such as ecommerce with a products module.
+
+@@ g11 ch02 p86
+kind: basic
+title: A simple function
+statement: Write a Python program that makes a function welcome() and calls it two times.
+viva:
+Q: Which keyword is used to make a function? || A: def
+Q: What is meant by calling a function? || A: Writing its name with brackets, such as welcome(), so that its code runs.
+code:
+def welcome():
+    print("Welcome to Python")
+    print("Functions save our time")
+
+welcome()
+welcome()
+
+@@ g11 ch02 p87
+kind: basic
+title: Function with a parameter
+statement: Write a Python program that makes a function greet(name) and calls it with different names. Also use a default value.
+viva:
+Q: What is a parameter? || A: A variable in the brackets of a function. It receives the value sent to the function.
+Q: What is a default parameter? || A: A parameter with a value already given. It is used when no value is sent, such as name = "Student".
+code:
+def greet(name = "Student"):
+    print("Hello", name)
+
+greet("Ali")
+greet("Sara")
+greet()
+
+@@ g11 ch02 p88
+kind: basic
+title: Function that returns a value
+statement: Write a Python program that makes a function square(n) which returns the square of a number entered by the user.
+inputs: 6
+viva:
+Q: What does return do? || A: It sends the answer of the function back to the line that called it.
+Q: What is the difference between print and return in a function? || A: print only shows the value. return gives the value back so it can be stored or used again.
+code:
+def square(n):
+    return n * n
+
+num = int(input("Please enter a number: "))
+result = square(num)
+print("Square of", num, "is", result)
+
+@@ g11 ch02 p26
+kind: exp
+title: Function add(a, b)
+statement: Write a Python program with a function add(a, b) that returns the sum of two numbers entered by the user.
+inputs: 25 ;; 17
+variants:
+- Subtract or multiply: make def subtract(a, b): return a - b (or a * b).
+- Average: return (a + b) / 2
+- Area of a rectangle: def area(length, width): return length * width
+viva:
+Q: How many parameters does add() have? || A: Two: a and b.
+Q: Why is a function useful? || A: We write the code once and use it many times. The program becomes short and easy to read.
+code:
+def add(a, b):
+    return a + b
+
+x = int(input("Please enter first number: "))
+y = int(input("Please enter second number: "))
+print("Sum is", add(x, y))
+
+@@ g11 ch02 p53
+kind: exp
+title: Largest number in a list using a function
+statement: Write a Python program that finds the largest number in a list using a function.
+variants:
+- Smallest number: change n > largest to n < largest (and the names).
+- Sum and average: total = 0, add each n, then return total / len(numbers).
+viva:
+Q: Why do we start with largest = numbers[0]? || A: We take the first number as the largest, then compare every number with it.
+Q: What does len() give? || A: The number of items in a list.
+Q: Which built-in function also finds the largest value? || A: max(), such as max(marks).
+code:
+def find_largest(numbers):
+    largest = numbers[0]
+    for n in numbers:
+        if n > largest:
+            largest = n
+    return largest
+
+marks = [45, 78, 32, 90, 66]
+print("List:", marks)
+print("Largest number is", find_largest(marks))
+
+@@ g11 ch01 p01
+kind: exp
+title: Unit test for a simple function
+statement: Write a unit test for a simple function.
+viva:
+Q: What is a unit test? || A: A small test that checks one part (unit) of a program, such as one function.
+Q: What does assert do? || A: It checks a condition. If the condition is False, the program stops with an AssertionError.
+code:
+def square(n):
+    return n * n
+
+def test_square():
+    assert square(4) == 16
+    assert square(0) == 0
+    assert square(-3) == 9
+    print("All tests passed")
+
+test_square()
+
+@@ concept CP6
+title: Modules and the main function
+P: A module is a Python file (.py) that has functions. We can use these functions in another file with import.
+B: Save both files in the same folder.
+B: import calculator  (write the file name without .py)
+B: Use a function as calculator.add(5, 3)
+H: The main function
+P: Many programs keep their main steps in a function called main(). The line if __name__ == "__main__": runs main() only when we run this file directly.
+S:
+def main():
+    print("Program started")
+
+if __name__ == "__main__":
+    main()
+END
+
+@@ g11 ch02 p56
+kind: exp
+title: Calculator module
+statement: Create a module calculator.py with functions add(a, b) and subtract(a, b). Use the module in another program main.py.
+note: Save both files in the same folder. Run main.py.
+variants:
+- Add multiply and divide: write def multiply(a, b): return a * b in calculator.py and call calculator.multiply(10, 5).
+viva:
+Q: What is a module? || A: A Python file that has functions which other programs can use.
+Q: How do we use a module? || A: With import and the file name, such as import calculator.
+module: calculator.py
+codeL: calculator.py
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+codeR: main.py
+import calculator
+
+print("Sum:", calculator.add(10, 5))
+print("Difference:", calculator.subtract(10, 5))
+
+@@ concept CP7
+title: Lists and Tuples
+P: A list stores many values in one variable. It is written in [ ]. Each item has an index number that starts from 0.
+C:
+fruits = ["apple", "banana", "mango"]
+print(fruits[0])       # first item
+print(fruits[-1])      # last item
+fruits.append("grapes")
+fruits[1] = "orange"
+print(fruits)
+END
+B: append() adds at the end, insert() adds at a position, remove() deletes a value, sort() arranges in order.
+B: Slicing: list[1:3] gives items at index 1 and 2.
+H: Tuple
+P: A tuple is like a list but it cannot be changed. It is written in ( ).
+C:
+colours = ("red", "green", "blue")
+print(colours[1])
+print(len(colours))
+END
+
+@@ g11 ch02 p89
+kind: basic
+title: List of marks
+statement: Write a Python program that makes a list of 5 marks. Show the first mark, add a mark, remove a mark, and show the number of marks and the total.
+viva:
+Q: What is the index of the first item of a list? || A: 0
+Q: What is the difference between append() and remove()? || A: append() adds an item at the end. remove() deletes an item.
+code:
+marks = [56, 72, 81, 45, 90]
+print("Marks:", marks)
+print("First mark:", marks[0])
+marks.append(66)
+print("After append:", marks)
+marks.remove(45)
+print("After remove:", marks)
+print("Number of marks:", len(marks))
+print("Total marks:", sum(marks))
+
+@@ g11 ch02 p54
+kind: exp
+title: Favourite books list
+statement: Write a Python program for a list of favourite books. Add a book, replace a book, remove a book and join two lists, then print the list.
+variants:
+- Any other list: use fruits, students or cities instead of books.
+- Add at a position: books.insert(0, "Alif") puts a book at the start.
+viva:
+Q: How do we replace an item in a list? || A: Give a new value at its index, such as books[1] = "Aangan".
+Q: How do we join two lists? || A: With +, such as books + new_books.
+code:
+books = ["Peer-e-Kamil", "Raja Gidh", "Udaas Naslain"]
+print("My books:", books)
+books.append("Alif")
+print("After adding:", books)
+books[1] = "Aangan"
+print("After replacing:", books)
+books.remove("Udaas Naslain")
+print("After removing:", books)
+new_books = ["Shahab Nama", "Jannat Kay Pattay"]
+all_books = books + new_books
+print("All books:", all_books)
+
+@@ g11 ch02 p55
+kind: exp
+title: Indexing and slicing
+statement: Write a Python program to perform indexing and slicing on a list, a tuple and a string.
+viva:
+Q: What does a negative index mean? || A: It counts from the end. -1 is the last item.
+Q: What does numbers[1:4] give? || A: Items at index 1, 2 and 3. The stop index 4 is not included.
+code:
+numbers = [10, 20, 30, 40, 50]
+print(numbers[0], numbers[-1])
+print(numbers[1:4])
+
+colours = ("red", "green", "blue", "white")
+print(colours[1], colours[-1])
+print(colours[0:2])
+
+word = "PYTHON"
+print(word[0], word[-1])
+print(word[0:3])
+
+@@ concept CP8
+title: Algorithms (Chapter 3)
+P: An algorithm is a list of clear steps to solve a problem. The questions on this page come in the theory paper. Learn the steps.
+B: Flowchart: a picture of an algorithm. Oval = start/end, parallelogram = input/output, rectangle = process, diamond = decision.
+B: Generate and test: make a possible answer, test it, and repeat until the right answer is found.
+B: Euclidean algorithm (GCD): divide the big number by the small one. Replace them with (small number, remainder). Repeat until the remainder is 0. GCD(48, 18) = 6.
+B: Greedy algorithm: take the best choice at each step. Coin change for 36 with coins 25, 10, 5, 1: 25 + 10 + 1.
+B: Dynamic programming: save answers of small parts and use them again (Fibonacci: 0 1 1 2 3 5 8).
+B: Bubble sort: compare two neighbours and swap them if they are in the wrong order. Repeat.
+B: Selection sort: find the smallest item and put it first. Repeat for the rest.
+B: Merge sort: divide the list into halves, sort each half, then merge them.
+B: Linear search: check items one by one from the start.
+B: Binary search: works on a sorted list. Check the middle item, then search only the left or right half.
+B: BFS (breadth first search) visits a tree level by level and uses a queue. DFS (depth first search) goes deep first and uses a stack.
+
+@@ concept CP9
+title: Data Structures (Chapter 4)
+P: A data structure is a way to store and arrange data so we can use it easily.
+B: List: items in order. We can insert, remove, pop and search.
+B: Stack: last in, first out (LIFO), like a pile of plates. push = add on top, pop = take from top.
+B: Queue: first in, first out (FIFO), like a line at a ticket window. enqueue = add at the end, dequeue = remove from the front.
+B: Linked list: each node keeps data and a link to the next node.
+B: Tree: nodes in levels. The top node is the root.
+B: Graph: nodes (vertices) joined by lines (edges), such as cities joined by roads.
+H: Choosing a data structure
+P: Undo button: stack. Printer jobs: queue. Family tree: tree. Road map: graph.
+H: Two names for one list
+C:
+a = [1, 2, 3]
+b = a
+b.append(4)
+print(a)
+END
+P: b = a does not make a copy. Both names point to the same list, so a also changes.
+
+@@ g11 ch04 p13
+kind: basic
+title: List operations: insert, remove, pop and search
+statement: Write a Python program that inserts, removes and pops items in a list, and searches for an item with in.
+viva:
+Q: What is the difference between remove() and pop()? || A: remove() deletes a given value. pop() deletes the item at an index (the last item if no index is given) and returns it.
+Q: What does insert(1, "Hina") do? || A: It puts "Hina" at index 1.
+code:
+names = ["Ali", "Sara", "Usman"]
+names.insert(1, "Hina")
+print("After insert:", names)
+names.remove("Usman")
+print("After remove:", names)
+last = names.pop()
+print("Popped:", last)
+print("List now:", names)
+if "Ali" in names:
+    print("Ali is in the list")
+else:
+    print("Ali is not in the list")
+
+@@ g11 ch04 p11
+kind: exp
+title: Stack: push and pop
+statement: Explain the operations on a stack with a real-life example and Python code (push, pop, peek, size and empty).
+variants:
+- Stack of plates: use plates instead of books.
+- Message for an empty stack: before pop, write if len(stack) == 0: print("Stack is empty").
+viva:
+Q: What is a stack? Give a real-life example. || A: A list where the last item added is removed first (LIFO). Example: a pile of books.
+Q: Which list methods are used for push and pop? || A: append() for push, pop() for pop.
+Q: What is peek? || A: Seeing the top item without removing it: stack[-1].
+code:
+stack = []
+stack.append("Maths book")       # push
+stack.append("Physics book")     # push
+stack.append("English book")     # push
+print("Stack:", stack)
+print("Top book:", stack[-1])    # peek
+book = stack.pop()               # pop
+print("Popped:", book)
+print("Stack now:", stack)
+print("Size of stack:", len(stack))
+if len(stack) == 0:
+    print("Stack is empty")
+else:
+    print("Stack is not empty")
+
+@@ g11 ch04 p12
+kind: exp
+title: Queue: insertion and deletion
+statement: Write a simple Python program to implement a queue (insertion and deletion).
+variants:
+- Queue of customers or patients: change the names.
+viva:
+Q: What is a queue? || A: A list where the first item added is removed first (FIFO), like a line at a ticket window.
+Q: Why do we use pop(0) for a queue? || A: pop(0) removes the first item, which is the front of the queue.
+Q: Which methods add and remove items in the Queue module? || A: put() adds an item, get() removes the front item.
+codeL: Using a list
+queue = []
+queue.append("Hira")
+queue.append("Junaid")
+queue.append("Maryam")
+print("Queue:", queue)
+first = queue.pop(0)
+print("Removed:", first)
+print("Queue now:", queue)
+codeR: Using the Queue module
+from queue import Queue
+q = Queue()
+q.put("Hira")
+q.put("Junaid")
+q.put("Maryam")
+print("Front:", q.queue[0])
+first = q.get()
+print("Removed:", first)
+print("Queue now:", list(q.queue))
+
+@@ g11 ch04 p20
+kind: exp
+ap: yes
+title: Linked list
+statement: Write a Python program to create a linked list and visit all its nodes.
+viva:
+Q: What is a node? || A: A part of a linked list that keeps data and the link to the next node.
+Q: How do we know the list has ended? || A: The last node's link is None.
+code:
+# Each node is [data, position of the next node]
+nodes = [["Ali", 2], ["Usman", None], ["Sara", 1]]
+current = 0                          # start (head) node
+while current != None:
+    print("Visit", nodes[current][0])
+    current = nodes[current][1]      # go to the next node
+print("End of linked list")
+
+@@ g11 ch04 p21
+kind: exp
+ap: yes
+title: Search for a node in a tree
+statement: Write a Python program to search for a node in a tree.
+viva:
+Q: What is the root of a tree? || A: The top node. The tree starts from it.
+Q: Which search is used here? || A: Breadth first search (BFS). It checks the tree level by level with a queue.
+code:
+# children[n] is the list of children of node n
+children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
+target = 6
+queue = [0]                    # start from the root node 0
+found = False
+while len(queue) > 0 and found == False:
+    node = queue.pop(0)
+    print("Checking node", node)
+    if node == target:
+        print("Node", target, "found")
+        found = True
+    else:
+        queue = queue + children[node]
+
+@@ g11 ch04 p22
+kind: exp
+ap: yes
+title: Graph: a network of cities
+statement: Write a Python program to show a network of cities as a graph and visit all the cities.
+viva:
+Q: What are vertices and edges? || A: Vertices are the points (cities). Edges are the lines that join them (roads).
+Q: Why do we keep a visited list? || A: So that no city is visited two times.
+code:
+cities = ["Lahore", "Islamabad", "Peshawar", "Multan", "Karachi"]
+links = [[1, 3], [0, 2], [1], [0, 4], [3]]
+for i in range(len(cities)):
+    print(cities[i], "is linked to", end=" ")
+    for j in links[i]:
+        print(cities[j], end=" ")
+    print()
+# Visit all cities, starting from Lahore
+queue = [0]
+visited = [0]
+while len(queue) > 0:
+    city = queue.pop(0)
+    print("Visit", cities[city])
+    for j in links[city]:
+        if j not in visited:
+            visited.append(j)
+            queue.append(j)
+
+@@ g11 ch05 p05
+kind: basic
+title: Mean, median and mode
+statement: Write a Python program that finds the mean, median and mode of 5 numbers using the statistics library.
+viva:
+Q: What is the mean? || A: The average: the total divided by how many numbers there are.
+Q: What is the mode? || A: The number that comes the most times.
+code:
+import statistics
+numbers = [5, 8, 8, 10, 4]
+print("Numbers:", numbers)
+print("Mean:", statistics.mean(numbers))
+print("Median:", statistics.median(numbers))
+print("Mode:", statistics.mode(numbers))
+
+@@ g11 ch05 p01
+kind: exp
+title: Statistics of homework hours
+statement: Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.
+variants:
+- Other data: use marks or temperatures instead of homework hours.
+viva:
+Q: What is the median? || A: The middle value when the numbers are arranged in order.
+Q: What does standard deviation tell us? || A: How far the values are spread from the mean.
+Q: Which library has mean(), median() and mode()? || A: statistics
+code:
+import statistics
+hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]
+print("Mean:", statistics.mean(hours))
+print("Median:", statistics.median(hours))
+print("Mode:", statistics.mode(hours))
+print("Variance:", statistics.pvariance(hours))
+print("Standard deviation:", statistics.pstdev(hours))
+
+@@ g11 ch05 p02
+kind: exp
+ap: yes
+title: Bar chart of product sales
+statement: Write a Python program to draw a bar chart of product sales.
+note: Install Matplotlib once: open Command Prompt (not IDLE) and type: pip install matplotlib
+viva:
+Q: Which library is used to draw charts? || A: matplotlib (matplotlib.pyplot)
+Q: What does plt.show() do? || A: It opens the window that shows the chart.
+code:
+import matplotlib.pyplot as plt
+products = ["A", "B", "C", "D"]
+sales = [800, 1000, 600, 400]
+plt.bar(products, sales)
+plt.xlabel("Products")
+plt.ylabel("Sales")
+plt.title("Sales of Products")
+plt.show()
+
+@@ g11 ch05 p03
+kind: exp
+ap: yes
+title: Population and sample
+statement: Write a Python program to take a sample from a population of marks and compare their means.
+viva:
+Q: What is the difference between a population and a sample? || A: Population is the whole group. A sample is a small part of it.
+Q: What does random.sample(population, 5) do? || A: It picks 5 values at random from the population.
+code:
+import random
+import statistics
+population = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,
+              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]
+sample = random.sample(population, 5)
+print("Population size:", len(population))
+print("Sample:", sample)
+print("Population mean:", statistics.mean(population))
+print("Sample mean:", statistics.mean(sample))
+
+@@ g11 ch05 p04
+kind: exp
+ap: yes
+title: Data scraping from HTML text
+statement: Write a Python program to collect city names from a piece of HTML text (data scraping).
+viva:
+Q: What is data scraping? || A: Taking useful data out of a web page.
+Q: What does split() do? || A: It cuts a string into parts at a given text and gives a list.
+code:
+html = "<ul><li>Lahore</li><li>Karachi</li><li>Quetta</li></ul>"
+cities = []
+parts = html.split("<li>")
+for part in parts:
+    if "</li>" in part:
+        city = part.split("</li>")[0]
+        cities.append(city)
+print("Cities found:", cities)
+print("Number of cities:", len(cities))
+
+@@ section GRADE 12
+
+@@ concept CP10
+title: Classes and Objects
+P: A class is a plan (blueprint). An object is a real thing made from that plan. Example: Car is a class; a white Corolla is an object.
+B: Attributes: the data of an object (name, colour).
+B: Methods: functions inside a class (display, start).
+B: __init__ is a special method. It runs by itself when an object is made and gives the first values.
+B: self means "this object". It is the first parameter of every method.
+C:
+class Student:
+    def __init__(self, name):
+        self.name = name
+    def show(self):
+        print("Student:", self.name)
+
+s1 = Student("Ali")
+s1.show()
+END
+H: Public, protected and private members
+B: Public: name (can be used anywhere).
+B: Protected: _name (one underscore; use only in the class and its child classes).
+B: Private: __name (two underscores; cannot be used from outside the class). Hiding data like this is called encapsulation.
+
+@@ g12 ch03 p11
+kind: basic
+title: A simple class and object
+statement: Write a Python program that makes a class Hello with one method, makes an object and calls the method.
+viva:
+Q: What is a class? || A: A plan (blueprint) for making objects.
+Q: How do we call a method of an object? || A: object name, dot, method name: h.show()
+code:
+class Hello:
+    def show(self):
+        print("Hello from a class")
+
+h = Hello()
+h.show()
+
+@@ g12 ch03 p12
+kind: basic
+title: Class with __init__
+statement: Write a Python program that makes a class Car with name and colour, makes two objects and displays them.
+viva:
+Q: When does __init__ run? || A: By itself, when a new object is made.
+Q: What is self? || A: It means the current object. Python sends it to the method by itself.
+code:
+class Car:
+    def __init__(self, name, colour):
+        self.name = name
+        self.colour = colour
+    def display(self):
+        print("Car:", self.name, " Colour:", self.colour)
+
+car1 = Car("Corolla", "White")
+car2 = Car("Civic", "Black")
+car1.display()
+car2.display()
+
+@@ g12 ch03 p13
+kind: exp
+title: Even or odd using a class
+statement: Write a Python program using a class and an object that takes a number from the user and checks whether it is even or odd.
+inputs: 7
+variants:
+- Multiple of 5: change self.n % 2 == 0 to self.n % 5 == 0 and the messages.
+viva:
+Q: Why do we write self.n and not only n inside the method? || A: self.n is the number stored in this object.
+Q: How is the number sent to the object? || A: As a value in brackets when the object is made: Number(num).
+code:
+class Number:
+    def __init__(self, n):
+        self.n = n
+    def check(self):
+        if self.n % 2 == 0:
+            print("Number is even")
+        else:
+            print("Number is odd")
+
+num = int(input("Please enter a number: "))
+obj = Number(num)
+obj.check()
+
+@@ g12 ch03 p14
+kind: exp
+title: Positive, negative or zero using a class
+statement: Write a Python program using a class and an object that takes a number from the user and checks whether it is positive, negative or zero.
+inputs: 0
+viva:
+Q: Name the method of this class that checks the number. || A: check()
+Q: How many objects are made in this program? || A: One: obj.
+code:
+class Number:
+    def __init__(self, n):
+        self.n = n
+    def check(self):
+        if self.n > 0:
+            print("Number is positive")
+        elif self.n < 0:
+            print("Number is negative")
+        else:
+            print("Number is zero")
+
+num = int(input("Please enter a number: "))
+obj = Number(num)
+obj.check()
+
+@@ g12 ch03 p15
+kind: exp
+title: Odd numbers from 1 to 100 using a class
+statement: Write a Python program using a class and an object that prints all the odd numbers from 1 to 100 and counts them.
+variants:
+- Odd numbers from 11 to 97: change n = 1 to n = 11, and 100 to 97.
+- Even numbers: start with n = 2.
+viva:
+Q: Does this class need __init__? || A: No. It has no data to store, so only the method show() is needed.
+Q: What will you change to print odd numbers from 11 to 97? || A: Start with n = 11 and use n <= 97.
+code:
+class OddNumbers:
+    def show(self):
+        n = 1
+        count = 0
+        while n <= 100:
+            print(n, end=" ")
+            count = count + 1
+            n = n + 2
+        print()
+        print("Total odd numbers:", count)
+
+obj = OddNumbers()
+obj.show()
+
+@@ g12 ch03 p16
+kind: exp
+title: Table using a class
+statement: Write a Python program using a class and an object that takes a number from the user and displays its table.
+inputs: 9
+variants:
+- Table up to 20: change range(1, 11) to range(1, 21).
+viva:
+Q: Which value is stored in the object? || A: The number n entered by the user.
+Q: Which loop is used in the method? || A: A for loop with range(1, 11).
+code:
+class Table:
+    def __init__(self, n):
+        self.n = n
+    def show(self):
+        for i in range(1, 11):
+            print(self.n, "x", i, "=", self.n * i)
+
+num = int(input("Please enter a number: "))
+obj = Table(num)
+obj.show()
+
+@@ g12 ch03 p17
+kind: exp
+title: Factorial using a class
+statement: Write a Python program using a class and an object that takes a number from the user and displays its factorial.
+inputs: 6
+variants:
+- Sum from 1 to n: start total = 0 and use total = total + i.
+viva:
+Q: Why does the method use return? || A: It sends the factorial back, so it can be printed outside the class.
+Q: What is the factorial of 6? || A: 720
+code:
+class Factorial:
+    def __init__(self, n):
+        self.n = n
+    def find(self):
+        fact = 1
+        for i in range(1, self.n + 1):
+            fact = fact * i
+        return fact
+
+num = int(input("Please enter a number: "))
+obj = Factorial(num)
+print("Factorial of", num, "is", obj.find())
+
+@@ g12 ch03 p01
+kind: exp
+title: Student class with two objects
+statement: Write a Python program to create a Student class and make two objects from it.
+variants:
+- Any other class: Teacher, Book or Car, with its own data.
+viva:
+Q: Can we make many objects from one class? || A: Yes. Here object1 and object2 are made from the Student class.
+Q: What is an attribute? || A: Data stored in an object, such as self.name.
+code:
+class Student:
+    def __init__(self, name):
+        self.name = name
+    def display(self):
+        print("Student Name:", self.name)
+
+object1 = Student("Ali")
+object2 = Student("Ahmed")
+object1.display()
+object2.display()
+
+@@ g12 ch03 p02
+kind: exp
+title: Encapsulation: BankAccount
+statement: Write a Python program to show encapsulation with a BankAccount class.
+variants:
+- Other amounts: change 1000, 500 and 300.
+viva:
+Q: What is encapsulation? || A: Keeping data and its methods together in a class and hiding the data from outside.
+Q: How do we make a variable private? || A: Start its name with two underscores, such as __balance.
+Q: How can we see a private balance from outside? || A: Through a method, such as get_balance().
+code:
+class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance          # private
+    def deposit(self, amount):
+        self.__balance = self.__balance + amount
+    def withdraw(self, amount):
+        if amount <= self.__balance:
+            self.__balance = self.__balance - amount
+        else:
+            print("Insufficient balance")
+    def get_balance(self):
+        return self.__balance
+
+account = BankAccount(1000)
+account.deposit(500)
+account.withdraw(300)
+account.withdraw(5000)
+print("Balance:", account.get_balance())
+# print(account.__balance) gives an error
+
+@@ g12 ch03 p18
+kind: exp
+title: Public, protected and private members
+statement: Write a Python program to show public, protected and private members of a class.
+viva:
+Q: How do we write a protected member? || A: With one underscore, such as _marks.
+Q: What happens if we print s.__password from outside? || A: Python gives an AttributeError, because it is private.
+code:
+class Student:
+    def __init__(self):
+        self.name = "Ali"              # public
+        self._marks = 85               # protected
+        self.__password = "abc123"     # private
+    def show_password(self):
+        print("Password:", self.__password)
+
+s = Student()
+print("Name:", s.name)
+print("Marks:", s._marks)
+s.show_password()
+# print(s.__password) gives an error
+
+@@ g12 ch03 p10
+kind: exp
+ap: yes
+title: Student result using a class
+statement: Write a Python program with a Student class that finds the total, percentage and grade of a student.
+variants:
+- Other subjects: change the marks list and the total (100 for each subject).
+viva:
+Q: What does sum(self.marks) give? || A: The total of all marks in the list.
+Q: Why does grade() call self.percentage()? || A: A method can use another method of the same object through self.
+code:
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+    def total(self):
+        return sum(self.marks)
+    def percentage(self):
+        return self.total() / 300 * 100
+    def grade(self):
+        if self.percentage() >= 80:
+            return "A+"
+        elif self.percentage() >= 60:
+            return "A"
+        else:
+            return "B"
+    def show(self):
+        print("Name:", self.name)
+        print("Total:", self.total())
+        print("Percentage:", self.percentage())
+        print("Grade:", self.grade())
+
+student1 = Student("Ayesha", [85, 78, 92])
+student1.show()
+
+@@ concept CP11
+title: Inheritance
+P: Inheritance means a new class (child) gets the attributes and methods of an old class (parent). The child can also add its own methods. We do not write the same code again.
+S:
+class Child(Parent):
+END
+B: Single inheritance: one parent, one child (Animal → Dog).
+B: Multiple inheritance: one child, two or more parents (Father, Mother → Child).
+B: Multilevel inheritance: a chain (Vehicle → Car → ElectricCar).
+P: Note: inheritance comes in the theory paper. The ALP 2026-27 removes it from the practical exam, so learn these programs for the theory paper.
+
+@@ g12 ch03 p19
+kind: basic
+title: Simplest inheritance
+statement: Write a Python program in which a Child class uses a method of its Parent class.
+viva:
+Q: How do we show that Child inherits Parent? || A: By writing the parent in brackets: class Child(Parent):
+Q: What does pass mean? || A: Do nothing. The Child class has no new code of its own.
+code:
+class Parent:
+    def show(self):
+        print("This method is in the Parent class")
+
+class Child(Parent):
+    pass
+
+c = Child()
+c.show()
+
+@@ g12 ch03 p03
+kind: exp
+title: Single inheritance
+statement: Write a Python program to show single inheritance with Animal and Dog classes.
+viva:
+Q: What is single inheritance? || A: One child class inherits from one parent class.
+Q: Which methods can my_dog use? || A: eat() from Animal and bark() from Dog.
+code:
+class Animal:
+    def __init__(self, name):
+        self.name = name
+    def eat(self):
+        print(self.name, "is eating.")
+
+class Dog(Animal):
+    def bark(self):
+        print(self.name, "says Woof!")
+
+my_dog = Dog("Buddy")
+my_dog.eat()
+my_dog.bark()
+
+@@ g12 ch03 p04
+kind: exp
+title: Multiple inheritance
+statement: Write a Python program to show multiple inheritance with Father, Mother and Child classes.
+viva:
+Q: What is multiple inheritance? || A: One child class inherits from two or more parent classes.
+Q: How is it written? || A: class Child(Father, Mother):
+code:
+class Father:
+    def skill1(self):
+        print("Father's skill: Gardening")
+
+class Mother:
+    def skill2(self):
+        print("Mother's skill: Cooking")
+
+class Child(Father, Mother):
+    def own_skill(self):
+        print("Child's skill: Coding")
+
+c = Child()
+c.skill1()
+c.skill2()
+c.own_skill()
+
+@@ g12 ch03 p05
+kind: exp
+title: Multilevel inheritance
+statement: Write a Python program to show multilevel inheritance with Vehicle, Car and ElectricCar classes.
+viva:
+Q: What is multilevel inheritance? || A: A chain: a class inherits from a child class, such as Vehicle → Car → ElectricCar.
+Q: Where does start_engine() come from? || A: From Vehicle, the grandparent class.
+code:
+class Vehicle:
+    def start_engine(self):
+        print("Engine started.")
+
+class Car(Vehicle):
+    def drive(self):
+        print("Car is driving.")
+
+class ElectricCar(Car):
+    def charge(self):
+        print("Battery is charging.")
+
+my_car = ElectricCar()
+my_car.start_engine()
+my_car.drive()
+my_car.charge()
+
+@@ g12 ch03 p08
+kind: exp
+title: Vehicle with Car and Bike
+statement: Write a Python program with a Vehicle class and two subclasses Car and Bike, each with its own method.
+viva:
+Q: Which type of inheritance is this? || A: Hierarchical: two children (Car and Bike) have one parent (Vehicle).
+Q: Can a Bike object use music()? || A: No. music() is only in the Car class.
+code:
+class Vehicle:
+    def __init__(self, name):
+        self.name = name
+    def start(self):
+        print(self.name, "has started")
+
+class Car(Vehicle):
+    def music(self):
+        print(self.name, "is playing music")
+
+class Bike(Vehicle):
+    def kick(self):
+        print(self.name, "needs a kick to start")
+
+car = Car("Corolla")
+bike = Bike("Honda 125")
+car.start()
+car.music()
+bike.start()
+bike.kick()
+
+@@ concept CP12
+title: Databases with Python (SQLite)
+P: A database stores data in tables. A table has rows (records) and columns (fields). SQLite comes with Python, so nothing extra needs to be installed. We use it with import sqlite3.
+H: Steps
+B: 1. Connect: connection = sqlite3.connect("college.db") (the file is made if it does not exist).
+B: 2. Make a cursor: cursor = connection.cursor()
+B: 3. Run SQL: cursor.execute("SQL command")
+B: 4. Save changes: connection.commit()
+B: 5. Close: connection.close()
+H: SQL commands (CRUD)
+B: Create: CREATE TABLE students (id INTEGER, name TEXT)   and   INSERT INTO students VALUES (1, 'Ali')
+B: Read: SELECT * FROM students
+B: Update: UPDATE students SET marks = 80 WHERE id = 1
+B: Delete: DELETE FROM students WHERE id = 1
+B: fetchall() gives all the rows of a SELECT as a list.
+
+@@ g12 ch04 p26
+kind: basic
+title: Connect to a database and create a table
+statement: Write a Python program that connects to an SQLite database and creates a table students.
+viva:
+Q: Which module is used for SQLite? || A: sqlite3
+Q: What does IF NOT EXISTS do? || A: It makes the table only if it is not already there, so there is no error the second time.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("""CREATE TABLE IF NOT EXISTS students
+    (id INTEGER, name TEXT, marks INTEGER)""")
+print("Database connected and table created")
+connection.close()
+
+@@ g12 ch04 p27
+kind: basic
+title: Insert one record and show it
+statement: Write a Python program that inserts one record into the students table and shows it.
+viva:
+Q: Why do we call commit()? || A: To save the change in the database file.
+Q: What does SELECT * mean? || A: Show all the columns.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("""CREATE TABLE IF NOT EXISTS students
+    (id INTEGER, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Ali', 75)")
+connection.commit()
+cursor.execute("SELECT * FROM students")
+print(cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p07
+kind: exp
+title: Create a table, insert records and show them
+statement: Write a Python program to connect Python to SQLite, create a table, insert records and display them.
+variants:
+- Other table: books (id, title, price) or employees (id, name, salary). Change the table name, columns and values.
+viva:
+Q: What is a primary key? || A: A column whose value is different for every row, such as id.
+Q: What does fetchall() return? || A: All the rows of the result, as a list.
+Q: Why do we write DROP TABLE IF EXISTS at the start? || A: To start with a new empty table each time the program runs.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 78)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 85)")
+cursor.execute("INSERT INTO students VALUES (3, 'Talha', 66)")
+connection.commit()
+cursor.execute("SELECT * FROM students")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+connection.close()
+
+@@ g12 ch04 p12
+kind: exp
+title: Update a record
+statement: Write a Python program to update a student's marks in a database.
+variants:
+- Update by name: WHERE name = 'Hassan' instead of WHERE id = 1.
+viva:
+Q: Which SQL command changes a record? || A: UPDATE
+Q: What happens if we forget WHERE in UPDATE? || A: All the rows are changed.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 78)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 85)")
+connection.commit()
+cursor.execute("SELECT * FROM students")
+print("Before:", cursor.fetchall())
+cursor.execute("UPDATE students SET marks = 82 WHERE id = 1")
+connection.commit()
+cursor.execute("SELECT * FROM students")
+print("After:", cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p08
+kind: exp
+title: Delete a record
+statement: Write a Python program to delete a record from a database.
+variants:
+- Delete by name: WHERE name = 'Hassan'.
+viva:
+Q: Which SQL command removes a record? || A: DELETE
+Q: Why is WHERE important in DELETE? || A: Without WHERE, all the records are deleted.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 78)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 85)")
+connection.commit()
+cursor.execute("DELETE FROM students WHERE id = 1")
+connection.commit()
+print("Record deleted")
+cursor.execute("SELECT * FROM students")
+print(cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p20
+kind: exp
+ap: yes
+title: SELECT with WHERE and ORDER BY
+statement: Write a Python program to show selected records using SELECT with WHERE and ORDER BY.
+viva:
+Q: What does WHERE do? || A: It picks only the rows that match a condition.
+Q: What does ORDER BY marks DESC do? || A: It arranges the rows from the highest marks to the lowest.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 78)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 85)")
+cursor.execute("INSERT INTO students VALUES (3, 'Talha', 28)")
+cursor.execute("INSERT INTO students VALUES (4, 'Iqra', 66)")
+connection.commit()
+cursor.execute("""SELECT name, marks FROM students
+    WHERE marks >= 33 ORDER BY marks DESC""")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+connection.close()
+
+@@ g12 ch04 p21
+kind: exp
+ap: yes
+title: Table with constraints
+statement: Write a Python program to create a table with constraints (PRIMARY KEY, NOT NULL, UNIQUE and CHECK).
+viva:
+Q: What is a constraint? || A: A rule on a column that stops wrong data from being stored.
+Q: What does UNIQUE do? || A: It does not allow the same value two times in that column.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS teachers")
+cursor.execute("""CREATE TABLE teachers
+    (id INTEGER PRIMARY KEY,
+     name TEXT NOT NULL,
+     email TEXT UNIQUE,
+     age INTEGER CHECK (age >= 20))""")
+cursor.execute("""INSERT INTO teachers VALUES
+    (1, 'Sana', 'sana@school.pk', 30)""")
+cursor.execute("""INSERT INTO teachers VALUES
+    (2, 'Kamran', 'kamran@school.pk', 41)""")
+connection.commit()
+cursor.execute("SELECT * FROM teachers")
+print(cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p22
+kind: exp
+ap: yes
+title: Two tables with a foreign key
+statement: Write a Python program to create two related tables with a foreign key.
+viva:
+Q: What is a foreign key? || A: A column in one table that refers to the primary key of another table.
+Q: Which is the parent table here? || A: classes. The students table refers to it with class_id.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("DROP TABLE IF EXISTS classes")
+cursor.execute("""CREATE TABLE classes
+    (class_id INTEGER PRIMARY KEY, class_name TEXT)""")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER,
+     FOREIGN KEY (class_id) REFERENCES classes (class_id))""")
+cursor.execute("INSERT INTO classes VALUES (1, 'ICS Part 1')")
+cursor.execute("INSERT INTO classes VALUES (2, 'ICS Part 2')")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 1)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 2)")
+connection.commit()
+cursor.execute("SELECT * FROM classes")
+print("Classes:", cursor.fetchall())
+cursor.execute("SELECT * FROM students")
+print("Students:", cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p23
+kind: exp
+ap: yes
+title: JOIN two tables
+statement: Write a Python program to join two tables with JOIN.
+viva:
+Q: What does JOIN do? || A: It joins rows of two tables that have a matching value.
+Q: Which columns match in this JOIN? || A: students.class_id and classes.class_id
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("DROP TABLE IF EXISTS classes")
+cursor.execute("""CREATE TABLE classes
+    (class_id INTEGER PRIMARY KEY, class_name TEXT)""")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER)""")
+cursor.execute("INSERT INTO classes VALUES (1, 'ICS Part 1')")
+cursor.execute("INSERT INTO classes VALUES (2, 'ICS Part 2')")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 1)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 2)")
+cursor.execute("INSERT INTO students VALUES (3, 'Talha', 1)")
+connection.commit()
+cursor.execute("""SELECT students.name, classes.class_name
+    FROM students JOIN classes
+    ON students.class_id = classes.class_id""")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+connection.close()
+
+@@ g12 ch04 p24
+kind: exp
+ap: yes
+title: Handle a database error
+statement: Write a Python program to handle a database error using try and except.
+viva:
+Q: Why does the second INSERT give an error? || A: id is the primary key and id 1 is already used.
+Q: What does the except block do? || A: It runs when an error happens, so the program shows a message instead of stopping.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("CREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT)")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan')")
+connection.commit()
+try:
+    cursor.execute("INSERT INTO students VALUES (1, 'Talha')")
+    connection.commit()
+    print("Record added")
+except sqlite3.Error as e:
+    print("Database error:", e)
+connection.close()
+
+@@ g12 ch04 p25
+kind: exp
+ap: yes
+title: Input validation and access control
+statement: Write a Python program that lets only the admin enter marks, and accepts marks from 0 to 100 only.
+inputs: admin ;; ics2027 ;; 120
+viva:
+Q: What is access control? || A: Allowing only the right user (here the admin) to use the program.
+Q: What is input validation? || A: Checking the input before using it, such as marks from 0 to 100 only.
+code:
+username = input("Please enter username: ")
+password = input("Please enter password: ")
+if username == "admin" and password == "ics2027":
+    print("Access granted")
+    marks = int(input("Please enter marks: "))
+    if marks >= 0 and marks <= 100:
+        print("Marks saved:", marks)
+    else:
+        print("Invalid marks. Enter marks from 0 to 100.")
+else:
+    print("Access denied")
+
+@@ g12 ch06 p01
+kind: exp
+title: Simple machine learning model: linear regression
+statement: Write a Python program to train a simple linear regression model on hours studied and exam scores, and predict the score for 12 hours.
+note: Install the libraries once: open Command Prompt (not IDLE) and type: pip install numpy scikit-learn
+variants:
+- Predict for other hours: change [[12]] to [[8]] (and the message).
+- Other data: change the lists X and y (both must have the same number of values).
+viva:
+Q: What is linear regression? || A: A model that finds a straight-line relation between input (hours) and output (score) and uses it to predict.
+Q: What do fit() and predict() do? || A: fit() trains the model on the data. predict() gives the answer for new input.
+Q: What are X and y? || A: X is the input (features). y is the output we want to predict.
+code:
+import numpy as np
+from sklearn.linear_model import LinearRegression
+# Hours studied (X) and exam scores (y)
+X = np.array([[1], [2], [3], [4], [5], [6], [7], [8], [9], [10]])
+y = np.array([1, 2, 2, 3, 3, 4, 5, 5, 6, 7])
+model = LinearRegression()
+model.fit(X, y)
+prediction = model.predict([[12]])
+print("Predicted score for 12 hours:", prediction[0])
+
+@@ g12 ch07 p01
+kind: exp
+ap: yes
+title: Hypothesis test: t-test
+statement: Write a Python program to test whether a new teaching method improves marks using a t-test. (H0: mean = 70, H1: mean > 70)
+note: Install SciPy once: open Command Prompt (not IDLE) and type: pip install scipy
+viva:
+Q: What is the null hypothesis (H0)? || A: The claim that there is no change. Here: the mean is 70.
+Q: When do we reject H0? || A: When the p-value is less than alpha (0.05).
+code:
+from scipy import stats
+marks = [72, 75, 78, 74, 77, 80, 76, 79, 81, 78]
+alpha = 0.05
+result = stats.ttest_1samp(marks, 70, alternative="greater")
+print("t-value:", round(result.statistic, 2))
+print("p-value:", round(result.pvalue, 6))
+if result.pvalue < alpha:
+    print("Reject H0: the new method improves marks")
+else:
+    print("Accept H0: no improvement")
+
+@@ g12 ch07 p02
+kind: exp
+ap: yes
+title: Hypothesis test: chi-square
+statement: Write a Python program to check whether a die is fair using the chi-square test.
+note: Install SciPy once: open Command Prompt (not IDLE) and type: pip install scipy
+viva:
+Q: What do observed and expected mean? || A: Observed: how many times each face really came. Expected: how many times it should come if the die is fair.
+Q: What is alpha? || A: The level of significance, usually 0.05.
+code:
+from scipy import stats
+observed = [10, 12, 8, 14, 9, 7]
+expected = [10, 10, 10, 10, 10, 10]
+alpha = 0.05
+result = stats.chisquare(observed, expected)
+print("Chi-square value:", round(result.statistic, 2))
+print("p-value:", round(result.pvalue, 3))
+if result.pvalue < alpha:
+    print("Reject H0: the die is not fair")
+else:
+    print("Accept H0: the die is fair")

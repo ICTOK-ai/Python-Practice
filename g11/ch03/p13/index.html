@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Depth-first search (DFS) | Python Practice</title>
-<meta name="description" content="Write a Python program to visit a tree using depth-first search (DFS).">
+<meta name="description" content="Go as deep as possible down one branch before going back, using a stack.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 43 · Grade 11</p>
+<p class="label">Extra practice · Grade 11</p>
 <h1>Depth-first search (DFS)</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 53</span></p>
-<p class="statement">Write a Python program to visit a tree using depth-first search (DFS).</p><p class="task">Go as deep as possible down one branch before going back, using a stack.</p>
+<p class="task">Go as deep as possible down one branch before going back, using a stack.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 
-<nav class="pager"><a href="../../../g11/ch03/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p06/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Depth-first search (DFS) using a stack\n# children[n] is the list of children of node n\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nstack = [0]                    # start from the root node 0\nvisited = []\nwhile len(stack) > 0:\n    node = stack.pop(0)        # take the top node (front of the list)\n    visited.append(node)\n    print(\"Visit\", node)\n    stack = children[node] + stack     # put its children on top\nprint(\"DFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p13/";</script>
+<nav class="pager"><a href="../../../g11/ch03/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p01/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch03/p13/", "boxes": [{"code": "# Depth-first search (DFS) using a stack\n# children[n] is the list of children of node n\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nstack = [0]                    # start from the root node 0\nvisited = []\nwhile len(stack) > 0:\n    node = stack.pop(0)        # take the top node (front of the list)\n    visited.append(node)\n    print(\"Visit\", node)\n    stack = children[node] + stack     # put its children on top\nprint(\"DFS order:\", visited)\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

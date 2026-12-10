@@ -7,7 +7,7 @@ Live site: https://ictok-ai.github.io/Python-Practice/
 
 ## Editing
 
-- All programs are in `tools/programs.txt`. Edit or add a program there, then run `python tools/build.py --check` to rebuild the pages and test every program.
+- Experiments come from `tools/notebook.txt` (a copy of the notebook's programs-v4.txt; file order = experiment number). Extra practice pages are in `tools/programs.txt`. Run `python tools/build.py --check` to rebuild the pages and test every program.
 - Page addresses look like `g11/ch02/p05/` (grade, chapter, program number from the notebook's program list). **Do not change or reuse an existing address**: printed QR codes point to them.
 - `python tools/build.py --qr qr-codes` makes one QR code image per program (needs `pip install qrcode pillow`).
 - All links inside the site are relative, so the site keeps working after a move to a custom domain.

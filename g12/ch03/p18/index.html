@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public, protected and private members | Python Practice</title>
+<meta name="description" content="Write a Python program to show public, protected and private members of a class.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
+<p class="label">Experiment 51 · Grade 12</p>
+<h1>Public, protected and private members</h1>
+<p class="tags"></p>
+<p class="statement">Write a Python program to show public, protected and private members of a class.</p>
+
+
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
+<details class="viva"><summary>Viva voce questions</summary><ol><li><b>How do we write a protected member?</b><br>With one underscore, such as _marks.</li><li><b>What happens if we print s.__password from outside?</b><br>Python gives an AttributeError, because it is private.</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch03/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p10/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p18/", "boxes": [{"code": "class Student:\n    def __init__(self):\n        self.name = \"Ali\"              # public\n        self._marks = 85               # protected\n        self.__password = \"abc123\"     # private\n    def show_password(self):\n        print(\"Password:\", self.__password)\n\ns = Student()\nprint(\"Name:\", s.name)\nprint(\"Marks:\", s._marks)\ns.show_password()\n# print(s.__password) gives an error\n", "file": ""}], "inputs": [], "module": ""};</script>
+<script src="../../../assets/runner.js"></script>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

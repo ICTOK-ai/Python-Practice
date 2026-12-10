@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Binary search | Python Practice</title>
-<meta name="description" content="Write a Python program to search for a number in a sorted list using binary search.">
+<meta name="description" content="In a sorted list, check the middle item, then search only the left or right half. Repeat until found.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,28 +12,20 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 38 · Grade 11</p>
+<p class="label">Extra practice · Grade 11</p>
 <h1>Binary search</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 52</span></p>
-<p class="statement">Write a Python program to search for a number in a sorted list using binary search.</p><p class="task">In a sorted list, check the middle item, then search only the left or right half. Repeat until found.</p>
+<p class="task">In a sorted list, check the middle item, then search only the left or right half. Repeat until found.</p>
 
-<div class="editor-wrap">
-  <div class="gutter" id="gutter" aria-hidden="true"></div>
-  <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea>
-</div>
-<div class="buttons">
-  <button id="run" class="run" disabled>&#9654; Run</button>
-  <button id="reset">Reset</button>
-  <button id="copy">Copy</button>
-  <span id="status" class="status">Loading Python…</span>
-</div>
 
-<p class="saved" id="saved"></p>
-<h2 class="out-h">Output</h2>
-<pre id="output" class="output" aria-live="polite"></pre>
+<section class="box" data-box="0">
+<div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
+<textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
+<div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
+<p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 
-<nav class="pager"><a href="../../../g11/ch03/p10/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p08/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "# Binary search in a sorted list\nnumbers = [21, 34, 43, 57, 66, 78]\ntarget = 78\nlow = 0\nhigh = len(numbers) - 1\nfound = False\nwhile low <= high:\n    mid = (low + high) // 2\n    print(\"Checking middle item\", numbers[mid])\n    if numbers[mid] == target:\n        print(target, \"found at index\", mid)\n        found = True\n        break\n    elif numbers[mid] < target:\n        low = mid + 1      # search the right half\n    else:\n        high = mid - 1     # search the left half\nif not found:\n    print(target, \"is not in the list\")\n"; const PAGE_KEY = "g11/ch03/p11/";</script>
+<nav class="pager"><a href="../../../g11/ch03/p10/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p12/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch03/p11/", "boxes": [{"code": "# Binary search in a sorted list\nnumbers = [21, 34, 43, 57, 66, 78]\ntarget = 78\nlow = 0\nhigh = len(numbers) - 1\nfound = False\nwhile low <= high:\n    mid = (low + high) // 2\n    print(\"Checking middle item\", numbers[mid])\n    if numbers[mid] == target:\n        print(target, \"found at index\", mid)\n        found = True\n        break\n    elif numbers[mid] < target:\n        low = mid + 1      # search the right half\n    else:\n        high = mid - 1     # search the left half\nif not found:\n    print(target, \"is not in the list\")\n", "file": ""}], "inputs": [], "module": ""};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
