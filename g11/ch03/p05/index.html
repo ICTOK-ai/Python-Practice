@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Merge sort | Python Practice</title>
-<meta name="description" content="Divide and conquer: split the list into two halves, sort each half, then merge the halves back in order.">
+<meta name="description" content="Write a Python program to sort a list using merge sort.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 77 · Grade 11</p>
+<p class="label">Experiment 41 · Grade 11</p>
 <h1>Merge sort</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 49</span></p>
 <p class="statement">Write a Python program to sort a list using merge sort.</p><p class="task">Divide and conquer: split the list into two halves, sort each half, then merge the halves back in order.</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch04/p22/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p01/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch03/p09/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p12/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Merge sort: divide the list, sort the halves, then merge them\nnumbers = [14, 7, 3, 12]\nprint(\"List:\", numbers)\n\n# Step 1: Divide the list into two halves\nleft = numbers[0:2]\nright = numbers[2:4]\nprint(\"Left half:\", left, \" Right half:\", right)\n\n# Step 2: Sort each half (swap the two items if needed)\nif left[0] > left[1]:\n    left = [left[1], left[0]]\nif right[0] > right[1]:\n    right = [right[1], right[0]]\nprint(\"Sorted halves:\", left, right)\n\n# Step 3: Merge, always taking the smaller front item\nresult = []\nwhile len(left) > 0 and len(right) > 0:\n    if left[0] <= right[0]:\n        item = left.pop(0)\n    else:\n        item = right.pop(0)\n    result.append(item)\n    print(\"Take\", item, \"->\", result)\nresult = result + left + right     # add the items that are left\nprint(\"Sorted list:\", result)\n"; const PAGE_KEY = "g11/ch03/p05/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

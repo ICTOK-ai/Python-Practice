@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Library: random numbers | Python Practice</title>
-<meta name="description" content="Import the random library and roll a dice.">
+<title>Libraries: random, datetime and statistics | Python Practice</title>
+<meta name="description" content="Write a Python program that rolls a dice with random, shows today&#x27;s date with datetime, and finds the mean of marks with statistics.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 39 · Grade 11</p>
-<h1>Library: random numbers</h1>
+<p class="label">Experiment 28 · Grade 11</p>
+<h1>Libraries: random, datetime and statistics</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 30</span></p>
-<p class="statement">Write a Python program to roll a dice using the random library.</p><p class="task">Import the random library and roll a dice.</p>
+<p class="statement">Write a Python program that rolls a dice with random, shows today&#x27;s date with datetime, and finds the mean of marks with statistics.</p><p class="task">Import the random library and roll a dice.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -31,9 +31,9 @@
 <p class="saved" id="saved"></p>
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
-<p class="try"><b>Try this:</b> Press Run several times. The number changes each time.</p>
-<nav class="pager"><a href="../../../g11/ch01/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p30/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "import random\n\ndice = random.randint(1, 6)\nprint(\"You rolled:\", dice)\n"; const PAGE_KEY = "g11/ch02/p29/";</script>
+
+<nav class="pager"><a href="../../../g11/ch02/p53/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p36/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "import random\nimport datetime\nimport statistics\n\n# random: roll a dice\ndice = random.randint(1, 6)\nprint(\"You rolled:\", dice)\n\n# datetime: today's date\ntoday = datetime.date.today()\nprint(\"Today's date:\", today)\n\n# statistics: mean of marks\nmarks = [56, 72, 81, 64, 90, 77]\nprint(\"Mean marks:\", statistics.mean(marks))\n"; const PAGE_KEY = "g11/ch02/p29/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

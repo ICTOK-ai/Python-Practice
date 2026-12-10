@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Graph: a network of cities | Python Practice</title>
-<meta name="description" content="Represent a network of cities as a graph, show each city&#x27;s links and traverse the graph from Lahore.">
+<meta name="description" content="Write a Python program to represent a network of cities as a graph and traverse it.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
-<p class="label">Experiment 76 · Grade 11</p>
+<p class="label">Experiment 50 · Grade 11</p>
 <h1>Graph: a network of cities</h1>
 <p class="tags"><span class="tag">Data structure</span></p>
 <p class="statement">Write a Python program to represent a network of cities as a graph and traverse it.</p><p class="task">Represent a network of cities as a graph, show each city&#x27;s links and traverse the graph from Lahore.</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch04/p21/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p05/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch04/p21/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p01/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Cities are the vertices; links[n] holds the cities joined to city n\ncities = [\"Lahore\", \"Islamabad\", \"Peshawar\", \"Multan\", \"Karachi\"]\nlinks = [[1, 3], [0, 2], [1], [0, 4], [3]]\n\n# Show the network\nfor i in range(len(cities)):\n    print(cities[i], \"is linked to\", end=\" \")\n    for j in links[i]:\n        print(cities[j], end=\" \")\n    print()\n\n# Traverse the graph (BFS) starting from Lahore\nqueue = [0]\nvisited = [0]\nwhile len(queue) > 0:\n    city = queue.pop(0)\n    print(\"Visit\", cities[city])\n    for j in links[city]:\n        if j not in visited:\n            visited.append(j)\n            queue.append(j)\n"; const PAGE_KEY = "g11/ch04/p22/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

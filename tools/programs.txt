@@ -4,110 +4,47 @@
 # Fields: title, page (textbook page), type, task, try (optional), note (optional), then "code:" and the code.
 # The code runs until the next "@@" line. Do not renumber existing programs: their QR codes are printed.
 
-@@ g11 ch01 p01
-title: Unit test for a simple function
-page: 15
-type: Class activity
-task: Write a small function, then write a test that checks the function gives the right answers.
-try: Change 16 to 15 in the first check and run again. A failing test stops with an AssertionError.
-code:
-# A simple function: returns the square of a number
-def square(n):
-    return n * n
-
-# Unit test: check the function with answers we already know
-def test_square():
-    assert square(4) == 16
-    assert square(0) == 0
-    assert square(-3) == 9
-    print("All tests passed")
-
-test_square()
-
 @@ g11 ch02 p01
-title: First program: print a message
+title: Welcome message with student details
 page: 21
 type: Book example
 task: Display a message on the screen with print().
-try: Print your own name and your college name on two lines.
 code:
-print("Welcome to my first Python program")
+# Show a welcome message and student details
+name = "Muhammad Ali"
+student_class = "ICS Part 1"
+college = "XYZ College"
+roll_number = "30"
 
-@@ g11 ch02 p02
-title: Comments
-page: 21
-type: Book example
-task: Use a single-line comment (#) and a multi-line comment (''' ''') in a program. Python ignores comments.
-try: Put a # in front of a print line. That line becomes a comment and does not run.
-code:
-# This is a single-line comment
-print("Lahore is the capital of Punjab")
-'''
-This is a multi-line comment.
-Python ignores all these lines.
-'''
-print("Python is easy to learn")
-
-@@ g11 ch02 p03
-title: Variables
-page: 22
-type: Book example
-task: Store a value in a variable, print it, then store a new value in the same variable.
-try: Add a third student with different marks.
-code:
-marks = 85
-print("Ayesha scored", marks, "marks")
-marks = 92
-print("Bilal scored", marks, "marks")
+print("Welcome to Python Programming")
+print("My name is " + name + ", I am student of " + college)
+print("I study in " + student_class + " and My Roll Number is " + roll_number + ".")
 
 @@ g11 ch02 p04
-title: Taking input from the user
+title: Input and output: name, age and percentage
 page: 22
 type: Book example
 task: Ask the user for their name with input() and display it.
 code:
-name = input("What is your name? ")
-print("Nice to meet you,", name)
-
-@@ g11 ch02 p05
-title: Output: joining strings with +
-page: 22
-type: Book example
-task: Join (concatenate) strings with + inside print().
-try: Ask for the city too and print "Welcome, <name> from <city>!".
-code:
+# Take student details from the user
 name = input("Enter your name: ")
-print("Welcome, " + name + "!")
+age = int(input("Enter your age: "))
+percentage = float(input("Enter your percentage: "))
 
-@@ g11 ch02 p06
-title: Integer input with int()
-page: 23
-type: Book example
-task: input() always gives text. Convert it to a whole number with int() so you can do maths with it.
-try: Enter a word instead of a number and see the ValueError.
-code:
-marks = int(input("Enter your marks: "))
-print("Your marks are:", marks)
-print("With 5 bonus marks:", marks + 5)
-
-@@ g11 ch02 p07
-title: Float input with float()
-page: 23
-type: Book example
-task: Convert input to a decimal number with float().
-code:
-weight = float(input("Enter your weight in kg: "))
-print("Your weight is", weight, "kg")
-print("Half of your weight is", weight / 2, "kg")
+print("Name:", name)
+print("Age:", age, "years")
+print("Percentage:", percentage, "%")
 
 @@ g11 ch02 p08
 title: Arithmetic operators
 page: 23
 type: Book example
 task: Use all seven arithmetic operators: + - * / // % **
-try: Change a and b to 20 and 6. Which results change type from whole number to decimal?
 code:
-a, b = 17, 5
+# Perform all arithmetic operations on two numbers
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
 print(a, "+", b, "=", a + b)
 print(a, "-", b, "=", a - b)
 print(a, "*", b, "=", a * b)
@@ -122,33 +59,36 @@ page: 24
 type: Book example
 task: Compare two numbers with > < == != >= <=. Each comparison gives True or False.
 code:
-p, q = 7, 12
-print(p, ">", q, "=", p > q)
-print(p, "<", q, "=", p < q)
-print(p, "==", q, "=", p == q)
-print(p, "!=", q, "=", p != q)
-print(p, ">=", q, "=", p >= q)
-print(p, "<=", q, "=", p <= q)
+# Compare two numbers with all comparison operators
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print(a, ">", b, "is", a > b)
+print(a, "<", b, "is", a < b)
+print(a, "==", b, "is", a == b)
+print(a, "!=", b, "is", a != b)
+print(a, ">=", b, "is", a >= b)
+print(a, "<=", b, "is", a <= b)
 
 @@ g11 ch02 p10
 title: Assignment operators
 page: 24
 type: Book example
 task: Use = and the shortcut assignment operators += -= *= /= //= %= **= on one variable.
-try: Each line changes n, so the next line starts from the new value. Work out each answer before you press Run.
 code:
-n = 20
+# Apply all assignment operators on a number
+n = int(input("Enter a number: "))
 print("Start: n =", n)
-n += 4
-print("After n += 4  :", n)
-n -= 4
-print("After n -= 4  :", n)
-n *= 4
-print("After n *= 4  :", n)
+n += 5
+print("After n += 5  :", n)
+n -= 3
+print("After n -= 3  :", n)
+n *= 2
+print("After n *= 2  :", n)
 n /= 4
 print("After n /= 4  :", n)
-n //= 4
-print("After n //= 4 :", n)
+n //= 2
+print("After n //= 2 :", n)
 n %= 3
 print("After n %= 3  :", n)
 n **= 2
@@ -159,278 +99,17 @@ title: Logical operators
 page: 25
 type: Book example
 task: Combine True/False values with and, or, not.
-try: Make both values True and run again.
 code:
-is_sunny = True
-is_holiday = False
-print("is_sunny and is_holiday =", is_sunny and is_holiday)
-print("is_sunny or is_holiday  =", is_sunny or is_holiday)
-print("not is_sunny            =", not is_sunny)
+# Check exam eligibility using logical operators
+marks = int(input("Enter marks: "))
+attendance = int(input("Enter attendance percentage: "))
 
-@@ g11 ch02 p12
-title: Expressions with parentheses
-page: 25
-type: Book example
-task: Show how parentheses change the order in which an expression is worked out.
-code:
-without_brackets = 5 + 3 * 2
-with_brackets = (5 + 3) * 2
-print("5 + 3 * 2   =", without_brackets)
-print("(5 + 3) * 2 =", with_brackets)
-
-@@ g11 ch02 p14
-title: if statement
-page: 26
-type: Book example
-task: Run a line only when a condition is true.
-try: Change marks to 20. Nothing is printed, because the condition is false.
-code:
-marks = 75
-if marks >= 33:
-    print("You have passed")
-
-@@ g11 ch02 p16
-title: if-else statement
-page: 27
-type: Book example
-task: Choose between two actions with if and else.
-code:
-marks = 25
-if marks >= 33:
-    print("Pass")
-else:
-    print("Fail")
-
-@@ g11 ch02 p18
-title: Short-hand if-else
-page: 27
-type: Book example
-task: Write if-else on one line: value_if_true if condition else value_if_false
-code:
-marks = 48
-result = "Pass" if marks >= 33 else "Fail"
-print(result)
-
-@@ g11 ch02 p20
-title: if-elif-else statement
-page: 27
-type: Book example
-task: Check several conditions one after another with if, elif and else.
-try: Change light to "green", then to "blue".
-code:
-light = "yellow"
-if light == "green":
-    print("Go")
-elif light == "yellow":
-    print("Get ready to stop")
-else:
-    print("Stop")
-
-@@ g11 ch02 p22
-title: while loop: counting
-page: 28
-type: Book example
-task: Repeat lines while a condition is true. Do not forget to change the counter, or the loop never ends.
-code:
-count = 1
-while count <= 5:
-    print("Count:", count)
-    count += 1
-print("Loop finished")
-
-@@ g11 ch02 p24
-title: for loop over a list
-page: 28
-type: Book example
-task: Repeat a line once for every item in a list.
-code:
-subjects = ["Computer Science", "Physics", "Mathematics"]
-for subject in subjects:
-    print("I study", subject)
-
-@@ g11 ch02 p26
-title: Defining and calling a function
-page: 29
-type: Book example
-task: Define a function with def, then call (invoke) it by its name.
-code:
-def welcome(name):
-    print("Welcome to the class,", name)
-
-welcome("Zainab")
-welcome("Usman")
-
-@@ g11 ch02 p27
-title: Function with parameters and return
-page: 29
-type: Book example
-task: A function takes two parameters and returns their sum.
-try: Write a function multiply(a, b) and call it.
-code:
-def add(a, b):
-    return a + b
-
-total = add(12, 30)
-print("The sum is", total)
-
-@@ g11 ch02 p28
-title: Default parameter
-page: 29
-type: Book example
-task: Give a parameter a default value that is used when no argument is passed.
-code:
-def greet(name="Student"):
-    return "Hello, " + name + "!"
-
-print(greet())
-print(greet("Hamza"))
-
-@@ g11 ch02 p29
-title: Library: random numbers
-page: 30
-type: Book example
-task: Import the random library and roll a dice.
-try: Press Run several times. The number changes each time.
-code:
-import random
-
-dice = random.randint(1, 6)
-print("You rolled:", dice)
-
-@@ g11 ch02 p30
-title: Library: date and time
-page: 30
-type: Book example
-task: Import the datetime library and show today's date and the current time.
-note: The time shown here comes from the browser. On some phones it may show the UTC time.
-code:
-import datetime
-
-now = datetime.datetime.now()
-print("Date and time now:", now)
-print("Today's date:", now.date())
-
-@@ g11 ch02 p31
-title: Library: statistics mean
-page: 30
-type: Book example
-task: Use the statistics library to find the mean (average) of a list of marks.
-try: Add a line that prints statistics.median(marks).
-code:
-import statistics
-
-marks = [56, 72, 81, 64, 90, 77]
-average = statistics.mean(marks)
-print("Mean marks:", average)
-
-@@ g11 ch02 p34
-title: List: create and print
-page: 31
-type: Book example
-task: Create a list of items in square brackets and print it.
-code:
-colours = ["Red", "Green", "Blue"]
-print(colours)
-
-@@ g11 ch02 p35
-title: List: access items by index
-page: 31
-type: Book example
-task: Get one item from a list by its index. The first index is 0.
-code:
-colours = ["Red", "Green", "Blue"]
-print(colours[0])
-print(colours[2])
-
-@@ g11 ch02 p36
-title: List: change an item and append
-page: 31
-type: Book example
-task: Replace an item by its index, then add a new item at the end with append().
-code:
-colours = ["Red", "Green", "Blue"]
-colours[1] = "Yellow"
-colours.append("White")
-print(colours)
-
-@@ g11 ch02 p37
-title: List methods: append and sort
-page: 32
-type: Book example
-task: Add an item with append() and arrange the list in order with sort().
-code:
-cities = ["Multan", "Karachi", "Sialkot"]
-cities.append("Gujranwala")
-cities.sort()
-print(cities)
-
-@@ g11 ch02 p38
-title: List: slicing and joining
-page: 32
-type: Book example
-task: Take a slice of a list with [start:end] and join two lists with +.
-code:
-numbers = [10, 20, 30, 40, 50, 60]
-part = numbers[2:5]        # items at index 2, 3 and 4
-more = [70, 80]
-joined = part + more
-print(joined)
-
-@@ g11 ch02 p39
-title: List: sort and remove
-page: 32
-type: Book example
-task: Sort a list, then remove an item by its value with remove().
-code:
-names = ["Usman", "Amna", "Fahad", "Iqra"]
-names.sort()
-names.remove("Fahad")
-print(names)
-
-@@ g11 ch02 p40
-title: Tuple: create, index and length
-page: 33
-type: Book example
-task: A tuple is like a list but cannot be changed. Create one, read items by index and find its length.
-try: Add the line days[0] = "Sun" and see the error. A tuple cannot be changed.
-code:
-days = ("Mon", "Tue", "Wed", "Thu", "Fri")
-print(days[0])
-print(days[4])
-print("Number of days:", len(days))
-
-@@ g11 ch02 p41
-title: Indexing and slicing with negative indices
-page: 34
-type: Book example
-task: Read items from the start with positive indices and from the end with negative indices.
-code:
-letters = ["A", "B", "C", "D", "E", "F"]
-print("First item:", letters[0])
-print("Last item:", letters[-1])
-print("Index 1 to 3:", letters[1:4])
-print("Last three:", letters[-3:])
-print("All but the last:", letters[:-1])
-
-@@ g11 ch02 p47
-title: BMI calculator
-page: 25
-type: Class activity
-task: Ask for weight (kg) and height (m), calculate the Body Mass Index and show the category.
-note: BMI = weight ÷ height². The book prints the formula as weight ÷ height, which is a printing mistake.
-code:
-weight = float(input("Enter your weight in kg: "))
-height = float(input("Enter your height in metres: "))
-bmi = weight / (height ** 2)
-print("Your BMI is", round(bmi, 1))
-if bmi < 18.5:
-    print("Category: Underweight")
-elif bmi < 25:
-    print("Category: Normal weight")
-elif bmi < 30:
-    print("Category: Overweight")
-else:
-    print("Category: Obese")
+if marks >= 33 and attendance >= 75:
+    print("You can sit in the exam")
+if marks < 33 or attendance < 75:
+    print("You need to improve")
+if not attendance >= 75:
+    print("Your attendance is short")
 
 @@ g11 ch02 p48
 title: Compute expressions
@@ -440,6 +119,83 @@ task: Work out the two expressions from the class activity by hand, then check y
 code:
 print(10 + 3 * 2 ** 2 - 5 / 5)
 print((10 + 3) * (2 ** (2 - 1)) / 5)
+
+@@ g11 ch02 p59
+title: Evaluate Python expressions
+page: 40
+type: Exercise
+task: Evaluate the two expressions of Long Question 1 that are in the 2026-27 syllabus. Solve them by hand first.
+code:
+# Part (b)
+print((25 + 3 * 4 ** 2 - 6) / (2 ** 3 + 1) - 7)
+# Part (d)
+print(45 / (2 ** 2 + 3 * 4) + 8 * (7 - 3))
+
+@@ g11 ch02 p60
+title: Translate maths expressions to Python
+page: 40
+type: Exercise
+task: Write the mathematical expressions in Python syntax. Use * for multiply and ** for power.
+code:
+# (b) 7 + 2²
+print(7 + 2 ** 2)
+
+# (a) 5 × (3 + 2²) ÷ (6 − 2×3)
+top = 5 * (3 + 2 ** 2)
+bottom = 6 - 2 * 3
+print("Top =", top, " Bottom =", bottom)
+# print(top / bottom)    # remove the # to see ZeroDivisionError
+
+@@ g11 ch02 p14
+title: if statement
+page: 26
+type: Book example
+task: Run a line only when a condition is true.
+code:
+# if statement: check for a hot day
+temperature = int(input("Enter the temperature: "))
+if temperature > 30:
+    print("It is a hot day")
+print("Have a nice day")
+
+@@ g11 ch02 p16
+title: if-else statement
+page: 27
+type: Book example
+task: Choose between two actions with if and else.
+code:
+# if-else statement: hot day or not
+temperature = int(input("Enter the temperature: "))
+if temperature > 30:
+    print("It's a hot day")
+else:
+    print("It's not a hot day")
+
+@@ g11 ch02 p18
+title: Short-hand if-else
+page: 27
+type: Book example
+task: Write if-else on one line: value_if_true if condition else value_if_false
+code:
+# Short-hand if-else: pass or fail
+marks = int(input("Enter your marks: "))
+result = "Pass" if marks >= 33 else "Fail"
+print("Result:", result)
+
+@@ g11 ch02 p20
+title: if-elif-else statement
+page: 27
+type: Book example
+task: Check several conditions one after another with if, elif and else.
+code:
+# if-elif-else: advice for the weather
+weather = input("Enter the weather (sunny, rainy or cloudy): ")
+if weather == "sunny":
+    print("Wear sunglasses")
+elif weather == "rainy":
+    print("Take an umbrella")
+else:
+    print("Enjoy your day!")
 
 @@ g11 ch02 p49
 title: Even or odd
@@ -459,20 +215,75 @@ else:
 message = "even" if number % 2 == 0 else "odd"
 print("Short-hand answer:", message)
 
-@@ g11 ch02 p50
-title: Positive, negative or zero
-page: 27
-type: Class activity
-task: Use if-elif-else to say whether a number is positive, negative or zero.
-try: Change number to 0, then to 15.
+@@ g11 ch02 p61
+title: Positive, negative or zero (with input)
+page: 40
+type: Exercise
+task: Take a number as input and use if-elif-else to say whether it is positive, negative or zero.
 code:
-number = -7
+number = float(input("Enter a number: "))
 if number > 0:
-    print("Positive")
+    print("The number is positive")
 elif number < 0:
-    print("Negative")
+    print("The number is negative")
 else:
-    print("Zero")
+    print("The number is zero")
+
+@@ g11 ch02 p47
+title: BMI calculator
+page: 25
+type: Class activity
+task: Ask for weight (kg) and height (m), calculate the Body Mass Index and show the category.
+code:
+weight = float(input("Enter your weight in kg: "))
+height = float(input("Enter your height in metres: "))
+bmi = weight / (height ** 2)
+print("Your BMI is", round(bmi, 1))
+if bmi < 18.5:
+    print("Category: Underweight")
+elif bmi < 25:
+    print("Category: Normal weight")
+elif bmi < 30:
+    print("Category: Overweight")
+else:
+    print("Category: Obese")
+
+@@ g11 ch02 p70
+title: Result card: percentage and grade
+type: Real-world problem
+task: Take the obtained marks and total marks, then show the percentage and the grade.
+code:
+# Result card: find percentage and grade
+obtained = float(input("Enter obtained marks: "))
+total = float(input("Enter total marks: "))
+percentage = obtained / total * 100
+print("Percentage:", round(percentage, 2))
+if percentage >= 80:
+    print("Grade: A+")
+elif percentage >= 70:
+    print("Grade: A")
+elif percentage >= 60:
+    print("Grade: B")
+elif percentage >= 50:
+    print("Grade: C")
+elif percentage >= 33:
+    print("Grade: D")
+else:
+    print("Grade: Fail")
+
+@@ g11 ch02 p22
+title: while loop: counting 1 to N
+page: 28
+type: Book example
+task: Repeat lines while a condition is true. Do not forget to change the counter, or the loop never ends.
+code:
+# Print counting from 1 to N using a while loop
+n = int(input("Enter a number: "))
+number = 1
+while number <= n:
+    print(number)
+    number += 1
+print("Loop finished")
 
 @@ g11 ch02 p51
 title: while loop: even numbers and odd count (1 to 20)
@@ -490,6 +301,59 @@ while n <= 20:
     n += 1
 print("Total odd numbers:", odd_count)
 
+@@ g11 ch02 p62
+title: Odd numbers from 1 to 100 (while loop)
+page: 40
+type: Exercise
+task: With a while loop, print all odd numbers between 1 and 100, then count and print how many there are.
+code:
+n = 1
+count = 0
+while n <= 100:
+    if n % 2 != 0:
+        print(n, end=" ")
+        count += 1
+    n += 1
+print()
+print("Total odd numbers:", count)
+
+@@ g11 ch02 p72
+title: Odd numbers from 17 to 97 (while loop)
+type: Exercise
+code:
+# Print all odd numbers between 17 and 97 using a while loop
+n = 17
+while n <= 97:
+    if n % 2 != 0:
+        print(n, end=" ")
+    n += 1
+print()
+
+@@ g11 ch02 p73
+title: Factorial of a number
+type: Exercise
+code:
+# Find the factorial of a number entered by the user
+n = int(input("Enter a number: "))
+factorial = 1
+i = 1
+while i <= n:
+    factorial = factorial * i
+    i += 1
+print("Factorial of", n, "is", factorial)
+
+@@ g11 ch02 p24
+title: for loop over a list
+page: 28
+type: Book example
+task: Repeat a line once for every item in a list.
+code:
+# Greet each friend using a for loop
+friends = ["Ahmad", "Ali", "Hassan"]
+for friend in friends:
+    print("Hello", friend)
+print("Total friends:", len(friends))
+
 @@ g11 ch02 p52
 title: for loop with range()
 page: 28
@@ -503,6 +367,38 @@ for n in range(2, 11, 2):
 print("First 10 multiples of 3:")
 for i in range(1, 11):
     print(3 * i)
+
+@@ g11 ch02 p74
+title: Sum of 1 to N (for loop)
+type: Exercise
+code:
+# Find the sum of numbers from 1 to N using a for loop
+n = int(input("Enter a number: "))
+total = 0
+for i in range(1, n + 1):
+    total = total + i
+print("Sum of 1 to", n, "is", total)
+
+@@ g11 ch02 p26
+title: Functions: parameters, return and default parameter
+page: 29
+type: Book example
+task: Define a function with def, then call (invoke) it by its name.
+code:
+# Function with a default parameter
+def greet(name="Student"):
+    print("Hello,", name)
+
+# Function with parameters and return
+def add(a, b):
+    return a + b
+
+greet()
+greet("Ayesha")
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+total = add(x, y)
+print("The sum is", total)
 
 @@ g11 ch02 p53
 title: Function: maximum of a list
@@ -521,6 +417,54 @@ def find_max(numbers):
 marks = [67, 89, 45, 92, 78]
 print("Highest marks:", find_max(marks))
 
+@@ g11 ch02 p29
+title: Libraries: random, datetime and statistics
+page: 30
+type: Book example
+task: Import the random library and roll a dice.
+code:
+import random
+import datetime
+import statistics
+
+# random: roll a dice
+dice = random.randint(1, 6)
+print("You rolled:", dice)
+
+# datetime: today's date
+today = datetime.date.today()
+print("Today's date:", today)
+
+# statistics: mean of marks
+marks = [56, 72, 81, 64, 90, 77]
+print("Mean marks:", statistics.mean(marks))
+
+@@ g11 ch02 p36
+title: List operations
+page: 31
+type: Book example
+task: Replace an item by its index, then add a new item at the end with append().
+code:
+# Create a list and perform list operations
+colours = ["Red", "Green", "Blue"]
+print("List:", colours)
+print("First item:", colours[0])
+
+colours[1] = "Yellow"          # change an item
+colours.append("White")        # add at the end
+colours.insert(0, "Black")     # add at index 0
+print("After change, append, insert:", colours)
+
+colours.remove("Blue")         # delete by value
+item = colours.pop(1)          # delete by index
+print("Popped:", item)
+print("After remove and pop:", colours)
+
+colours.sort()
+print("Sorted:", colours)
+print("Slice [0:2]:", colours[0:2])
+print("Is White in the list?", "White" in colours)
+
 @@ g11 ch02 p54
 title: Favourite books list
 page: 33
@@ -534,6 +478,20 @@ books[position] = "Brave New World"            # 2. replace a book
 books.remove("The Great Gatsby")               # 3. remove a book
 books = books + ["War and Peace", "Hamlet"]    # 4. merge two lists
 print(books)                                   # 5. print the final list
+
+@@ g11 ch02 p40
+title: Tuple: index, length and negative index
+page: 33
+type: Book example
+task: A tuple is like a list but cannot be changed. Create one, read items by index and find its length.
+code:
+# Create a tuple and use its items
+days = ("Mon", "Tue", "Wed", "Thu", "Fri")
+print("Tuple:", days)
+print("First day:", days[0])
+print("Last day:", days[-1])
+print("Days 2 to 4:", days[1:4])
+print("Number of days:", len(days))
 
 @@ g11 ch02 p55
 title: Indexing and slicing a list, tuple and string
@@ -558,96 +516,25 @@ print(subjects[-2:])
 # 5. Second last to last character of the string
 print(text[-2:])
 
-@@ g11 ch02 p57
-title: Predict the output: print with a variable
-page: 39
-type: Exercise
-task: Before you press Run, write down what this program will print. Then run it to check.
+@@ g11 ch01 p01
+title: Unit test for a simple function
+page: 15
+type: Class activity
+task: Write a small function, then write a test that checks the function gives the right answers.
+try: Change 16 to 15 in the first check and run again. A failing test stops with an AssertionError.
 code:
-city = "Lahore"
-print("City:", city)
+# A simple function: returns the square of a number
+def square(n):
+    return n * n
 
-@@ g11 ch02 p58
-title: Predict the output: nested short-hand if-else
-page: 39
-type: Exercise
-task: Work out which message is printed, then run the program to check.
-try: Change marks to 85 and attendance to 95. Which message is printed now?
-code:
-marks, attendance = 70, 90
-print("Gold medal" if marks > 80 and attendance > 90 else
-      "Certificate" if marks >= 60 and attendance >= 75 else
-      "Try harder")
+# Unit test: check the function with answers we already know
+def test_square():
+    assert square(4) == 16
+    assert square(0) == 0
+    assert square(-3) == 9
+    print("All tests passed")
 
-@@ g11 ch02 p59
-title: Evaluate Python expressions
-page: 40
-type: Exercise
-task: Evaluate the two expressions of Long Question 1 that are in the 2026-27 syllabus. Solve them by hand first.
-note: Parts (a) and (c) are left out by the 2026-27 smart syllabus.
-code:
-# Part (b)
-print((25 + 3 * 4 ** 2 - 6) / (2 ** 3 + 1) - 7)
-# Part (d)
-print(45 / (2 ** 2 + 3 * 4) + 8 * (7 - 3))
-
-@@ g11 ch02 p60
-title: Translate maths expressions to Python
-page: 40
-type: Exercise
-task: Write the mathematical expressions in Python syntax. Use * for multiply and ** for power.
-note: In part (a) the bottom part 6 − 2×3 equals 0, so the division cannot be done. Python shows ZeroDivisionError if you run it. That is why the line is a comment here.
-code:
-# (b) 7 + 2²
-print(7 + 2 ** 2)
-
-# (a) 5 × (3 + 2²) ÷ (6 − 2×3)
-top = 5 * (3 + 2 ** 2)
-bottom = 6 - 2 * 3
-print("Top =", top, " Bottom =", bottom)
-# print(top / bottom)    # remove the # to see ZeroDivisionError
-
-@@ g11 ch02 p61
-title: Positive, negative or zero (with input)
-page: 40
-type: Exercise
-task: Take a number as input and use if-elif-else to say whether it is positive, negative or zero.
-code:
-number = float(input("Enter a number: "))
-if number > 0:
-    print("The number is positive")
-elif number < 0:
-    print("The number is negative")
-else:
-    print("The number is zero")
-
-@@ g11 ch02 p62
-title: Odd numbers from 1 to 100 (while loop)
-page: 40
-type: Exercise
-task: With a while loop, print all odd numbers between 1 and 100, then count and print how many there are.
-code:
-n = 1
-count = 0
-while n <= 100:
-    if n % 2 != 0:
-        print(n, end=" ")
-        count += 1
-    n += 1
-print()
-print("Total odd numbers:", count)
-
-@@ g11 ch03 p01
-title: Even or odd (from the flowchart)
-page: 42
-type: Algorithm in Python
-task: Turn the even-or-odd flowchart into a program: read X, and if X mod 2 is 0 print Even, otherwise Odd.
-code:
-x = int(input("Enter an integer: "))
-if x % 2 == 0:
-    print("Even")
-else:
-    print("Odd")
+test_square()
 
 @@ g11 ch03 p03
 title: GCD with the Euclidean algorithm
@@ -665,40 +552,6 @@ while b != 0:
     b = remainder          # the remainder becomes the new b
     print("a =", a, " b =", b)
 print("GCD is", a)
-
-@@ g11 ch03 p05
-title: Merge sort
-page: 49
-type: Algorithm in Python
-task: Divide and conquer: split the list into two halves, sort each half, then merge the halves back in order.
-code:
-# Merge sort: divide the list, sort the halves, then merge them
-numbers = [14, 7, 3, 12]
-print("List:", numbers)
-
-# Step 1: Divide the list into two halves
-left = numbers[0:2]
-right = numbers[2:4]
-print("Left half:", left, " Right half:", right)
-
-# Step 2: Sort each half (swap the two items if needed)
-if left[0] > left[1]:
-    left = [left[1], left[0]]
-if right[0] > right[1]:
-    right = [right[1], right[0]]
-print("Sorted halves:", left, right)
-
-# Step 3: Merge, always taking the smaller front item
-result = []
-while len(left) > 0 and len(right) > 0:
-    if left[0] <= right[0]:
-        item = left.pop(0)
-    else:
-        item = right.pop(0)
-    result.append(item)
-    print("Take", item, "->", result)
-result = result + left + right     # add the items that are left
-print("Sorted list:", result)
 
 @@ g11 ch03 p06
 title: Greedy algorithm: coin change
@@ -726,46 +579,6 @@ fib = [0, 1]
 for i in range(2, n):
     fib.append(fib[i - 1] + fib[i - 2])
 print("First", n, "Fibonacci numbers:", fib)
-
-@@ g11 ch03 p08
-title: Bubble sort
-page: 50
-type: Algorithm in Python
-task: Compare neighbouring items and swap them if they are in the wrong order. Repeat the passes until the list is sorted.
-code:
-# Bubble sort: swap two neighbours if they are in the wrong order
-numbers = [5, 3, 8, 4, 2]
-print("Start :", numbers)
-n = len(numbers)
-for p in range(n - 1):
-    for i in range(n - 1):
-        if numbers[i] > numbers[i + 1]:
-            temp = numbers[i]              # swap the two numbers
-            numbers[i] = numbers[i + 1]
-            numbers[i + 1] = temp
-    print("Pass", p + 1, ":", numbers)
-print("Sorted:", numbers)
-
-@@ g11 ch03 p09
-title: Selection sort
-page: 51
-type: Algorithm in Python
-task: Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.
-code:
-# Selection sort: find the smallest number and bring it to the front
-numbers = [29, 10, 14, 37, 13]
-print("Start :", numbers)
-n = len(numbers)
-for i in range(n - 1):
-    smallest = i                       # position of the smallest number
-    for j in range(i + 1, n):
-        if numbers[j] < numbers[smallest]:
-            smallest = j
-    temp = numbers[i]                  # swap it with the first unsorted number
-    numbers[i] = numbers[smallest]
-    numbers[smallest] = temp
-    print("Pass", i + 1, ":", numbers)
-print("Sorted:", numbers)
 
 @@ g11 ch03 p10
 title: Linear search
@@ -811,6 +624,80 @@ while low <= high:
 if not found:
     print(target, "is not in the list")
 
+@@ g11 ch03 p08
+title: Bubble sort
+page: 50
+type: Algorithm in Python
+task: Compare neighbouring items and swap them if they are in the wrong order. Repeat the passes until the list is sorted.
+code:
+# Bubble sort: swap two neighbours if they are in the wrong order
+numbers = [5, 3, 8, 4, 2]
+print("Start :", numbers)
+n = len(numbers)
+for p in range(n - 1):
+    for i in range(n - 1):
+        if numbers[i] > numbers[i + 1]:
+            temp = numbers[i]              # swap the two numbers
+            numbers[i] = numbers[i + 1]
+            numbers[i + 1] = temp
+    print("Pass", p + 1, ":", numbers)
+print("Sorted:", numbers)
+
+@@ g11 ch03 p09
+title: Selection sort
+page: 51
+type: Algorithm in Python
+task: Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.
+code:
+# Selection sort: find the smallest number and bring it to the front
+numbers = [29, 10, 14, 37, 13]
+print("Start :", numbers)
+n = len(numbers)
+for i in range(n - 1):
+    smallest = i                       # position of the smallest number
+    for j in range(i + 1, n):
+        if numbers[j] < numbers[smallest]:
+            smallest = j
+    temp = numbers[i]                  # swap it with the first unsorted number
+    numbers[i] = numbers[smallest]
+    numbers[smallest] = temp
+    print("Pass", i + 1, ":", numbers)
+print("Sorted:", numbers)
+
+@@ g11 ch03 p05
+title: Merge sort
+page: 49
+type: Algorithm in Python
+task: Divide and conquer: split the list into two halves, sort each half, then merge the halves back in order.
+code:
+# Merge sort: divide the list, sort the halves, then merge them
+numbers = [14, 7, 3, 12]
+print("List:", numbers)
+
+# Step 1: Divide the list into two halves
+left = numbers[0:2]
+right = numbers[2:4]
+print("Left half:", left, " Right half:", right)
+
+# Step 2: Sort each half (swap the two items if needed)
+if left[0] > left[1]:
+    left = [left[1], left[0]]
+if right[0] > right[1]:
+    right = [right[1], right[0]]
+print("Sorted halves:", left, right)
+
+# Step 3: Merge, always taking the smaller front item
+result = []
+while len(left) > 0 and len(right) > 0:
+    if left[0] <= right[0]:
+        item = left.pop(0)
+    else:
+        item = right.pop(0)
+    result.append(item)
+    print("Take", item, "->", result)
+result = result + left + right     # add the items that are left
+print("Sorted list:", result)
+
 @@ g11 ch03 p12
 title: Breadth-first search (BFS)
 page: 52
@@ -847,60 +734,6 @@ while len(stack) > 0:
     stack = children[node] + stack     # put its children on top
 print("DFS order:", visited)
 
-@@ g11 ch04 p01
-title: List: create and print
-page: 57
-type: Book example
-task: Create a list for a shopping trip and print it.
-code:
-shopping = ["Bread", "Eggs", "Milk", "Rice", "Tea"]
-print(shopping)
-
-@@ g11 ch04 p02
-title: List insertion with insert()
-page: 57
-type: Book example
-task: Add an item at a chosen position with insert(index, item).
-code:
-tasks = ["Clean room", "Do homework", "Water plants"]
-tasks.insert(0, "Say prayers")      # add at the start
-tasks.insert(2, "Eat breakfast")    # add at index 2
-print(tasks)
-
-@@ g11 ch04 p03
-title: List deletion by value with remove()
-page: 57
-type: Book example
-task: Delete an item by its value with remove().
-code:
-tasks = ["Clean room", "Do homework", "Water plants"]
-tasks.remove("Do homework")
-print(tasks)
-
-@@ g11 ch04 p04
-title: List deletion by index with pop()
-page: 58
-type: Book example
-task: Delete an item by its position with pop(index). pop() also gives back the removed item.
-code:
-tasks = ["Clean room", "Do homework", "Water plants"]
-removed = tasks.pop(1)
-print("Removed:", removed)
-print(tasks)
-
-@@ g11 ch04 p05
-title: Searching a list with in
-page: 58
-type: Book example
-task: Check whether an item is in a list with the in keyword.
-try: Search for "Juice" instead.
-code:
-shopping = ["Bread", "Eggs", "Milk"]
-if "Milk" in shopping:
-    print("Milk is on the list")
-else:
-    print("Milk is not on the list")
-
 @@ g11 ch04 p06
 title: Stack: push and pop with a list
 page: 59
@@ -916,39 +749,6 @@ print("After 3 pushes:", plates)
 top = plates.pop()             # pop
 print("Popped:", top)
 print("Stack now:", plates)
-
-@@ g11 ch04 p07
-title: Queue with the queue module
-page: 60
-type: Book example
-task: A queue is First In, First Out (FIFO). Use Queue: put() to enqueue, get() to dequeue, queue[0] to peek.
-code:
-from queue import Queue
-
-clinic = Queue()
-clinic.put("Hira")          # enqueue
-clinic.put("Junaid")        # enqueue
-print("Front of queue:", clinic.queue[0])    # peek
-served = clinic.get()       # dequeue
-print("Served:", served)
-clinic.put("Maryam")        # enqueue
-print("Queue now:", list(clinic.queue))
-
-@@ g11 ch04 p10
-title: Two variables sharing one list
-page: 66
-type: Exercise
-task: When b = a, both names point to the same list, so a change through b also changes a. Use copy() to make a separate list.
-code:
-a = [1, 2, 3]
-b = a              # b is the same list as a
-b.append(4)
-print("a:", a)     # a has changed too!
-
-c = a.copy()       # c is a separate copy
-c.append(5)
-print("a:", a)
-print("c:", c)
 
 @@ g11 ch04 p11
 title: Stack operations: push, pop, peek, empty, size
@@ -983,6 +783,23 @@ pop()
 print("Is stack empty?", len(stack) == 0)
 print("Size of stack:", len(stack))
 
+@@ g11 ch04 p07
+title: Queue with the queue module
+page: 60
+type: Book example
+task: A queue is First In, First Out (FIFO). Use Queue: put() to enqueue, get() to dequeue, queue[0] to peek.
+code:
+from queue import Queue
+
+clinic = Queue()
+clinic.put("Hira")          # enqueue
+clinic.put("Junaid")        # enqueue
+print("Front of queue:", clinic.queue[0])    # peek
+served = clinic.get()       # dequeue
+print("Served:", served)
+clinic.put("Maryam")        # enqueue
+print("Queue now:", list(clinic.queue))
+
 @@ g11 ch04 p12
 title: Queue program: insertion and deletion
 page: 66
@@ -1001,269 +818,6 @@ print("Queue:", queue)
 first = queue.pop(0)
 print("Removed:", first)
 print("Queue:", queue)
-
-@@ g11 ch05 p01
-title: Mean, median, mode, variance and standard deviation
-page: 71
-type: Class activity
-task: Find the mean, median, mode, variance and standard deviation of weekly homework hours.
-note: pvariance and pstdev use the book's formula, which divides by N.
-try: Replace the data with the hours of 10 of your classmates.
-code:
-import statistics
-
-hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]
-print("Mean:", statistics.mean(hours))
-print("Median:", statistics.median(hours))
-print("Mode:", statistics.mode(hours))
-print("Variance:", statistics.pvariance(hours))
-print("Standard deviation:", round(statistics.pstdev(hours), 2))
-
-@@ g12 ch03 p01
-title: Class and objects
-page: 34
-type: Book example
-task: Define a class with __init__ and a method, then create two objects from it.
-code:
-class Book:
-    def __init__(self, title, author):
-        self.title = title
-        self.author = author
-
-    def show(self):
-        print(self.title, "by", self.author)
-
-# Create objects
-book1 = Book("Bang-e-Dra", "Allama Iqbal")
-book2 = Book("Aangan", "Khadija Mastoor")
-
-# Use the objects
-book1.show()
-book2.show()
-
-@@ g12 ch03 p02
-title: Encapsulation with a private variable
-page: 36
-type: Book example
-task: Keep data private with a double underscore (__) and change it only through methods.
-try: Remove the # from the last line to see the error when you try to reach the private variable directly.
-code:
-class Wallet:
-    def __init__(self, money):
-        self.__money = money          # private variable
-
-    def add(self, amount):
-        self.__money += amount
-
-    def spend(self, amount):
-        if amount <= self.__money:
-            self.__money -= amount
-        else:
-            print("Not enough money")
-
-    def get_money(self):
-        return self.__money
-
-my_wallet = Wallet(500)
-my_wallet.add(200)
-my_wallet.spend(150)
-my_wallet.spend(1000)
-print("Money left:", my_wallet.get_money())
-# print(my_wallet.__money)    # error: private variable
-
-@@ g12 ch04 p07
-title: SQLite: create a table, insert and show records
-page: 54
-type: Book example
-task: Connect to an SQLite database, create a table, insert records, then read them back with SELECT and fetchall().
-note: Here the database file lives only in your browser and starts empty each time you press Run.
-code:
-import sqlite3
-
-connection = sqlite3.connect("college.db")
-cursor = connection.cursor()
-# Start with a fresh table every time the program runs
-cursor.execute("DROP TABLE IF EXISTS students")
-
-cursor.execute("""CREATE TABLE IF NOT EXISTS students
-                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Talha', 66)")
-connection.commit()
-
-cursor.execute("SELECT * FROM students")
-rows = cursor.fetchall()
-for row in rows:
-    print(row)
-
-connection.close()
-
-@@ g12 ch04 p08
-title: SQLite: delete a record
-page: 56
-type: Book example
-task: Delete one record with DELETE ... WHERE, then show the table again.
-note: Here the database starts empty each time you press Run, so the program first creates the table and adds records.
-code:
-import sqlite3
-
-connection = sqlite3.connect("college.db")
-cursor = connection.cursor()
-# Start with a fresh table every time the program runs
-cursor.execute("DROP TABLE IF EXISTS students")
-cursor.execute("""CREATE TABLE IF NOT EXISTS students
-                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
-connection.commit()
-
-# Delete the student with id 1
-cursor.execute("DELETE FROM students WHERE id = 1")
-connection.commit()
-print("Record deleted")
-
-cursor.execute("SELECT * FROM students")
-print(cursor.fetchall())
-connection.close()
-
-@@ g12 ch04 p09
-title: SQL CRUD: Create, Read, Update, Delete
-page: 55
-type: Book example
-task: Run all four CRUD commands (INSERT, SELECT, UPDATE, DELETE) from Python.
-code:
-import sqlite3
-
-connection = sqlite3.connect("college.db")
-cursor = connection.cursor()
-# Start with a fresh table every time the program runs
-cursor.execute("DROP TABLE IF EXISTS teachers")
-cursor.execute("""CREATE TABLE IF NOT EXISTS teachers
-                  (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)""")
-
-# Create
-cursor.execute("INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')")
-cursor.execute("INSERT INTO teachers (id, name, subject) VALUES (2, 'Kamran', 'Computer')")
-# Read
-cursor.execute("SELECT * FROM teachers")
-print("After insert:", cursor.fetchall())
-# Update
-cursor.execute("UPDATE teachers SET subject = 'Mathematics' WHERE id = 1")
-cursor.execute("SELECT * FROM teachers")
-print("After update:", cursor.fetchall())
-# Delete
-cursor.execute("DELETE FROM teachers WHERE id = 2")
-cursor.execute("SELECT * FROM teachers")
-print("After delete:", cursor.fetchall())
-
-connection.commit()
-connection.close()
-
-@@ g12 ch04 p12
-title: SQLite: update a student's marks
-page: 56
-type: Class activity
-task: Update one student's marks with UPDATE ... SET ... WHERE and show the updated data.
-code:
-import sqlite3
-
-connection = sqlite3.connect("college.db")
-cursor = connection.cursor()
-# Start with a fresh table every time the program runs
-cursor.execute("DROP TABLE IF EXISTS students")
-cursor.execute("""CREATE TABLE IF NOT EXISTS students
-                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
-cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
-connection.commit()
-
-print("Before:", cursor.execute("SELECT * FROM students").fetchall())
-
-# Update Hassan's marks
-cursor.execute("UPDATE students SET marks = 82 WHERE name = 'Hassan'")
-connection.commit()
-
-print("After :", cursor.execute("SELECT * FROM students").fetchall())
-connection.close()
-
-
-@@ g11 ch02 p70
-title: Result card: percentage and grade
-type: Real-world problem
-task: Take the obtained marks and total marks, then show the percentage and the grade.
-code:
-# Result card: find percentage and grade
-obtained = float(input("Enter obtained marks: "))
-total = float(input("Enter total marks: "))
-percentage = obtained / total * 100
-print("Percentage:", round(percentage, 2))
-if percentage >= 80:
-    print("Grade: A+")
-elif percentage >= 70:
-    print("Grade: A")
-elif percentage >= 60:
-    print("Grade: B")
-elif percentage >= 50:
-    print("Grade: C")
-elif percentage >= 33:
-    print("Grade: D")
-else:
-    print("Grade: Fail")
-
-@@ g11 ch05 p02
-title: Bar chart of product sales
-type: Data visualization
-task: Draw a bar chart of the sales of four products with Matplotlib.
-note: Install Matplotlib once before running in IDLE: open Command Prompt (not IDLE) and type: pip install matplotlib
-code:
-import matplotlib.pyplot as plt
-
-products = ["Product A", "Product B", "Product C", "Product D"]
-sales = [800, 1000, 600, 400]
-
-plt.bar(products, sales, color="skyblue")
-plt.xlabel("Products")
-plt.ylabel("Sales")
-plt.title("Sales of Products")
-plt.show()
-
-@@ g11 ch05 p03
-title: Population and sample
-type: Data analysis
-task: Take a random sample from a population of marks and compare the mean of the sample with the mean of the population.
-code:
-import random
-import statistics
-
-# Population: marks of all 20 students of a class
-population = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,
-              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]
-# Sample: 5 students chosen at random
-sample = random.sample(population, 5)
-
-print("Population size:", len(population))
-print("Sample:", sample)
-print("Population mean:", statistics.mean(population))
-print("Sample mean:", statistics.mean(sample))
-
-@@ g11 ch05 p04
-title: Data scraping from HTML text
-type: Data collection
-task: Take the city names out of a small piece of HTML, the way a scraper collects data from a web page.
-code:
-# A small piece of a web page (HTML)
-html = "<ul><li>Lahore</li><li>Karachi</li><li>Quetta</li></ul>"
-
-cities = []
-parts = html.split("<li>")          # cut the text at every <li> tag
-for part in parts:
-    if "</li>" in part:
-        city = part.split("</li>")[0]   # keep the text before </li>
-        cities.append(city)
-
-print("Data found:", cities)
-print("Number of cities:", len(cities))
 
 @@ g11 ch04 p20
 title: Linked list: create and traverse
@@ -1330,6 +884,126 @@ while len(queue) > 0:
             visited.append(j)
             queue.append(j)
 
+@@ g11 ch05 p01
+title: Mean, median, mode, variance and standard deviation
+page: 71
+type: Class activity
+task: Find the mean, median, mode, variance and standard deviation of weekly homework hours.
+try: Replace the data with the hours of 10 of your classmates.
+code:
+import statistics
+
+hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]
+print("Mean:", statistics.mean(hours))
+print("Median:", statistics.median(hours))
+print("Mode:", statistics.mode(hours))
+print("Variance:", statistics.pvariance(hours))
+print("Standard deviation:", round(statistics.pstdev(hours), 2))
+
+@@ g11 ch05 p02
+title: Bar chart of product sales
+type: Data visualization
+task: Draw a bar chart of the sales of four products with Matplotlib.
+note: Install Matplotlib once before running in IDLE: open Command Prompt (not IDLE) and type: pip install matplotlib
+code:
+import matplotlib.pyplot as plt
+
+products = ["Product A", "Product B", "Product C", "Product D"]
+sales = [800, 1000, 600, 400]
+
+plt.bar(products, sales, color="skyblue")
+plt.xlabel("Products")
+plt.ylabel("Sales")
+plt.title("Sales of Products")
+plt.show()
+
+@@ g11 ch05 p03
+title: Population and sample
+type: Data analysis
+task: Take a random sample from a population of marks and compare the mean of the sample with the mean of the population.
+code:
+import random
+import statistics
+
+# Population: marks of all 20 students of a class
+population = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,
+              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]
+# Sample: 5 students chosen at random
+sample = random.sample(population, 5)
+
+print("Population size:", len(population))
+print("Sample:", sample)
+print("Population mean:", statistics.mean(population))
+print("Sample mean:", statistics.mean(sample))
+
+@@ g11 ch05 p04
+title: Data scraping from HTML text
+type: Data collection
+task: Take the city names out of a small piece of HTML, the way a scraper collects data from a web page.
+code:
+# A small piece of a web page (HTML)
+html = "<ul><li>Lahore</li><li>Karachi</li><li>Quetta</li></ul>"
+
+cities = []
+parts = html.split("<li>")          # cut the text at every <li> tag
+for part in parts:
+    if "</li>" in part:
+        city = part.split("</li>")[0]   # keep the text before </li>
+        cities.append(city)
+
+print("Data found:", cities)
+print("Number of cities:", len(cities))
+
+@@ g12 ch03 p01
+title: Class and objects
+page: 34
+type: Book example
+task: Define a class with __init__ and a method, then create two objects from it.
+code:
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def display(self):
+        print("Student Name:", self.name)
+
+# Creating objects
+object1 = Student("Ali")
+object2 = Student("Ahmed")
+
+# Using objects
+object1.display()
+object2.display()
+
+@@ g12 ch03 p02
+title: Encapsulation with a private variable
+page: 36
+type: Book example
+task: Keep data private with a double underscore (__) and change it only through methods.
+code:
+class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance      # private variable
+
+    def deposit(self, amount):
+        self.__balance += amount
+
+    def withdraw(self, amount):
+        if amount <= self.__balance:
+            self.__balance -= amount
+        else:
+            print("Insufficient balance")
+
+    def get_balance(self):
+        return self.__balance
+
+account = BankAccount(1000)
+account.deposit(500)
+account.withdraw(300)
+account.withdraw(5000)
+print("Balance:", account.get_balance())
+# print(account.__balance)    # error: private variable
+
 @@ g12 ch03 p10
 title: OOP: student result in a class
 type: OOP problem
@@ -1363,6 +1037,33 @@ class Student:
 student1 = Student("Ayesha", [85, 78, 92])
 student1.show()
 
+@@ g12 ch04 p07
+title: SQLite: create a table, insert and show records
+page: 54
+type: Book example
+task: Connect to an SQLite database, create a table, insert records, then read them back with SELECT and fetchall().
+code:
+import sqlite3
+
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
+
+cursor.execute("""CREATE TABLE IF NOT EXISTS students
+                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Talha', 66)")
+connection.commit()
+
+cursor.execute("SELECT * FROM students")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+
+connection.close()
+
 @@ g12 ch04 p20
 title: SQLite: SELECT with WHERE and ORDER BY
 type: Database
@@ -1386,6 +1087,93 @@ cursor.execute("SELECT name, marks FROM students WHERE marks >= 33 ORDER BY mark
 rows = cursor.fetchall()
 for row in rows:
     print(row)
+connection.close()
+
+@@ g12 ch04 p12
+title: SQLite: update a student's marks
+page: 56
+type: Class activity
+task: Update one student's marks with UPDATE ... SET ... WHERE and show the updated data.
+code:
+import sqlite3
+
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE IF NOT EXISTS students
+                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
+connection.commit()
+
+print("Before:", cursor.execute("SELECT * FROM students").fetchall())
+
+# Update Hassan's marks
+cursor.execute("UPDATE students SET marks = 82 WHERE name = 'Hassan'")
+connection.commit()
+
+print("After :", cursor.execute("SELECT * FROM students").fetchall())
+connection.close()
+
+@@ g12 ch04 p08
+title: SQLite: delete a record
+page: 56
+type: Book example
+task: Delete one record with DELETE ... WHERE, then show the table again.
+code:
+import sqlite3
+
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE IF NOT EXISTS students
+                  (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Hassan', 78)")
+cursor.execute("INSERT INTO students (name, marks) VALUES ('Mahnoor', 85)")
+connection.commit()
+
+# Delete the student with id 1
+cursor.execute("DELETE FROM students WHERE id = 1")
+connection.commit()
+print("Record deleted")
+
+cursor.execute("SELECT * FROM students")
+print(cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p09
+title: SQL CRUD: Create, Read, Update, Delete
+page: 55
+type: Book example
+task: Run all four CRUD commands (INSERT, SELECT, UPDATE, DELETE) from Python.
+code:
+import sqlite3
+
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+# Start with a fresh table every time the program runs
+cursor.execute("DROP TABLE IF EXISTS teachers")
+cursor.execute("""CREATE TABLE IF NOT EXISTS teachers
+                  (id INTEGER PRIMARY KEY, name TEXT, subject TEXT)""")
+
+# Create
+cursor.execute("INSERT INTO teachers (id, name, subject) VALUES (1, 'Sana', 'Physics')")
+cursor.execute("INSERT INTO teachers (id, name, subject) VALUES (2, 'Kamran', 'Computer')")
+# Read
+cursor.execute("SELECT * FROM teachers")
+print("After insert:", cursor.fetchall())
+# Update
+cursor.execute("UPDATE teachers SET subject = 'Mathematics' WHERE id = 1")
+cursor.execute("SELECT * FROM teachers")
+print("After update:", cursor.fetchall())
+# Delete
+cursor.execute("DELETE FROM teachers WHERE id = 2")
+cursor.execute("SELECT * FROM teachers")
+print("After delete:", cursor.fetchall())
+
+connection.commit()
 connection.close()
 
 @@ g12 ch04 p21
@@ -1594,3 +1382,308 @@ if p < alpha:
     print("Reject H0: the die is not fair")
 else:
     print("Accept H0: the die is fair")
+
+@@ g11 ch02 p02
+title: Comments
+page: 21
+type: Book example
+task: Use a single-line comment (#) and a multi-line comment (''' ''') in a program. Python ignores comments.
+try: Put a # in front of a print line. That line becomes a comment and does not run.
+code:
+# This is a single-line comment
+print("Lahore is the capital of Punjab")
+'''
+This is a multi-line comment.
+Python ignores all these lines.
+'''
+print("Python is easy to learn")
+
+@@ g11 ch02 p03
+title: Variables
+page: 22
+type: Book example
+task: Store a value in a variable, print it, then store a new value in the same variable.
+try: Add a third student with different marks.
+code:
+marks = 85
+print("Ayesha scored", marks, "marks")
+marks = 92
+print("Bilal scored", marks, "marks")
+
+@@ g11 ch02 p05
+title: Output: joining strings with +
+page: 22
+type: Book example
+task: Join (concatenate) strings with + inside print().
+try: Ask for the city too and print "Welcome, <name> from <city>!".
+code:
+name = input("Enter your name: ")
+print("Welcome, " + name + "!")
+
+@@ g11 ch02 p06
+title: Integer input with int()
+page: 23
+type: Book example
+task: input() always gives text. Convert it to a whole number with int() so you can do maths with it.
+try: Enter a word instead of a number and see the ValueError.
+code:
+marks = int(input("Enter your marks: "))
+print("Your marks are:", marks)
+print("With 5 bonus marks:", marks + 5)
+
+@@ g11 ch02 p07
+title: Float input with float()
+page: 23
+type: Book example
+task: Convert input to a decimal number with float().
+code:
+weight = float(input("Enter your weight in kg: "))
+print("Your weight is", weight, "kg")
+print("Half of your weight is", weight / 2, "kg")
+
+@@ g11 ch02 p12
+title: Expressions with parentheses
+page: 25
+type: Book example
+task: Show how parentheses change the order in which an expression is worked out.
+code:
+without_brackets = 5 + 3 * 2
+with_brackets = (5 + 3) * 2
+print("5 + 3 * 2   =", without_brackets)
+print("(5 + 3) * 2 =", with_brackets)
+
+@@ g11 ch02 p27
+title: Function with parameters and return
+page: 29
+type: Book example
+task: A function takes two parameters and returns their sum.
+try: Write a function multiply(a, b) and call it.
+code:
+def add(a, b):
+    return a + b
+
+total = add(12, 30)
+print("The sum is", total)
+
+@@ g11 ch02 p28
+title: Default parameter
+page: 29
+type: Book example
+task: Give a parameter a default value that is used when no argument is passed.
+code:
+def greet(name="Student"):
+    return "Hello, " + name + "!"
+
+print(greet())
+print(greet("Hamza"))
+
+@@ g11 ch02 p30
+title: Library: date and time
+page: 30
+type: Book example
+task: Import the datetime library and show today's date and the current time.
+note: The time shown here comes from the browser. On some phones it may show the UTC time.
+code:
+import datetime
+
+now = datetime.datetime.now()
+print("Date and time now:", now)
+print("Today's date:", now.date())
+
+@@ g11 ch02 p31
+title: Library: statistics mean
+page: 30
+type: Book example
+task: Use the statistics library to find the mean (average) of a list of marks.
+try: Add a line that prints statistics.median(marks).
+code:
+import statistics
+
+marks = [56, 72, 81, 64, 90, 77]
+average = statistics.mean(marks)
+print("Mean marks:", average)
+
+@@ g11 ch02 p34
+title: List: create and print
+page: 31
+type: Book example
+task: Create a list of items in square brackets and print it.
+code:
+colours = ["Red", "Green", "Blue"]
+print(colours)
+
+@@ g11 ch02 p35
+title: List: access items by index
+page: 31
+type: Book example
+task: Get one item from a list by its index. The first index is 0.
+code:
+colours = ["Red", "Green", "Blue"]
+print(colours[0])
+print(colours[2])
+
+@@ g11 ch02 p37
+title: List methods: append and sort
+page: 32
+type: Book example
+task: Add an item with append() and arrange the list in order with sort().
+code:
+cities = ["Multan", "Karachi", "Sialkot"]
+cities.append("Gujranwala")
+cities.sort()
+print(cities)
+
+@@ g11 ch02 p38
+title: List: slicing and joining
+page: 32
+type: Book example
+task: Take a slice of a list with [start:end] and join two lists with +.
+code:
+numbers = [10, 20, 30, 40, 50, 60]
+part = numbers[2:5]        # items at index 2, 3 and 4
+more = [70, 80]
+joined = part + more
+print(joined)
+
+@@ g11 ch02 p39
+title: List: sort and remove
+page: 32
+type: Book example
+task: Sort a list, then remove an item by its value with remove().
+code:
+names = ["Usman", "Amna", "Fahad", "Iqra"]
+names.sort()
+names.remove("Fahad")
+print(names)
+
+@@ g11 ch02 p41
+title: Indexing and slicing with negative indices
+page: 34
+type: Book example
+task: Read items from the start with positive indices and from the end with negative indices.
+code:
+letters = ["A", "B", "C", "D", "E", "F"]
+print("First item:", letters[0])
+print("Last item:", letters[-1])
+print("Index 1 to 3:", letters[1:4])
+print("Last three:", letters[-3:])
+print("All but the last:", letters[:-1])
+
+@@ g11 ch02 p50
+title: Positive, negative or zero
+page: 27
+type: Class activity
+task: Use if-elif-else to say whether a number is positive, negative or zero.
+try: Change number to 0, then to 15.
+code:
+number = -7
+if number > 0:
+    print("Positive")
+elif number < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+@@ g11 ch02 p57
+title: Predict the output: print with a variable
+page: 39
+type: Exercise
+task: Before you press Run, write down what this program will print. Then run it to check.
+code:
+city = "Lahore"
+print("City:", city)
+
+@@ g11 ch02 p58
+title: Predict the output: nested short-hand if-else
+page: 39
+type: Exercise
+task: Work out which message is printed, then run the program to check.
+try: Change marks to 85 and attendance to 95. Which message is printed now?
+code:
+marks, attendance = 70, 90
+print("Gold medal" if marks > 80 and attendance > 90 else
+      "Certificate" if marks >= 60 and attendance >= 75 else
+      "Try harder")
+
+@@ g11 ch03 p01
+title: Even or odd (from the flowchart)
+page: 42
+type: Algorithm in Python
+task: Turn the even-or-odd flowchart into a program: read X, and if X mod 2 is 0 print Even, otherwise Odd.
+code:
+x = int(input("Enter an integer: "))
+if x % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+@@ g11 ch04 p01
+title: List: create and print
+page: 57
+type: Book example
+task: Create a list for a shopping trip and print it.
+code:
+shopping = ["Bread", "Eggs", "Milk", "Rice", "Tea"]
+print(shopping)
+
+@@ g11 ch04 p02
+title: List insertion with insert()
+page: 57
+type: Book example
+task: Add an item at a chosen position with insert(index, item).
+code:
+tasks = ["Clean room", "Do homework", "Water plants"]
+tasks.insert(0, "Say prayers")      # add at the start
+tasks.insert(2, "Eat breakfast")    # add at index 2
+print(tasks)
+
+@@ g11 ch04 p03
+title: List deletion by value with remove()
+page: 57
+type: Book example
+task: Delete an item by its value with remove().
+code:
+tasks = ["Clean room", "Do homework", "Water plants"]
+tasks.remove("Do homework")
+print(tasks)
+
+@@ g11 ch04 p04
+title: List deletion by index with pop()
+page: 58
+type: Book example
+task: Delete an item by its position with pop(index). pop() also gives back the removed item.
+code:
+tasks = ["Clean room", "Do homework", "Water plants"]
+removed = tasks.pop(1)
+print("Removed:", removed)
+print(tasks)
+
+@@ g11 ch04 p05
+title: Searching a list with in
+page: 58
+type: Book example
+task: Check whether an item is in a list with the in keyword.
+try: Search for "Juice" instead.
+code:
+shopping = ["Bread", "Eggs", "Milk"]
+if "Milk" in shopping:
+    print("Milk is on the list")
+else:
+    print("Milk is not on the list")
+
+@@ g11 ch04 p10
+title: Two variables sharing one list
+page: 66
+type: Exercise
+task: When b = a, both names point to the same list, so a change through b also changes a. Use copy() to make a separate list.
+code:
+a = [1, 2, 3]
+b = a              # b is the same list as a
+b.append(4)
+print("a:", a)     # a has changed too!
+
+c = a.copy()       # c is a separate copy
+c.append(5)
+print("a:", a)
+print("c:", c)
+

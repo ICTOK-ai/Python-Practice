@@ -1,94 +1,71 @@
-# Full program statement for each experiment: id | statement
-g11/ch02/p01 | Write a Python program to print a welcome message on the screen.
-g11/ch02/p02 | Write a Python program that uses single-line and multi-line comments and prints two messages.
-g11/ch02/p03 | Write a Python program to store marks in a variable, print them, then change the value and print again.
-g11/ch02/p04 | Write a Python program to take the user's name as input and greet the user.
-g11/ch02/p05 | Write a Python program to take the user's name as input and print a welcome message by joining strings with +.
-g11/ch02/p06 | Write a Python program to take marks as a whole number from the user and print the marks with 5 bonus marks added.
-g11/ch02/p07 | Write a Python program to take weight as a decimal number from the user and print the weight and half of it.
-g11/ch02/p08 | Write a Python program to apply all arithmetic operators (+, -, *, /, //, %, **) on two numbers and print the results.
-g11/ch02/p48 | Write a Python program to compute and print the values of two arithmetic expressions.
-g11/ch02/p12 | Write a Python program to show how parentheses change the answer of an expression.
-g11/ch02/p59 | Write a Python program to evaluate two long Python expressions and print their values.
-g11/ch02/p60 | Write a Python program to translate mathematical expressions into Python and print their values.
-g11/ch02/p09 | Write a Python program to compare two numbers with all comparison operators and print True or False.
-g11/ch02/p10 | Write a Python program to show the working of assignment operators (+=, -=, *=, /=, //=, %=, **=).
-g11/ch02/p11 | Write a Python program to show the working of the logical operators and, or and not.
-g11/ch02/p57 | Write a Python program to store a city name in a variable and print it with a label. Predict the output first.
-g11/ch02/p14 | Write a Python program to check marks with an if statement and print "You have passed" when marks are 33 or more.
-g11/ch02/p16 | Write a Python program to check marks with an if-else statement and print "Pass" or "Fail".
-g11/ch02/p18 | Write a Python program to print "Pass" or "Fail" using a short-hand if-else.
-g11/ch02/p49 | Write a Python program to take a number from the user and check whether it is even or odd.
-g11/ch03/p01 | Write a Python program from the flowchart to take an integer from the user and check whether it is even or odd.
-g11/ch02/p20 | Write a Python program to show the action for a traffic light colour using if-elif-else.
-g11/ch02/p50 | Write a Python program to check whether a number is positive, negative or zero.
-g11/ch02/p61 | Write a Python program to take a number from the user and check whether it is positive, negative or zero.
-g11/ch02/p47 | Write a Python program to take weight and height from the user, calculate the BMI and show the BMI category.
-g11/ch02/p70 | Write a Python program to take obtained marks and total marks from the user, then find the percentage and the grade.
-g11/ch02/p58 | Write a Python program to choose an award from marks and attendance using a nested short-hand if-else. Predict the output first.
-g11/ch02/p22 | Write a Python program to count from 1 to 5 using a while loop.
-g11/ch02/p51 | Write a Python program to print the even numbers from 1 to 20 and count the odd numbers using a while loop.
-g11/ch02/p62 | Write a Python program to print all odd numbers from 1 to 100 and their total using a while loop.
-g11/ch02/p24 | Write a Python program to print every item of a list of subjects using a for loop.
-g11/ch02/p52 | Write a Python program to print the even numbers from 2 to 10 and the first 10 multiples of 3 using for loops with range().
+# Full program statement for each experiment: id | statement (from notebook/programs-v3.txt)
+g11/ch02/p01 | Write a Python program which shows a welcome message, your name, class, college name and roll number on screen.
+g11/ch02/p04 | Write a Python program that takes a student's name, age and percentage from the user and displays them.
+g11/ch02/p08 | Write a Python program that takes two numbers from the user and performs all arithmetic operations on them.
+g11/ch02/p09 | Write a Python program that takes two numbers from the user and compares them with all comparison operators.
+g11/ch02/p10 | Write a Python program that takes a number from the user and applies all assignment operators on it.
+g11/ch02/p11 | Write a Python program that takes marks and attendance from the user and checks whether the student can sit in the exam, using logical operators.
+g11/ch02/p48 | Compute the expressions 10 + 3 * 2 ** 2 - 5 / 5 and (10 + 3) * (2 ** (2 - 1)) / 5 in Python.
+g11/ch02/p59 | Evaluate the given Python expressions (b) and (d).
+g11/ch02/p60 | Translate the given mathematical expressions into Python.
+g11/ch02/p14 | Write a Python program that takes the temperature from the user and prints "It is a hot day" if it is above 30 (if statement).
+g11/ch02/p16 | Write a Python program that takes the temperature from the user and prints whether it is a hot day or not (if-else).
+g11/ch02/p18 | Write a Python program that takes marks from the user and prints Pass or Fail using a short-hand if-else.
+g11/ch02/p20 | Write a Python program that takes the weather from the user and gives advice using if-elif-else.
+g11/ch02/p49 | Write a Python program that takes a number from the user and checks whether it is even or odd.
+g11/ch02/p61 | Write a Python program that takes a number as input and checks whether it is positive, negative or zero using an if-elif-else statement.
+g11/ch02/p47 | Write a Python program that takes weight and height from the user and calculates the BMI.
+g11/ch02/p70 | Write a Python program that takes obtained and total marks from the user and prints the percentage and grade.
+g11/ch02/p22 | Write a Python program that takes a number N from the user and prints the counting from 1 to N using a while loop.
+g11/ch02/p51 | Write a Python program that prints even and counts the odd numbers from 1 to 20 using a while loop.
+g11/ch02/p62 | Write a Python program using a while loop that prints all the odd numbers between 1 and 100. Also count and print the total number of odd numbers.
+g11/ch02/p72 | Write a program using a while loop that prints all the odd numbers between 17 and 97.
+g11/ch02/p73 | Write a Python program that takes a number from the user and calculates and prints its factorial.
+g11/ch02/p24 | Write a Python program that greets each friend in a list using a for loop.
+g11/ch02/p52 | Write a for loop using range() to print the even numbers from 2 to 10, and the first 10 multiples of 3.
+g11/ch02/p74 | Write a Python program that takes a number N from the user and prints the sum of 1 to N using a for loop.
+g11/ch02/p26 | Write a Python program with functions: greet(name) with a default parameter, and add(a, b) that returns the sum of two numbers entered by the user.
+g11/ch02/p53 | Write a Python program that finds the largest number in a list using a function.
+g11/ch02/p29 | Write a Python program that rolls a dice with random, shows today's date with datetime, and finds the mean of marks with statistics.
+g11/ch02/p36 | Write a Python program to create a list and perform these operations: access, change, append, insert, remove, pop, sort and slice.
+g11/ch02/p54 | Write a Python program for the favourite books list: add, replace, remove and merge books.
+g11/ch02/p40 | Write a Python program to create a tuple and show its items, length and negative indexing.
+g11/ch02/p55 | Write a Python program to perform indexing and slicing on a list, a tuple and a string.
+g11/ch01/p01 | Write a unit test for a simple function.
 g11/ch03/p03 | Write a Python program to find the GCD of two numbers using the Euclidean algorithm.
-g11/ch03/p06 | Write a Python program to give change for an amount using the fewest coins (greedy algorithm).
-g11/ch02/p26 | Write a Python program to define a function that welcomes a student and call it two times.
-g11/ch02/p27 | Write a Python program to define a function that takes two numbers and returns their sum.
-g11/ch02/p28 | Write a Python program to define a function with a default parameter and call it with and without a value.
-g11/ch01/p01 | Write a Python program to test a function that finds the square of a number (unit testing with assert).
-g11/ch02/p29 | Write a Python program to roll a dice using the random library.
-g11/ch02/p30 | Write a Python program to print today's date and the current time using the datetime library.
-g11/ch02/p31 | Write a Python program to find the mean of a list of marks using the statistics library.
-g11/ch05/p01 | Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.
-g11/ch05/p02 | Write a Python program to draw a bar chart of the sales of four products using Matplotlib.
-g11/ch05/p03 | Write a Python program to take a random sample from a population of marks and compare their means.
-g11/ch02/p34 | Write a Python program to create a list of colours and print it.
-g11/ch04/p01 | Write a Python program to create a shopping list and print it.
-g11/ch02/p35 | Write a Python program to print list items by their index.
-g11/ch02/p36 | Write a Python program to change an item of a list and add a new item at the end.
-g11/ch04/p02 | Write a Python program to insert items into a list at given positions using insert().
-g11/ch04/p03 | Write a Python program to delete an item from a list by its value using remove().
-g11/ch04/p04 | Write a Python program to delete an item from a list by its index using pop().
-g11/ch04/p05 | Write a Python program to check whether an item is in a list using the in operator.
-g11/ch02/p37 | Write a Python program to add a city to a list and sort the list.
-g11/ch02/p38 | Write a Python program to take a slice of a list and join it with another list.
-g11/ch02/p39 | Write a Python program to sort a list of names and remove one name.
-g11/ch02/p54 | Write a Python program to add, replace, remove and merge items in a list of favourite books.
-g11/ch04/p10 | Write a Python program to show what happens when two variables share one list, and how copy() makes a separate list.
-g11/ch02/p53 | Write a Python program to find the highest marks in a list using a function.
-g11/ch02/p40 | Write a Python program to create a tuple of days, print items by index and find its length.
-g11/ch02/p41 | Write a Python program to access list items with positive and negative indices and slices.
-g11/ch02/p55 | Write a Python program to apply indexing and slicing on a list, a tuple and a string.
-g11/ch05/p04 | Write a Python program to collect city names from a piece of HTML text (data scraping).
-g11/ch03/p10 | Write a Python program to search for a city in a list using linear search.
+g11/ch03/p06 | Write a Python program to give change for an amount using the greedy method.
 g11/ch03/p07 | Write a Python program to print the first 10 Fibonacci numbers using dynamic programming.
-g11/ch03/p08 | Write a Python program to sort a list of numbers using bubble sort.
-g11/ch03/p09 | Write a Python program to sort a list of numbers using selection sort.
+g11/ch03/p10 | Write a Python program to search for an item in a list using linear search.
 g11/ch03/p11 | Write a Python program to search for a number in a sorted list using binary search.
-g11/ch04/p06 | Write a Python program to push and pop items on a stack using a list.
-g11/ch04/p11 | Write a Python program to perform the stack operations push, pop, peek, empty check and size.
-g11/ch04/p07 | Write a Python program to enqueue, peek and dequeue items using the Queue module.
-g11/ch04/p12 | Write a Python program to implement a queue with a list (insertion and deletion).
-g11/ch04/p20 | Write a Python program to create a linked list and visit all its nodes in order.
-g11/ch03/p12 | Write a Python program to visit all nodes of a tree using breadth-first search (BFS).
-g11/ch03/p13 | Write a Python program to visit all nodes of a tree using depth-first search (DFS).
+g11/ch03/p08 | Write a Python program to sort a list using bubble sort.
+g11/ch03/p09 | Write a Python program to sort a list using selection sort.
+g11/ch03/p05 | Write a Python program to sort a list using merge sort.
+g11/ch03/p12 | Write a Python program to visit a tree using breadth-first search (BFS).
+g11/ch03/p13 | Write a Python program to visit a tree using depth-first search (DFS).
+g11/ch04/p06 | Write a Python program to push and pop books on a stack using a list.
+g11/ch04/p11 | Explain the operations on stack with Python code (push, pop, peek, empty, size).
+g11/ch04/p07 | Write a Python program to enqueue, peek and dequeue using the Queue module.
+g11/ch04/p12 | Write a simple program to implement a queue (insertion and deletion).
+g11/ch04/p20 | Write a Python program to create a linked list and visit its nodes.
 g11/ch04/p21 | Write a Python program to search for a node in a tree.
 g11/ch04/p22 | Write a Python program to represent a network of cities as a graph and traverse it.
-g11/ch03/p05 | Write a Python program to sort a list using merge sort.
-g12/ch03/p01 | Write a Python program to create a Book class and make two objects from it.
-g12/ch03/p02 | Write a Python program to keep the money in a wallet private using encapsulation.
-g12/ch03/p10 | Write a Python program to make a Student class that finds the total, percentage and grade of a student.
+g11/ch05/p01 | Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.
+g11/ch05/p02 | Write a Python program to draw a bar chart of product sales.
+g11/ch05/p03 | Write a Python program to take a sample from a population and compare their means.
+g11/ch05/p04 | Write a Python program to collect data from a piece of HTML text (data scraping).
+g12/ch03/p01 | Write a Python program to create a Student class and make objects from it.
+g12/ch03/p02 | Write a Python program to show encapsulation with a BankAccount class.
+g12/ch03/p10 | Write a Python program with a Student class that finds total, percentage and grade.
 g12/ch04/p07 | Write a Python program to create a table in SQLite, insert records and show them.
-g12/ch04/p20 | Write a Python program to show passed students from highest to lowest marks using SELECT with WHERE and ORDER BY.
-g12/ch04/p12 | Write a Python program to update a student's marks in an SQLite table.
-g12/ch04/p08 | Write a Python program to delete a record from an SQLite table.
-g12/ch04/p09 | Write a Python program to perform CRUD (Create, Read, Update, Delete) operations on an SQLite table.
-g12/ch04/p21 | Write a Python program to create an SQLite table with PRIMARY KEY, NOT NULL, UNIQUE and CHECK constraints.
-g12/ch04/p22 | Write a Python program to create two related tables joined by a foreign key.
-g12/ch04/p23 | Write a Python program to show each student with the class name by joining two tables.
-g12/ch04/p24 | Write a Python program to handle a database error using try, except and finally.
-g12/ch04/p25 | Write a Python program that lets only the admin enter marks and accepts marks from 0 to 100 only.
-g12/ch06/p01 | Write a Python program to train a linear regression model on study hours and exam scores and predict a new score.
-g12/ch07/p01 | Write a Python program to test whether a new teaching method improves marks using a t-test.
-g12/ch07/p02 | Write a Python program to check whether a die is fair using the chi-square test.
+g12/ch04/p20 | Write a Python program to show selected records using SELECT with WHERE and ORDER BY.
+g12/ch04/p12 | Write a Python program to update a student's marks in a database.
+g12/ch04/p08 | Write a Python program to delete a record from a database.
+g12/ch04/p09 | Write a Python program to perform CRUD operations on a database table.
+g12/ch04/p21 | Write a Python program to create a table with constraints.
+g12/ch04/p22 | Write a Python program to create two related tables with a foreign key.
+g12/ch04/p23 | Write a Python program to join two tables with JOIN.
+g12/ch04/p24 | Write a Python program to handle a database error with try and except.
+g12/ch04/p25 | Write a Python program for input validation and access control.
+g12/ch06/p01 | Write a Python program to train a linear regression model and predict a score.
+g12/ch07/p01 | Write a Python program to perform a t-test on marks.
+g12/ch07/p02 | Write a Python program to perform a chi-square test on a die.

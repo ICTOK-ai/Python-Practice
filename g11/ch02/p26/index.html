@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Defining and calling a function | Python Practice</title>
-<meta name="description" content="Define a function with def, then call (invoke) it by its name.">
+<title>Functions: parameters, return and default parameter | Python Practice</title>
+<meta name="description" content="Write a Python program with functions: greet(name) with a default parameter, and add(a, b) that returns the sum of two numbers entered by the user.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 35 · Grade 11</p>
-<h1>Defining and calling a function</h1>
+<p class="label">Experiment 26 · Grade 11</p>
+<h1>Functions: parameters, return and default parameter</h1>
 <p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 29</span></p>
-<p class="statement">Write a Python program to define a function that welcomes a student and call it two times.</p><p class="task">Define a function with def, then call (invoke) it by its name.</p>
+<p class="statement">Write a Python program with functions: greet(name) with a default parameter, and add(a, b) that returns the sum of two numbers entered by the user.</p><p class="task">Define a function with def, then call (invoke) it by its name.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -27,13 +27,13 @@
   <button id="copy">Copy</button>
   <span id="status" class="status">Loading Python…</span>
 </div>
-
+<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>
 <p class="saved" id="saved"></p>
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch03/p06/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p27/">Next &rarr;</a></nav>
-<script>const ORIGINAL_CODE = "def welcome(name):\n    print(\"Welcome to the class,\", name)\n\nwelcome(\"Zainab\")\nwelcome(\"Usman\")\n"; const PAGE_KEY = "g11/ch02/p26/";</script>
+<nav class="pager"><a href="../../../g11/ch02/p74/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p53/">Next &rarr;</a></nav>
+<script>const ORIGINAL_CODE = "# Function with a default parameter\ndef greet(name=\"Student\"):\n    print(\"Hello,\", name)\n\n# Function with parameters and return\ndef add(a, b):\n    return a + b\n\ngreet()\ngreet(\"Ayesha\")\nx = int(input(\"Enter first number: \"))\ny = int(input(\"Enter second number: \"))\ntotal = add(x, y)\nprint(\"The sum is\", total)\n"; const PAGE_KEY = "g11/ch02/p26/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

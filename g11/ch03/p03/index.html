@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GCD with the Euclidean algorithm | Python Practice</title>
-<meta name="description" content="Find the greatest common divisor (GCD) of two numbers. Divide a by b and keep the remainder. Repeat until the remainder is 0.">
+<meta name="description" content="Write a Python program to find the GCD of two numbers using the Euclidean algorithm.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,7 +12,7 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 33 · Grade 11</p>
+<p class="label">Experiment 34 · Grade 11</p>
 <h1>GCD with the Euclidean algorithm</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 44</span></p>
 <p class="statement">Write a Python program to find the GCD of two numbers using the Euclidean algorithm.</p><p class="task">Find the greatest common divisor (GCD) of two numbers. Divide a by b and keep the remainder. Repeat until the remainder is 0.</p>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch02/p52/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p06/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch01/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p06/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Find the GCD of two numbers (Euclidean algorithm)\na = 48\nb = 36\nprint(\"Finding GCD of\", a, \"and\", b)\nwhile b != 0:\n    remainder = a % b      # divide a by b and keep the remainder\n    a = b                  # b becomes the new a\n    b = remainder          # the remainder becomes the new b\n    print(\"a =\", a, \" b =\", b)\nprint(\"GCD is\", a)\n"; const PAGE_KEY = "g11/ch03/p03/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

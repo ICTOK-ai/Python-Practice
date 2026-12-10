@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hypothesis test: chi-square | Python Practice</title>
-<meta name="description" content="A die is rolled 60 times. Use the chi-square test to check whether the die is fair.">
+<meta name="description" content="Write a Python program to perform a chi-square test on a die.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch07/">Grade 12, Ch 7: Hypothesis Testing</a></nav>
-<p class="label">Experiment 93 · Grade 12</p>
+<p class="label">Experiment 70 · Grade 12</p>
 <h1>Hypothesis test: chi-square</h1>
 <p class="tags"><span class="tag">Hypothesis testing</span></p>
-<p class="statement">Write a Python program to check whether a die is fair using the chi-square test.</p><p class="task">A die is rolled 60 times. Use the chi-square test to check whether the die is fair.</p>
+<p class="statement">Write a Python program to perform a chi-square test on a die.</p><p class="task">A die is rolled 60 times. Use the chi-square test to check whether the die is fair.</p>
 <p class="note">Install SciPy once before running in IDLE: open Command Prompt (not IDLE) and type: pip install scipy</p>
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g12/ch07/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><span></span></nav>
+<nav class="pager"><a href="../../../g12/ch07/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p02/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "from scipy import stats\n\nobserved = [10, 12, 8, 14, 9, 7]      # times each face came up\nexpected = [10, 10, 10, 10, 10, 10]   # a fair die: 60 / 6 = 10\nalpha = 0.05\n\nchi2 = 0\nfor i in range(len(observed)):\n    chi2 = chi2 + (observed[i] - expected[i]) ** 2 / expected[i]\np = stats.chi2.sf(chi2, len(observed) - 1)\n\nprint(\"Chi-square value:\", round(chi2, 2))\nprint(\"p-value:\", round(p, 3))\nif p < alpha:\n    print(\"Reject H0: the die is not fair\")\nelse:\n    print(\"Accept H0: the die is fair\")\n"; const PAGE_KEY = "g12/ch07/p02/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Selection sort | Python Practice</title>
-<meta name="description" content="Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.">
+<meta name="description" content="Write a Python program to sort a list using selection sort.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 66 · Grade 11</p>
+<p class="label">Experiment 40 · Grade 11</p>
 <h1>Selection sort</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 51</span></p>
-<p class="statement">Write a Python program to sort a list of numbers using selection sort.</p><p class="task">Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.</p>
+<p class="statement">Write a Python program to sort a list using selection sort.</p><p class="task">Find the smallest item in the unsorted part and swap it with the first unsorted item. Repeat.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch03/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p11/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch03/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p05/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Selection sort: find the smallest number and bring it to the front\nnumbers = [29, 10, 14, 37, 13]\nprint(\"Start :\", numbers)\nn = len(numbers)\nfor i in range(n - 1):\n    smallest = i                       # position of the smallest number\n    for j in range(i + 1, n):\n        if numbers[j] < numbers[smallest]:\n            smallest = j\n    temp = numbers[i]                  # swap it with the first unsorted number\n    numbers[i] = numbers[smallest]\n    numbers[smallest] = temp\n    print(\"Pass\", i + 1, \":\", numbers)\nprint(\"Sorted:\", numbers)\n"; const PAGE_KEY = "g11/ch03/p09/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

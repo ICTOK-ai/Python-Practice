@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Breadth-first search (BFS) | Python Practice</title>
-<meta name="description" content="Visit a tree level by level, using a queue.">
+<meta name="description" content="Write a Python program to visit a tree using breadth-first search (BFS).">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
@@ -12,10 +12,10 @@
 <header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
 <main>
 <nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch03/">Grade 11, Ch 3: Algorithms and Problem Solving</a></nav>
-<p class="label">Experiment 73 · Grade 11</p>
+<p class="label">Experiment 42 · Grade 11</p>
 <h1>Breadth-first search (BFS)</h1>
 <p class="tags"><span class="tag">Algorithm in Python</span><span class="tag book">See Grade 11 textbook, p. 52</span></p>
-<p class="statement">Write a Python program to visit all nodes of a tree using breadth-first search (BFS).</p><p class="task">Visit a tree level by level, using a queue.</p>
+<p class="statement">Write a Python program to visit a tree using breadth-first search (BFS).</p><p class="task">Visit a tree level by level, using a queue.</p>
 
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -32,7 +32,7 @@
 <h2 class="out-h">Output</h2>
 <pre id="output" class="output" aria-live="polite"></pre>
 
-<nav class="pager"><a href="../../../g11/ch04/p20/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p13/">Next &rarr;</a></nav>
+<nav class="pager"><a href="../../../g11/ch03/p05/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch03/p13/">Next &rarr;</a></nav>
 <script>const ORIGINAL_CODE = "# Breadth-first search (BFS) using a queue\n# children[n] is the list of children of node n\nchildren = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]\nqueue = [0]                    # start from the root node 0\nvisited = []\nwhile len(queue) > 0:\n    node = queue.pop(0)        # take the node at the front\n    visited.append(node)\n    print(\"Visit\", node)\n    queue = queue + children[node]     # add its children at the back\nprint(\"BFS order:\", visited)\n"; const PAGE_KEY = "g11/ch03/p12/";</script>
 <script src="../../../assets/runner.js"></script>
 </main>

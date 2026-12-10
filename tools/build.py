@@ -59,7 +59,7 @@ def parse(path):
         pr["code"] = "\n".join(pr["code"]).rstrip() + "\n"
         pr["path"] = f'{pr["grade"]}/{pr["ch"]}/{pr["p"]}/'
         pr["label"] = None
-        for k in ("title", "type", "task"):
+        for k in ("title", "type"):
             assert pr.get(k), f"{pr['path']} has no {k}"
     exp = {}
     with open(os.path.join(ROOT, "tools", "experiments.txt")) as f:
@@ -69,9 +69,8 @@ def parse(path):
                 n += 1
                 exp[line.split()[-1].strip("/") + "/"] = n
     for pr in programs:
-        assert pr["path"] in exp, f"{pr['path']} has no experiment number in experiments.txt"
-        pr["exp"] = exp[pr["path"]]
-    programs.sort(key=lambda pr: pr["exp"])
+        pr["exp"] = exp.get(pr["path"])   # None = extra practice page, not in the notebook
+    programs.sort(key=lambda pr: (pr["exp"] is None, pr["exp"] or 0, pr["path"]))
     stmt_file = os.path.join(ROOT, "tools", "statements.txt")
     if os.path.exists(stmt_file):
         with open(stmt_file, encoding="utf-8") as f:
@@ -119,6 +118,8 @@ def program_page(pr, prev, nxt):
     ch_name = CHAPTERS[(pr["grade"], pr["ch"])]
     book_tag = (f'<span class="tag book">See {GRADES[pr["grade"]]} textbook, p. {esc(pr["page"])}</span>'
                 if pr.get("page") else "")
+    exp_label = f"Experiment {pr['exp']}" if pr["exp"] else "Extra practice"
+    task = f'<p class="task">{esc(pr["task"])}</p>' if pr.get("task") else ""
     statement = f'<p class="statement">{esc(pr["statement"])}</p>' if pr.get("statement") else ""
     note = f'<p class="note">{esc(pr["note"])}</p>' if pr.get("note") else ""
     tryit = f'<p class="try"><b>Try this:</b> {esc(pr["try"])}</p>' if pr.get("try") else ""
@@ -131,10 +132,10 @@ def program_page(pr, prev, nxt):
     input_hint = ('<p class="hint">This program asks for input. A small box will pop up: type your answer and press OK.</p>'
                   if uses_input else "")
     body = f"""<nav class="crumbs"><a href="{base}index.html">Home</a> › <a href="{base}{pr['grade']}/{pr['ch']}/">{GRADES[pr['grade']]}, Ch {int(pr['ch'][2:])}: {esc(ch_name)}</a></nav>
-<p class="label">Experiment {pr['exp']} · {GRADES[pr['grade']]}</p>
+<p class="label">{exp_label} · {GRADES[pr['grade']]}</p>
 <h1>{esc(pr['title'])}</h1>
 <p class="tags"><span class="tag">{esc(pr['type'])}</span>{book_tag}</p>
-{statement}<p class="task">{esc(pr['task'])}</p>
+{statement}{task}
 {note}
 <div class="editor-wrap">
   <div class="gutter" id="gutter" aria-hidden="true"></div>
@@ -154,14 +155,14 @@ def program_page(pr, prev, nxt):
 <nav class="pager">{''.join(nav)}</nav>
 <script>const ORIGINAL_CODE = {code_json}; const PAGE_KEY = {json.dumps(pr['path'])};</script>
 <script src="{base}assets/runner.js"></script>"""
-    return page(f"{pr['title']} | {SITE_NAME}", body, depth, pr["task"])
+    return page(f"{pr['title']} | {SITE_NAME}", body, depth, pr.get("statement") or pr.get("task", ""))
 
 
 def chapter_list(progs, base):
     items = []
     for pr in progs:
         items.append(f'<li><a href="{base}{pr["path"]}">{esc(pr["title"])}</a>'
-                     f' <span class="small">Experiment {pr["exp"]}' + (f' · textbook p. {esc(pr["page"])}' if pr.get("page") else "") + '</span></li>')
+                     f' <span class="small">{("Experiment " + str(pr["exp"])) if pr["exp"] else "Extra practice"}' + (f' · textbook p. {esc(pr["page"])}' if pr.get("page") else "") + '</span></li>')
     return '<ol class="plist">' + "\n".join(items) + "</ol>"
 
 
@@ -191,7 +192,7 @@ def build(programs):
     chapters_html = []
     for g, gname in GRADES.items():
         gprogs = [p for p in programs if p["grade"] == g]
-        home.append(f'<h2>{gname}</h2>' + experiment_list(gprogs, ""))
+        home.append(f'<h2>{gname}</h2>' + experiment_list([p for p in gprogs if p["exp"]], ""))
         for (gg, ch), cname in CHAPTERS.items():
             if gg != g:
                 continue
@@ -209,7 +210,11 @@ def build(programs):
         with open(os.path.join(ROOT, g, "index.html"), "w", encoding="utf-8") as f:
             f.write(page(f"{gname} | {SITE_NAME}",
                          f'<nav class="crumbs"><a href="../index.html">Home</a></nav><h1>{gname}</h1>'
-                         + experiment_list(gprogs, "../"), 1))
+                         + experiment_list([p for p in gprogs if p["exp"]], "../"), 1))
+    extras = [p for p in programs if not p["exp"]]
+    if extras:
+        home.append('<h2>More practice programs</h2><p class="small">Extra programs that are not in the practical notebook.</p>'
+                    + chapter_list(extras, ""))
     home.append('<h2>Browse by textbook chapter</h2>' + "".join(chapters_html))
     home.append('<p class="small">Programs are written for practice and follow the topics of the Punjab Computer Science textbooks. '
                 'Topics removed by the 2026-27 smart syllabus (ALP) are not included. Page numbers point to the textbook.</p>')
@@ -251,7 +256,7 @@ def make_qr(programs, outdir):
     except OSError:
         font = ImageFont.load_default()
     rows = ["experiment,id,title,textbook_page,url,file"]
-    for pr in programs:
+    for pr in [p for p in programs if p["exp"]]:
         url = SITE_URL + pr["path"]
         qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=12, border=4)
         qr.add_data(url)
@@ -269,7 +274,7 @@ def make_qr(programs, outdir):
         rows.append(f'{pr["exp"]},{pr["grade"]}/{pr["ch"]}/{pr["p"]},"{pr["title"]}",{pr.get("page", "")},{url},{name}')
     with open(os.path.join(outdir, "qr-index.csv"), "w", encoding="utf-8") as f:
         f.write("\n".join(rows) + "\n")
-    print(f"Made {len(programs)} QR codes in {outdir}")
+    print(f"Made {len(rows) - 1} QR codes in {outdir}")
 
 
 if __name__ == "__main__":
