@@ -1215,7 +1215,7 @@ else:
 title: Bar chart of product sales
 type: Data visualization
 task: Draw a bar chart of the sales of four products with Matplotlib.
-note: On your computer, install Matplotlib once with: pip install matplotlib
+note: Install Matplotlib once before running in IDLE: open Command Prompt (not IDLE) and type: pip install matplotlib
 code:
 import matplotlib.pyplot as plt
 
@@ -1522,7 +1522,7 @@ else:
 title: Simple machine learning model
 type: Machine learning
 task: Train a linear regression model on hours studied and exam scores, then predict the score for new hours.
-note: On your computer, install the libraries once with: pip install numpy scikit-learn
+note: Install the libraries once before running in IDLE: open Command Prompt (not IDLE) and type: pip install numpy scikit-learn
 code:
 # Import necessary libraries
 import numpy as np
@@ -1546,7 +1546,7 @@ print("Predicted score for 12 hours:", round(prediction[0], 2))
 title: Hypothesis test: t-test
 type: Hypothesis testing
 task: Test whether a new teaching method improves marks: work out the t-value and compare the p-value with 0.05.
-note: On your computer, install SciPy once with: pip install scipy
+note: Install SciPy once before running in IDLE: open Command Prompt (not IDLE) and type: pip install scipy
 code:
 import statistics
 import math
@@ -1575,7 +1575,7 @@ else:
 title: Hypothesis test: chi-square
 type: Hypothesis testing
 task: A die is rolled 60 times. Use the chi-square test to check whether the die is fair.
-note: On your computer, install SciPy once with: pip install scipy
+note: Install SciPy once before running in IDLE: open Command Prompt (not IDLE) and type: pip install scipy
 code:
 from scipy import stats
 
