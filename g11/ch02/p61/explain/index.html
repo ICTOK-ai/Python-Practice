@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Positive, negative or zero: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that takes a number from the user and checks whether it is positive, negative or zero using if-elif-else.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Positive, negative or zero</a> › Explanation</nav>
+<p class="label">Experiment 4 · Grade 11 · Explanation</p>
+<h1>Positive, negative or zero: explained</h1>
+<p class="statement">Write a Python program that takes a number from the user and checks whether it is positive, negative or zero using if-elif-else.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>n = int(input(&quot;Please enter a number: &quot;))</code></div><div class="le">Shows the message &quot;Please enter a number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in n.</div></li><li><div class="lc"><span class="ln">2</span><code>if n &gt; 0:</code></div><div class="le">Checks whether n is greater than 0. If this is True, the indented lines below run.</div></li><li><div class="lc"><span class="ln">3</span><code>    print(&quot;Number is positive&quot;)</code></div><div class="le">Shows the text &quot;Number is positive&quot; on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>elif n &lt; 0:</code></div><div class="le">elif (else if): when the condition above was False, checks whether n is less than 0.</div></li><li><div class="lc"><span class="ln">5</span><code>    print(&quot;Number is negative&quot;)</code></div><div class="le">Shows the text &quot;Number is negative&quot; on the screen.</div></li><li><div class="lc"><span class="ln">6</span><code>else:</code></div><div class="le">else: runs the indented lines below when the condition(s) above were False.</div></li><li><div class="lc"><span class="ln">7</span><code>    print(&quot;Number is zero&quot;)</code></div><div class="le">Shows the text &quot;Number is zero&quot; on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>if</code></dt><dd>if runs the indented lines below it only when its condition is True.</dd><dt><code>elif</code></dt><dd>elif means &quot;else if&quot;: it checks another condition when the ones above were False.</dd><dt><code>else</code></dt><dd>else runs its lines when none of the conditions above were True.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>3. Flow diagram</h2><p class="small">Follow the arrows from Start. A diamond asks a question: go down the True or False side.</p><div class="flow"><div class="fl-oval">Start</div><div class="fl-arrow">↓</div><div class="fl-io">Input n</div><div class="fl-arrow">↓</div><div class="fl-dia"><span>n &gt; 0 ?</span></div><div class="fl-split"><div class="fl-col"><div class="fl-yes">True ↓</div><div class="fl-io">Print &#x27;Number is positive&#x27;</div></div><div class="fl-col"><div class="fl-no">False ↓</div><div class="fl-dia"><span>n &lt; 0 ?</span></div><div class="fl-split"><div class="fl-col"><div class="fl-yes">True ↓</div><div class="fl-io">Print &#x27;Number is negative&#x27;</div></div><div class="fl-col"><div class="fl-no">False ↓</div><div class="fl-io">Print &#x27;Number is zero&#x27;</div></div></div></div></div><div class="fl-arrow">↓</div><div class="fl-oval">End</div></div>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step with the sample input <b>-7</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>n = int(input(&quot;Please enter a number: &quot;))</code></td><td><code>n = -7</code></td><td><samp>Please enter a number: -7</samp></td></tr><tr><td><span class="ln">2</span> <code>if n &gt; 0:</code></td><td><b>n &gt; 0  →  False</b></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>elif n &lt; 0:</code></td><td><b>n &lt; 0  →  True</b></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;Number is negative&quot;)</code></td><td></td><td><samp>Number is negative</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter a number: -7
+Number is negative
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p08/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p49/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

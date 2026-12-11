@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>for loop over a list: explanation | Python Practice</title>
+<meta name="description" content="ICS Computer Science · Grade 11 &amp; 12 · Python practicals">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">for loop over a list</a> › Explanation</nav>
+<p class="label">Extra practice · Grade 11 · Explanation</p>
+<h1>for loop over a list: explained</h1>
+
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code># Greet each friend using a for loop</code></div><div class="le">A comment: a note for people. Python does not run it.</div></li><li><div class="lc"><span class="ln">2</span><code>friends = [&quot;Ahmad&quot;, &quot;Ali&quot;, &quot;Hassan&quot;]</code></div><div class="le">Stores a list of 3 items in the variable friends.</div></li><li><div class="lc"><span class="ln">3</span><code>for friend in friends:</code></div><div class="le">Loop: takes each item of friends one by one and stores it in friend. The indented lines run once for each item.</div></li><li><div class="lc"><span class="ln">4</span><code>    print(&quot;Hello&quot;, friend)</code></div><div class="le">Shows the text &quot;Hello&quot;, then the value of friend on the screen.</div></li><li><div class="lc"><span class="ln">5</span><code>print(&quot;Total friends:&quot;, len(friends))</code></div><div class="le">Shows the text &quot;Total friends:&quot;, then the value of len(friends) on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>for</code></dt><dd>for repeats its indented lines once for each item (or number) in a series.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>len()</code></dt><dd>len() tells how many items are in a list, tuple or string.</dd></dl>
+<h2>3. Flow diagram</h2><p class="small">Follow the arrows from Start. A diamond asks a question: go down the True or False side.</p><div class="flow"><div class="fl-oval">Start</div><div class="fl-arrow">↓</div><div class="fl-box">friends = [&#x27;Ahmad&#x27;, &#x27;Ali&#x27;, &#x27;Hassan&#x27;]</div><div class="fl-arrow">↓</div><div class="fl-loop"><div class="fl-dia"><span>next friend in friends ?</span></div><div class="fl-yes">True ↓ (repeat)</div><div class="fl-io">Print &#x27;Hello&#x27;, friend</div><div class="fl-arrow">↓</div><div class="fl-back">↺ go back to the check</div></div><div class="fl-no">False: leave the loop ↓</div><div class="fl-io">Print &#x27;Total friends:&#x27;, len(friends)</div><div class="fl-arrow">↓</div><div class="fl-oval">End</div></div>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">2</span> <code>friends = [&quot;Ahmad&quot;, &quot;Ali&quot;, &quot;Hassan&quot;]</code></td><td><code>friends = [&#x27;Ahmad&#x27;, &#x27;Ali&#x27;, &#x27;Hassan&#x27;]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>for friend in friends:</code></td><td><code>friend = &#x27;Ahmad&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>print(&quot;Hello&quot;, friend)</code></td><td></td><td><samp>Hello Ahmad</samp></td></tr><tr><td><span class="ln">3</span> <code>for friend in friends:</code></td><td><code>friend = &#x27;Ali&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>print(&quot;Hello&quot;, friend)</code></td><td></td><td><samp>Hello Ali</samp></td></tr><tr><td><span class="ln">3</span> <code>for friend in friends:</code></td><td><code>friend = &#x27;Hassan&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>print(&quot;Hello&quot;, friend)</code></td><td></td><td><samp>Hello Hassan</samp></td></tr><tr><td><span class="ln">3</span> <code>for friend in friends:</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;Total friends:&quot;, len(friends))</code></td><td></td><td><samp>Total friends: 3</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Hello Ahmad
+Hello Ali
+Hello Hassan
+Total friends: 3
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p18/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p74/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

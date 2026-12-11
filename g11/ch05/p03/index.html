@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch05/">Grade 11, Ch 5: Data Analytics</a></nav>
-<p class="label">Experiment 40 · Grade 11</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Additional Question 6 · Grade 11</p>
 <h1>Population and sample</h1>
-<p class="tags"><span class="tag">Additional Practice</span></p>
 <p class="statement">Write a Python program to take a sample from a population of marks and compare their means.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the difference between a population and a sample?</b><br>Population is the whole group. A sample is a small part of it.</li><li><b>What does random.sample(population, 5) do?</b><br>It picks 5 values at random from the population.</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch05/p02/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch05/p04/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch05/p03/", "boxes": [{"code": "import random\nimport statistics\npopulation = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,\n              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]\nsample = random.sample(population, 5)\nprint(\"Population size:\", len(population))\nprint(\"Sample:\", sample)\nprint(\"Population mean:\", statistics.mean(population))\nprint(\"Sample mean:\", statistics.mean(sample))\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g11/ch05/p02/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch05/p04/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch05/p03/", "boxes": [{"code": "import random\nimport statistics\npopulation = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,\n              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]\nsample = random.sample(population, 5)\nprint(\"Population size:\", len(population))\nprint(\"Sample:\", sample)\nprint(\"Population mean:\", statistics.mean(population))\nprint(\"Sample mean:\", statistics.mean(sample))\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

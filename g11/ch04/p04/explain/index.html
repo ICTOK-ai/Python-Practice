@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List deletion by index with pop(): explanation | Python Practice</title>
+<meta name="description" content="ICS Computer Science · Grade 11 &amp; 12 · Python practicals">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">List deletion by index with pop()</a> › Explanation</nav>
+<p class="label">Extra practice · Grade 11 · Explanation</p>
+<h1>List deletion by index with pop(): explained</h1>
+
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>tasks = [&quot;Clean room&quot;, &quot;Do homework&quot;, &quot;Water plants&quot;]</code></div><div class="le">Stores a list of 3 items in the variable tasks.</div></li><li><div class="lc"><span class="ln">2</span><code>removed = tasks.pop(1)</code></div><div class="le">Stores the result of tasks.pop(1) in removed. (pop() removes the last item of a list and gives it back. pop(0) removes the first item.)</div></li><li><div class="lc"><span class="ln">3</span><code>print(&quot;Removed:&quot;, removed)</code></div><div class="le">Shows the text &quot;Removed:&quot;, then the value of removed on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>print(tasks)</code></div><div class="le">Shows the value of tasks on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>pop()</code></dt><dd>pop() removes the last item of a list and gives it back. pop(0) removes the first item.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>tasks = [&quot;Clean room&quot;, &quot;Do homework&quot;, &quot;Water plants&quot;]</code></td><td><code>tasks = [&#x27;Clean room&#x27;, &#x27;Do homework&#x27;, &#x27;Water plants&#x27;]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>removed = tasks.pop(1)</code></td><td><code>tasks = [&#x27;Clean room&#x27;, &#x27;Water plants&#x27;], removed = &#x27;Do homework&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;Removed:&quot;, removed)</code></td><td></td><td><samp>Removed: Do homework</samp></td></tr><tr><td><span class="ln">4</span> <code>print(tasks)</code></td><td></td><td><samp>[&#x27;Clean room&#x27;, &#x27;Water plants&#x27;]</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Removed: Do homework
+[&#x27;Clean room&#x27;, &#x27;Water plants&#x27;]
+</pre>
+<nav class="pager"><a href="../../../../g11/ch04/p03/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch04/p05/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

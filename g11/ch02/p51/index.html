@@ -9,23 +9,24 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 14 · Grade 11</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Experiment 13 · Grade 11</p>
 <h1>Print even numbers and count odd numbers from 1 to 20</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 28</span></p>
 <p class="statement">Write a Python program that prints the even numbers and counts the odd numbers from 1 to 20 using a while loop.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Print odd and count even: change n % 2 == 0 to n % 2 != 0, and the messages.</li><li>From 1 to 50: change 20 to 50.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How do we check that a number is even?</b><br>n % 2 == 0</li><li><b>Why is n = n + 1 used here and not n = n + 2?</b><br>We must check every number from 1 to 20, so we move one number at a time.</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p62/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p52/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p51/", "boxes": [{"code": "n = 1\nodd_count = 0\nwhile n <= 20:\n    if n % 2 == 0:\n        print(n, end=\" \")\n    else:\n        odd_count = odd_count + 1\n    n = n + 1\nprint()\nprint(\"Total odd numbers:\", odd_count)\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Print odd and count even</b><br>Change the condition and the message.<pre class="vcode">if n % 2 != 0:</pre></li><li><b>From 1 to 50</b><br>Change only the end.<pre class="vcode">while n &lt;= 50:</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How do we check that a number is even?</b><br>n % 2 == 0</li><li><b>Why is n = n + 1 used here and not n = n + 2?</b><br>We must check every number from 1 to 20, so we move one number at a time.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p62/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p52/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p51/", "boxes": [{"code": "n = 1\nodd_count = 0\nwhile n <= 20:\n    if n % 2 == 0:\n        print(n, end=\" \")\n    else:\n        odd_count = odd_count + 1\n    n = n + 1\nprint()\nprint(\"Total odd numbers:\", odd_count)\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

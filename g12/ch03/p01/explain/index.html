@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student class with two objects: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program to create a Student class and make two objects from it.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Student class with two objects</a> › Explanation</nav>
+<p class="label">Experiment 40 · Grade 12 · Explanation</p>
+<h1>Student class with two objects: explained</h1>
+<p class="statement">Write a Python program to create a Student class and make two objects from it.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>class Student:</code></div><div class="le">Defines a class (a blueprint for objects) named Student.</div></li><li><div class="lc"><span class="ln">2</span><code>    def __init__(self, name):</code></div><div class="le">Defines the constructor __init__. It runs by itself when a new object is made. It receives self, name.</div></li><li><div class="lc"><span class="ln">3</span><code>        self.name = name</code></div><div class="le">Stores the value of name inside this object as self.name, so the object remembers it.</div></li><li><div class="lc"><span class="ln">4</span><code>    def display(self):</code></div><div class="le">Defines a method named display() that every object of the class can use.</div></li><li><div class="lc"><span class="ln">5</span><code>        print(&quot;Student Name:&quot;, self.name)</code></div><div class="le">Shows the text &quot;Student Name:&quot;, then the value of self.name on the screen.</div></li><li><div class="lc"><span class="ln">7</span><code>object1 = Student(&quot;Ali&quot;)</code></div><div class="le">Makes a new object of the class Student. __init__ runs by itself and receives name = &#x27;Ali&#x27;. The new object is stored in object1.</div></li><li><div class="lc"><span class="ln">8</span><code>object2 = Student(&quot;Ahmed&quot;)</code></div><div class="le">Makes a new object of the class Student. __init__ runs by itself and receives name = &#x27;Ahmed&#x27;. The new object is stored in object2.</div></li><li><div class="lc"><span class="ln">9</span><code>object1.display()</code></div><div class="le">Calls the method display() of the object object1. The lines inside that method run now.</div></li><li><div class="lc"><span class="ln">10</span><code>object2.display()</code></div><div class="le">Calls the method display() of the object object2. The lines inside that method run now.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>class</code></dt><dd>class is a blueprint (design) for making objects. Objects made from it have the same attributes and methods.</dd><dt><code>def</code></dt><dd>def makes (defines) a function: a named block of code we can use again and again by calling its name.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>__init__()</code></dt><dd>__init__() is the constructor. It runs by itself when a new object is made, and gives the object its first values.</dd><dt><code>self</code></dt><dd>self means &quot;this object&quot;. self.name is the name stored in this object.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>class Student:</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">7</span> <code>object1 = Student(&quot;Ali&quot;)</code></td><td><code>object1 = object of Student</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>self.name = name</code></td><td><code>name = &#x27;Ali&#x27;, self.name = &#x27;Ali&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">8</span> <code>object2 = Student(&quot;Ahmed&quot;)</code></td><td><code>object2 = object of Student</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>self.name = name</code></td><td><code>name = &#x27;Ahmed&#x27;, self.name = &#x27;Ahmed&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">9</span> <code>object1.display()</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;Student Name:&quot;, self.name)</code></td><td></td><td><samp>Student Name: Ali</samp></td></tr><tr><td><span class="ln">10</span> <code>object2.display()</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;Student Name:&quot;, self.name)</code></td><td></td><td><samp>Student Name: Ahmed</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Student Name: Ali
+Student Name: Ahmed
+</pre>
+<nav class="pager"><a href="../../../../g12/ch03/p17/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g12/ch03/p02/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

@@ -67,3 +67,52 @@ button:disabled { opacity: .55; cursor: wait; }
 .viva { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 14px 0; }
 .viva summary { cursor: pointer; font-weight: 600; }
 .viva li { margin: 8px 0; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.toplink { font-size: 15px; font-weight: 600; text-decoration: none; }
+.explain-link a, .back-btn { display: inline-block; background: var(--try-bg); border: 1px solid var(--accent); color: var(--accent);
+  border-radius: 8px; padding: 8px 14px; font-weight: 600; text-decoration: none; }
+.variants { background: var(--try-bg); border-left: 4px solid var(--accent); border-radius: 6px; padding: 4px 14px 8px; margin: 16px 0; }
+.variants h2 { font-size: 1.1em; margin: 10px 0 6px; }
+.variants ol { padding-left: 22px; margin: 6px 0; }
+.variants li { margin: 10px 0; }
+.vcode { background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 6px 0 0;
+  font: 14px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-x: auto; }
+.reading h2 { font-size: 1.1em; }
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 6px 0 12px; }
+table.lines, table.dry { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card); }
+table.lines th, table.lines td, table.dry th, table.dry td { border: 1px solid var(--line); padding: 6px 8px; vertical-align: top; text-align: left; }
+table.lines th, table.dry th { background: var(--bg); }
+table.lines code, table.dry code { white-space: pre; font-size: 14px; }
+table.dry samp { white-space: pre-wrap; font-size: 14px; }
+td.ln { color: var(--muted); text-align: right; width: 2.5em; }
+.gloss dt { margin-top: 10px; font-weight: 700; }
+.gloss dd { margin: 2px 0 0 16px; }
+.part-h { border-top: 2px solid var(--line); padding-top: 14px; margin-top: 28px; }
+/* flow diagram */
+.flow { display: flex; flex-direction: column; align-items: center; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; padding: 14px 8px; overflow-x: auto; font-size: 14px; }
+.flow > *, .fl-col > * { flex-shrink: 0; }
+.fl-oval { border: 2px solid var(--text); border-radius: 999px; padding: 4px 22px; font-weight: 600; }
+.fl-box, .fl-io { border: 2px solid var(--text); padding: 6px 12px; text-align: center; max-width: 320px;
+  font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+.fl-io { transform: skewX(-12deg); }
+.fl-io > * { transform: skewX(12deg); }
+.fl-dia { border: 2px solid var(--accent); background: var(--try-bg); padding: 8px 16px; border-radius: 4px;
+  clip-path: polygon(10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%, 0 50%); text-align: center;
+  font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; font-weight: 600; min-width: 140px; }
+.fl-arrow { color: var(--muted); font-size: 18px; line-height: 1.2; }
+.fl-split { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0; }
+.fl-col { display: flex; flex-direction: column; align-items: center; border-top: 2px solid var(--line); padding-top: 4px; min-width: 120px; }
+.fl-yes { color: var(--run); font-weight: 700; font-size: 13px; }
+.fl-no { color: #cf222e; font-weight: 700; font-size: 13px; margin-top: 4px; }
+.fl-skip { color: var(--muted); font-size: 13px; }
+.fl-loop { display: flex; flex-direction: column; align-items: center; border: 2px dashed var(--accent); border-radius: 10px; padding: 8px; }
+.fl-back { color: var(--accent); font-weight: 600; font-size: 13px; margin-top: 4px; }
+.imp li { font-size: 17px; }
+ol.lines { list-style: none; padding: 0; margin: 6px 0 14px; }
+ol.lines li { border: 1px solid var(--line); border-radius: 8px; background: var(--card); margin: 6px 0; overflow: hidden; }
+ol.lines .lc { background: var(--bg); padding: 6px 10px; overflow-x: auto; white-space: pre; font: 14px/1.45 ui-monospace, Menlo, Consolas, monospace; }
+ol.lines .lc .ln { display: inline-block; min-width: 1.8em; color: var(--muted); }
+ol.lines .le { padding: 6px 10px; font-size: 15px; }
+table.dry code { white-space: pre-wrap; word-break: break-word; }
+table.dry td:first-child { min-width: 8em; } table.dry { font-size: 14px; }

@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
 <p class="label">Extra practice · Grade 11</p>
 <h1>Queue with the queue module</h1>
-<p class="tags"><span class="tag">Book example</span><span class="tag book">See Grade 11 textbook, p. 60</span></p>
 <p class="task">A queue is First In, First Out (FIFO). Use Queue: put() to enqueue, get() to dequeue, queue[0] to peek.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 
-<nav class="pager"><a href="../../../g11/ch04/p06/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p10/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch04/p07/", "boxes": [{"code": "from queue import Queue\n\nclinic = Queue()\nclinic.put(\"Hira\")          # enqueue\nclinic.put(\"Junaid\")        # enqueue\nprint(\"Front of queue:\", clinic.queue[0])    # peek\nserved = clinic.get()       # dequeue\nprint(\"Served:\", served)\nclinic.put(\"Maryam\")        # enqueue\nprint(\"Queue now:\", list(clinic.queue))\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g11/ch04/p06/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch04/p09/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch04/p07/", "boxes": [{"code": "from queue import Queue\n\nclinic = Queue()\nclinic.put(\"Hira\")          # enqueue\nclinic.put(\"Junaid\")        # enqueue\nprint(\"Front of queue:\", clinic.queue[0])    # peek\nserved = clinic.get()       # dequeue\nprint(\"Served:\", served)\nclinic.put(\"Maryam\")        # enqueue\nprint(\"Queue now:\", list(clinic.queue))\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

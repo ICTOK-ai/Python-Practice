@@ -9,23 +9,27 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
 <p class="label">Experiment 4 · Grade 11</p>
 <h1>Positive, negative or zero</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 40</span></p>
 <p class="statement">Write a Python program that takes a number from the user and checks whether it is positive, negative or zero using if-elif-else.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 <p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>-7</b>.</p>
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<details class="viva"><summary>Viva voce questions</summary><ol><li><b>When do we use if-elif-else?</b><br>When there are more than two choices.</li><li><b>How many blocks run in an if-elif-else statement?</b><br>Only one. Python runs the first block whose condition is True.</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p08/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p49/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p61/", "boxes": [{"code": "n = int(input(\"Please enter a number: \"))\nif n > 0:\n    print(\"Number is positive\")\nelif n < 0:\n    print(\"Number is negative\")\nelse:\n    print(\"Number is zero\")\n", "file": ""}], "inputs": ["-7"], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Positive or negative only</b><br>Use if-else with only one condition.<pre class="vcode">if n &gt; 0:
+    print(&quot;Number is positive&quot;)
+else:
+    print(&quot;Number is negative&quot;)</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>When do we use if-elif-else?</b><br>When there are more than two choices.</li><li><b>How many blocks run in an if-elif-else statement?</b><br>Only one. Python runs the first block whose condition is True.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p08/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p49/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p61/", "boxes": [{"code": "n = int(input(\"Please enter a number: \"))\nif n > 0:\n    print(\"Number is positive\")\nelif n < 0:\n    print(\"Number is negative\")\nelse:\n    print(\"Number is zero\")\n", "file": ""}], "inputs": ["-7"]};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

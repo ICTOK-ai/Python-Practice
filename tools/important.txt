@@ -1,0 +1,11 @@
+# Important Programs page (/important/). One id per line, in the order shown.
+g11/ch02/p61
+g11/ch02/p49
+g11/ch02/p81
+g11/ch02/p82
+g11/ch02/p62
+g11/ch02/p72
+g11/ch02/p83
+g11/ch02/p84
+g11/ch02/p85
+g11/ch02/p73

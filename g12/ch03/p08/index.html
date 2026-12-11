@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Experiment 57 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Experiment 47 · Grade 12</p>
 <h1>Vehicle with Car and Bike</h1>
-<p class="tags"></p>
 <p class="statement">Write a Python program with a Vehicle class and two subclasses Car and Bike, each with its own method.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which type of inheritance is this?</b><br>Hierarchical: two children (Car and Bike) have one parent (Vehicle).</li><li><b>Can a Bike object use music()?</b><br>No. music() is only in the Car class.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch03/p05/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p26/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch03/p08/", "boxes": [{"code": "class Vehicle:\n    def __init__(self, name):\n        self.name = name\n    def start(self):\n        print(self.name, \"has started\")\n\nclass Car(Vehicle):\n    def music(self):\n        print(self.name, \"is playing music\")\n\nclass Bike(Vehicle):\n    def kick(self):\n        print(self.name, \"needs a kick to start\")\n\ncar = Car(\"Corolla\")\nbike = Bike(\"Honda 125\")\ncar.start()\ncar.music()\nbike.start()\nbike.kick()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g12/ch03/p05/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch04/p26/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p08/", "boxes": [{"code": "class Vehicle:\n    def __init__(self, name):\n        self.name = name\n    def start(self):\n        print(self.name, \"has started\")\n\nclass Car(Vehicle):\n    def music(self):\n        print(self.name, \"is playing music\")\n\nclass Bike(Vehicle):\n    def kick(self):\n        print(self.name, \"needs a kick to start\")\n\ncar = Car(\"Corolla\")\nbike = Bike(\"Honda 125\")\ncar.start()\ncar.music()\nbike.start()\nbike.kick()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

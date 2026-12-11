@@ -3,29 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sum of series | Python Practice</title>
-<meta name="description" content="Write a Python program that displays the sum of these series: 1+2+3+...+10,  2+4+6+...+50,  49+47+...+1  and  1+4+9+...+100.">
+<title>Sum of a series | Python Practice</title>
+<meta name="description" content="Write a Python program that displays the sum of the series 1 + 2 + 3 + ... + 10 using a for loop and range().">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 18 · Grade 11</p>
-<h1>Sum of series</h1>
-<p class="tags"></p>
-<p class="statement">Write a Python program that displays the sum of these series: 1+2+3+...+10,  2+4+6+...+50,  49+47+...+1  and  1+4+9+...+100.</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Experiment 17 · Grade 11</p>
+<h1>Sum of a series</h1>
+<p class="statement">Write a Python program that displays the sum of the series 1 + 2 + 3 + ... + 10 using a for loop and range().</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>1+2+3+...+100: range(1, 101).</li><li>11+13+15+...+97: range(11, 98, 2).</li><li>Average of a series: count the numbers too, then print(total / count).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Why do we write total = 0 before the loop?</b><br>total must start from 0. Each number is then added to it.</li><li><b>What does total = total + n do?</b><br>It adds the new number n to the old total.</li><li><b>What will you change for the sum 11 + 13 + ... + 97?</b><br>Use range(11, 98, 2).</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p83/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p85/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p84/", "boxes": [{"code": "total = 0\nfor n in range(1, 11):\n    total = total + n\nprint(\"Sum of 1+2+...+10 =\", total)\ntotal = 0\nfor n in range(2, 51, 2):\n    total = total + n\nprint(\"Sum of 2+4+...+50 =\", total)\ntotal = 0\nfor n in range(49, 0, -2):\n    total = total + n\nprint(\"Sum of 49+47+...+1 =\", total)\ntotal = 0\nfor n in range(1, 11):\n    total = total + n * n\nprint(\"Sum of 1+4+9+...+100 =\", total)\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Sum of 1 + 2 + ... + 100</b><br>Change only the stop value.<pre class="vcode">for n in range(1, 101):</pre></li><li><b>Sum of 11 + 13 + ... + 97</b><br>Start 11, stop 98, step 2.<pre class="vcode">for n in range(11, 98, 2):</pre></li><li><b>Sum of 2 + 4 + ... + 50</b><br>Start 2, stop 51, step 2.<pre class="vcode">for n in range(2, 51, 2):</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Why do we write total = 0 before the loop?</b><br>total must start from 0. Each number is then added to it.</li><li><b>What does total = total + n do?</b><br>It adds the new number n to the old total.</li><li><b>What will you change for the sum 11 + 13 + ... + 97?</b><br>Use range(11, 98, 2).</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p83/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p85/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p84/", "boxes": [{"code": "total = 0\nfor n in range(1, 11):\n    total = total + n\nprint(\"Sum of the series =\", total)\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

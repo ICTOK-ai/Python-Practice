@@ -9,23 +9,24 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 61 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Experiment 51 · Grade 12</p>
 <h1>Update a record</h1>
-<p class="tags"><span class="tag book">See Grade 12 textbook, p. 56</span></p>
 <p class="statement">Write a Python program to update a student&#x27;s marks in a database.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Update by name: WHERE name = &#x27;Hassan&#x27; instead of WHERE id = 1.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which SQL command changes a record?</b><br>UPDATE</li><li><b>What happens if we forget WHERE in UPDATE?</b><br>All the rows are changed.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch04/p07/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p08/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch04/p12/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"\"\"CREATE TABLE students\n    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students VALUES (1, 'Hassan', 78)\")\ncursor.execute(\"INSERT INTO students VALUES (2, 'Mahnoor', 85)\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM students\")\nprint(\"Before:\", cursor.fetchall())\ncursor.execute(\"UPDATE students SET marks = 82 WHERE id = 1\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM students\")\nprint(\"After:\", cursor.fetchall())\nconnection.close()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Update by name</b><br>Change the WHERE part.<pre class="vcode">UPDATE students SET marks = 82 WHERE name = &#x27;Hassan&#x27;</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Which SQL command changes a record?</b><br>UPDATE</li><li><b>What happens if we forget WHERE in UPDATE?</b><br>All the rows are changed.</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch04/p07/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch04/p08/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch04/p12/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS students\")\ncursor.execute(\"\"\"CREATE TABLE students\n    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)\"\"\")\ncursor.execute(\"INSERT INTO students VALUES (1, 'Hassan', 78)\")\ncursor.execute(\"INSERT INTO students VALUES (2, 'Mahnoor', 85)\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM students\")\nprint(\"Before:\", cursor.fetchall())\ncursor.execute(\"UPDATE students SET marks = 82 WHERE id = 1\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM students\")\nprint(\"After:\", cursor.fetchall())\nconnection.close()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

@@ -9,23 +9,27 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 24 · Grade 11</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Experiment 23 · Grade 11</p>
 <h1>Function add(a, b)</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 29</span></p>
 <p class="statement">Write a Python program with a function add(a, b) that returns the sum of two numbers entered by the user.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 <p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>25, 17</b>.</p>
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Subtract or multiply: make def subtract(a, b): return a - b (or a * b).</li><li>Average: return (a + b) / 2</li><li>Area of a rectangle: def area(length, width): return length * width</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How many parameters does add() have?</b><br>Two: a and b.</li><li><b>Why is a function useful?</b><br>We write the code once and use it many times. The program becomes short and easy to read.</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p88/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p53/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p26/", "boxes": [{"code": "def add(a, b):\n    return a + b\n\nx = int(input(\"Please enter first number: \"))\ny = int(input(\"Please enter second number: \"))\nprint(\"Sum is\", add(x, y))\n", "file": ""}], "inputs": ["25", "17"], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Subtract or multiply</b><br>Change the name and the sign.<pre class="vcode">def multiply(a, b):
+    return a * b</pre></li><li><b>Average of two numbers</b><br>Divide the sum by 2.<pre class="vcode">def average(a, b):
+    return (a + b) / 2</pre></li><li><b>Area of a rectangle</b><br>Use length and width.<pre class="vcode">def area(length, width):
+    return length * width</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>How many parameters does add() have?</b><br>Two: a and b.</li><li><b>Why is a function useful?</b><br>We write the code once and use it many times. The program becomes short and easy to read.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p88/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p53/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p26/", "boxes": [{"code": "def add(a, b):\n    return a + b\n\nx = int(input(\"Please enter first number: \"))\ny = int(input(\"Please enter second number: \"))\nprint(\"Sum is\", add(x, y))\n", "file": ""}], "inputs": ["25", "17"]};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

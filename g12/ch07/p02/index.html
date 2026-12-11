@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch07/">Grade 12, Ch 7: Hypothesis Testing</a></nav>
-<p class="label">Experiment 71 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Additional Question 16 · Grade 12</p>
 <h1>Hypothesis test: chi-square</h1>
-<p class="tags"><span class="tag">Additional Practice</span></p>
 <p class="statement">Write a Python program to check whether a die is fair using the chi-square test.</p>
 <p class="note">Install SciPy once: open Command Prompt (not IDLE) and type: pip install scipy</p>
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>What do observed and expected mean?</b><br>Observed: how many times each face really came. Expected: how many times it should come if the die is fair.</li><li><b>What is alpha?</b><br>The level of significance, usually 0.05.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch07/p01/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p02/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch07/p02/", "boxes": [{"code": "from scipy import stats\nobserved = [10, 12, 8, 14, 9, 7]\nexpected = [10, 10, 10, 10, 10, 10]\nalpha = 0.05\nresult = stats.chisquare(observed, expected)\nprint(\"Chi-square value:\", round(result.statistic, 2))\nprint(\"p-value:\", round(result.pvalue, 3))\nif result.pvalue < alpha:\n    print(\"Reject H0: the die is not fair\")\nelse:\n    print(\"Accept H0: the die is fair\")\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g12/ch07/p01/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch01/p01/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch07/p02/", "boxes": [{"code": "from scipy import stats\nobserved = [10, 12, 8, 14, 9, 7]\nexpected = [10, 10, 10, 10, 10, 10]\nalpha = 0.05\nresult = stats.chisquare(observed, expected)\nprint(\"Chi-square value:\", round(result.statistic, 2))\nprint(\"p-value:\", round(result.pvalue, 3))\nif result.pvalue < alpha:\n    print(\"Reject H0: the die is not fair\")\nelse:\n    print(\"Accept H0: the die is fair\")\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

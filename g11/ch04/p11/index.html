@@ -4,28 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stack: push and pop | Python Practice</title>
-<meta name="description" content="Explain the operations on a stack with a real-life example and Python code (push, pop, peek, size and empty).">
+<meta name="description" content="Write a Python program to push three books on a stack and pop one book (stack operations with a real-life example).">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
-<p class="label">Experiment 32 · Grade 11</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Experiment 29 · Grade 11</p>
 <h1>Stack: push and pop</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 66</span></p>
-<p class="statement">Explain the operations on a stack with a real-life example and Python code (push, pop, peek, size and empty).</p>
+<p class="statement">Write a Python program to push three books on a stack and pop one book (stack operations with a real-life example).</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Stack of plates: use plates instead of books.</li><li>Message for an empty stack: before pop, write if len(stack) == 0: print(&quot;Stack is empty&quot;).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a stack? Give a real-life example.</b><br>A list where the last item added is removed first (LIFO). Example: a pile of books.</li><li><b>Which list methods are used for push and pop?</b><br>append() for push, pop() for pop.</li><li><b>What is peek?</b><br>Seeing the top item without removing it: stack[-1].</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch04/p13/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p12/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch04/p11/", "boxes": [{"code": "stack = []\nstack.append(\"Maths book\")       # push\nstack.append(\"Physics book\")     # push\nstack.append(\"English book\")     # push\nprint(\"Stack:\", stack)\nprint(\"Top book:\", stack[-1])    # peek\nbook = stack.pop()               # pop\nprint(\"Popped:\", book)\nprint(\"Stack now:\", stack)\nprint(\"Size of stack:\", len(stack))\nif len(stack) == 0:\n    print(\"Stack is empty\")\nelse:\n    print(\"Stack is not empty\")\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Show the top book (peek)</b><br>The last item is the top of the stack.<pre class="vcode">print(&quot;Top book:&quot;, stack[-1])</pre></li><li><b>Size and empty check</b><br>Use len().<pre class="vcode">print(&quot;Size of stack:&quot;, len(stack))
+if len(stack) == 0:
+    print(&quot;Stack is empty&quot;)</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a stack? Give a real-life example.</b><br>A list where the last item added is removed first (LIFO). Example: a pile of books.</li><li><b>Which list methods are used for push and pop?</b><br>append() for push, pop() for pop.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch04/p13/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch04/p12/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch04/p11/", "boxes": [{"code": "stack = []\nstack.append(\"Maths book\")\nstack.append(\"Physics book\")\nstack.append(\"English book\")\nprint(\"Stack:\", stack)\nbook = stack.pop()\nprint(\"Popped:\", book)\nprint(\"Stack now:\", stack)\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

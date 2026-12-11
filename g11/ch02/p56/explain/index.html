@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator module: explanation | Python Practice</title>
+<meta name="description" content="Create a module calculator.py with functions add(a, b) and subtract(a, b). Use the module in another program main.py.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Calculator module</a> › Explanation</nav>
+<p class="label">Extra practice · Grade 11 · Explanation</p>
+<h1>Calculator module: explained</h1>
+<p class="statement">Create a module calculator.py with functions add(a, b) and subtract(a, b). Use the module in another program main.py.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2 class="part-h">calculator.py</h2>
+<h2>1. The program line by line (calculator.py)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>def add(a, b):</code></div><div class="le">Defines a function named add that receives a, b. The indented lines are its body; they run only when the function is called.</div></li><li><div class="lc"><span class="ln">2</span><code>    return a + b</code></div><div class="le">Sends the value of a + b back to the line that called the function.</div></li><li><div class="lc"><span class="ln">4</span><code>def subtract(a, b):</code></div><div class="le">Defines a function named subtract that receives a, b. The indented lines are its body; they run only when the function is called.</div></li><li><div class="lc"><span class="ln">5</span><code>    return a - b</code></div><div class="le">Sends the value of a - b back to the line that called the function.</div></li></ol>
+<h2>2. New words in this program (calculator.py)</h2><dl class="gloss"><dt><code>def</code></dt><dd>def makes (defines) a function: a named block of code we can use again and again by calling its name.</dd><dt><code>return</code></dt><dd>return sends a value back from a function to the line that called it.</dd></dl>
+<p class="small">This file only defines functions. It runs when main.py imports it.</p>
+<h2 class="part-h">main.py</h2>
+<h2>1. The program line by line (main.py)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>import calculator</code></div><div class="le">Brings in the module calculator, so we can use its functions.</div></li><li><div class="lc"><span class="ln">3</span><code>print(&quot;Sum:&quot;, calculator.add(10, 5))</code></div><div class="le">Shows the text &quot;Sum:&quot;, then the value of calculator.add(10, 5) on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>print(&quot;Difference:&quot;, calculator.subtract(10, 5))</code></div><div class="le">Shows the text &quot;Difference:&quot;, then the value of calculator.subtract(10, 5) on the screen.</div></li></ol>
+<h2>2. New words in this program (main.py)</h2><dl class="gloss"><dt><code>import</code></dt><dd>import brings in a module (a file of ready-made functions) so that we can use it.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd></dl>
+<h2>4. Dry run (main.py)</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>import calculator</code></td><td></td><td><samp></samp></td></tr></table></div><h3>Final output</h3><pre class="output"></pre>
+<nav class="pager"><a href="../../../../g11/ch01/p01/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p09/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

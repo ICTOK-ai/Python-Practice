@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypothesis test: chi-square: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program to check whether a die is fair using the chi-square test.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Hypothesis test: chi-square</a> › Explanation</nav>
+<p class="label">Additional Question 16 · Grade 12 · Explanation</p>
+<h1>Hypothesis test: chi-square: explained</h1>
+<p class="statement">Write a Python program to check whether a die is fair using the chi-square test.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>from scipy import stats</code></div><div class="le">Brings in stats from the module scipy, so we can use it.</div></li><li><div class="lc"><span class="ln">2</span><code>observed = [10, 12, 8, 14, 9, 7]</code></div><div class="le">Stores a list of 6 items in the variable observed.</div></li><li><div class="lc"><span class="ln">3</span><code>expected = [10, 10, 10, 10, 10, 10]</code></div><div class="le">Stores a list of 6 items in the variable expected.</div></li><li><div class="lc"><span class="ln">4</span><code>alpha = 0.05</code></div><div class="le">Stores the value 0.05 in the variable alpha.</div></li><li><div class="lc"><span class="ln">5</span><code>result = stats.chisquare(observed, expected)</code></div><div class="le">Stores the result of stats.chisquare(observed, expected) in result.</div></li><li><div class="lc"><span class="ln">6</span><code>print(&quot;Chi-square value:&quot;, round(result.statistic, 2))</code></div><div class="le">Shows the text &quot;Chi-square value:&quot;, then the value of round(result.statistic, 2) on the screen.</div></li><li><div class="lc"><span class="ln">7</span><code>print(&quot;p-value:&quot;, round(result.pvalue, 3))</code></div><div class="le">Shows the text &quot;p-value:&quot;, then the value of round(result.pvalue, 3) on the screen.</div></li><li><div class="lc"><span class="ln">8</span><code>if result.pvalue &lt; alpha:</code></div><div class="le">Checks whether result.pvalue is less than alpha. If this is True, the indented lines below run.</div></li><li><div class="lc"><span class="ln">9</span><code>    print(&quot;Reject H0: the die is not fair&quot;)</code></div><div class="le">Shows the text &quot;Reject H0: the die is not fair&quot; on the screen.</div></li><li><div class="lc"><span class="ln">10</span><code>else:</code></div><div class="le">else: runs the indented lines below when the condition(s) above were False.</div></li><li><div class="lc"><span class="ln">11</span><code>    print(&quot;Accept H0: the die is fair&quot;)</code></div><div class="le">Shows the text &quot;Accept H0: the die is fair&quot; on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>import</code></dt><dd>import brings in a module (a file of ready-made functions) so that we can use it.</dd><dt><code>if</code></dt><dd>if runs the indented lines below it only when its condition is True.</dd><dt><code>else</code></dt><dd>else runs its lines when none of the conditions above were True.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>round()</code></dt><dd>round(x, 2) rounds a number to 2 decimal places.</dd></dl>
+<h2>3. Flow diagram</h2><p class="small">Follow the arrows from Start. A diamond asks a question: go down the True or False side.</p><div class="flow"><div class="fl-oval">Start</div><div class="fl-arrow">↓</div><div class="fl-box">observed = [10, 12, 8, 14, 9, 7]<br>expected = [10, 10, 10, 10, 10, 10]<br>alpha = 0.05</div><div class="fl-arrow">↓</div><div class="fl-box">result = stats.chisquare(observed, expected)</div><div class="fl-arrow">↓</div><div class="fl-io">Print &#x27;Chi-square value:&#x27;, round(result.stati…<br>Print &#x27;p-value:&#x27;, round(result.pvalue, 3)</div><div class="fl-arrow">↓</div><div class="fl-dia"><span>result.pvalue &lt; alpha ?</span></div><div class="fl-split"><div class="fl-col"><div class="fl-yes">True ↓</div><div class="fl-io">Print &#x27;Reject H0: the die is not fair&#x27;</div></div><div class="fl-col"><div class="fl-no">False ↓</div><div class="fl-io">Print &#x27;Accept H0: the die is fair&#x27;</div></div></div><div class="fl-arrow">↓</div><div class="fl-oval">End</div></div>
+<h2>4. Dry run</h2><p>This program uses a library (such as a database or chart). Read the table above line by line, then press Run on the program page to see the result.</p>
+<nav class="pager"><a href="../../../../g12/ch07/p01/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch01/p01/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
-<p class="label">Experiment 12 · Grade 11</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Experiment 11 · Grade 11</p>
 <h1>Counting from 1 to 10</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 28</span></p>
 <p class="statement">Write a Python program that prints counting from 1 to 10.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0"><h2 class="box-h">Using while loop</h2>
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -27,9 +28,13 @@
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Reverse counting 10 to 1: while: n = 10, while n &gt;= 1, n = n - 1. for: range(10, 0, -1).</li><li>Counting 1 to N: add N = int(input(&quot;Please enter a number: &quot;)) and use n &lt;= N or range(1, N + 1).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a loop?</b><br>A loop repeats some lines again and again.</li><li><b>Why do we write range(1, 11) and not range(1, 10)?</b><br>The stop value is not included, so range(1, 11) gives 1 to 10.</li><li><b>What happens if we forget n = n + 1 in the while loop?</b><br>n always stays 1, so the loop never stops (infinite loop).</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p82/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p62/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p22/", "boxes": [{"code": "n = 1\nwhile n <= 10:\n    print(n)\n    n = n + 1\n", "file": ""}, {"code": "for n in range(1, 11):\n    print(n)\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Reverse counting (10 to 1)</b><br>Start from 10 and count down.<pre class="vcode">n = 10
+while n &gt;= 1:
+    print(n)
+    n = n - 1</pre></li><li><b>Counting from 1 to N</b><br>Take N from the user.<pre class="vcode">N = int(input(&quot;Please enter a number: &quot;))
+for n in range(1, N + 1):</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a loop?</b><br>A loop repeats some lines again and again.</li><li><b>Why do we write range(1, 11) and not range(1, 10)?</b><br>The stop value is not included, so range(1, 11) gives 1 to 10.</li><li><b>What happens if we forget n = n + 1 in the while loop?</b><br>n always stays 1, so the loop never stops (infinite loop).</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p82/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p62/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p22/", "boxes": [{"code": "n = 1\nwhile n <= 10:\n    print(n)\n    n = n + 1\n", "file": ""}, {"code": "for n in range(1, 11):\n    print(n)\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

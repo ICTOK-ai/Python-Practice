@@ -1,0 +1,67 @@
+# Extra reading pages (no Python). Lines in body: H: heading, P: paragraph, B: bullet, N: note box, C: command.
+# The 2026-27 smart syllabus (ALP) leaves these topics out; they are here for interest and for the board's practical list.
+
+@@ g12 ch01 p01
+title: Networking: set up a small home network
+statement: Set up a small home network: connect a router, computers and phones, and check that they can share the internet.
+body:
+N: Extra reading. This topic is not in the 2026-27 smart syllabus, so it will not come in the exam.
+H: What you need
+B: A router (often given by your internet company, such as PTCL, Nayatel or StormFiber).
+B: The internet cable from the company (DSL phone line or fibre cable).
+B: One or two LAN cables (Ethernet cables).
+B: Computers, laptops or phones to connect.
+H: Steps
+B: 1. Connect the internet cable from the company to the router's WAN or DSL port.
+B: 2. Switch on the router and wait until its lights become steady (about 1 minute).
+B: 3. Connect a computer to one of the router's LAN ports with a LAN cable. This is a wired connection.
+B: 4. On a laptop or phone, open Wi-Fi settings, choose the router's Wi-Fi name (SSID) and type its password. This is a wireless connection.
+B: 5. Open a website on each device. If it opens, the device is on the network and has internet.
+H: How it works
+P: The router gives every device its own IP address, such as 192.168.1.5. Devices on the same router form a Local Area Network (LAN). The router joins this LAN to the internet (a Wide Area Network, WAN).
+H: Viva questions
+B: What does a router do? It connects the devices of the home network to each other and to the internet.
+B: What is the difference between a wired and a wireless connection? Wired uses a LAN cable; wireless uses Wi-Fi radio signals.
+B: What is an IP address? A number that identifies a device on a network, such as 192.168.1.5.
+
+@@ g12 ch01 p02
+title: Networking: check a network with ping and ipconfig
+statement: Use the ping and ipconfig commands in Command Prompt to check a network connection.
+body:
+N: Extra reading. This topic is not in the 2026-27 smart syllabus, so it will not come in the exam.
+H: Open Command Prompt (Windows)
+B: Press the Windows key, type cmd and press Enter. A black window opens.
+H: 1. ipconfig: see your computer's network details
+C: ipconfig
+P: It shows your IPv4 Address (your computer's address, such as 192.168.1.5), the Subnet Mask and the Default Gateway (the router's address, such as 192.168.1.1).
+H: 2. ping: check whether another computer answers
+C: ping 192.168.1.1
+P: This sends 4 small test messages to the router. "Reply from 192.168.1.1 ... time=2ms" means the router answered and the connection is working. "Request timed out" means there was no answer.
+C: ping google.com
+P: If google.com answers, your internet is working. The time (ms) shows how fast the answer came back.
+H: What the results tell you
+B: Router answers but google.com does not: the problem is in the internet connection from the company.
+B: Router does not answer: check the cable or Wi-Fi connection of your computer.
+H: Viva questions
+B: What does ping do? It checks whether another device answers on the network and how long the answer takes.
+B: What does ipconfig show? The IP address, subnet mask and default gateway of the computer.
+B: What is the default gateway? The router's address; data for other networks goes through it.
+
+@@ g12 ch01 p03
+title: Networking: basic network security
+statement: Make a home or school network safer with simple security steps.
+body:
+N: Extra reading. This topic is not in the 2026-27 smart syllabus, so it will not come in the exam.
+H: Simple steps to protect a network
+B: 1. Change the router's default admin password. Every router of the same model has the same default password, so anyone could guess it.
+B: 2. Use a strong Wi-Fi password: at least 12 characters with capital and small letters, numbers and symbols.
+B: 3. Choose WPA2 or WPA3 security in the router's Wi-Fi settings. Do not use WEP or an open network.
+B: 4. Turn on the firewall in Windows (Settings, Privacy and security, Windows Security, Firewall).
+B: 5. Keep Windows and the router's software (firmware) updated.
+B: 6. Check the list of connected devices in the router's settings and remove any device you do not know.
+H: How to open the router's settings
+P: Open a browser and type the router's address (the Default Gateway from ipconfig, often 192.168.1.1). Log in with the admin user name and password written on the router's sticker, then change them.
+H: Viva questions
+B: Why should we change the router's default password? Because default passwords are known to everyone and are easy to guess.
+B: What is a firewall? A program or device that blocks unsafe traffic coming into or going out of a computer or network.
+B: Which Wi-Fi security is safe? WPA2 or WPA3.

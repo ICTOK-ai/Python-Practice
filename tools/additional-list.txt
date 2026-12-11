@@ -1,0 +1,21 @@
+# Additional Questions shown in the notebook as name + QR (programs live on the website only).
+# id | grade | title
+g11/ch02/p70 | 11 | Result card: percentage and grade
+g11/ch04/p20 | 11 | Linked list: create and visit all nodes
+g11/ch04/p21 | 11 | Search for a node in a tree
+g11/ch04/p22 | 11 | Graph: a network of cities
+g11/ch05/p02 | 11 | Bar chart of product sales
+g11/ch05/p03 | 11 | Population and sample
+g11/ch05/p04 | 11 | Data scraping from HTML text
+g12/ch03/p10 | 12 | Student result using a class
+g12/ch04/p20 | 12 | SELECT with WHERE and ORDER BY
+g12/ch04/p21 | 12 | Table with constraints
+g12/ch04/p22 | 12 | Two tables with a foreign key
+g12/ch04/p23 | 12 | JOIN two tables
+g12/ch04/p24 | 12 | Handle a database error
+g12/ch04/p25 | 12 | Input validation and access control
+g12/ch07/p01 | 12 | Hypothesis test: t-test
+g12/ch07/p02 | 12 | Hypothesis test: chi-square
+g12/ch01/p01 | 12 | Networking: set up a small home network (extra reading)
+g12/ch01/p02 | 12 | Networking: check a network with ping and ipconfig (extra reading)
+g12/ch01/p03 | 12 | Networking: basic network security (extra reading)

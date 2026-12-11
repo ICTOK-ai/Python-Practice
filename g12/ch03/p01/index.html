@@ -9,23 +9,25 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Experiment 49 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Experiment 40 · Grade 12</p>
 <h1>Student class with two objects</h1>
-<p class="tags"><span class="tag book">See Grade 12 textbook, p. 34</span></p>
 <p class="statement">Write a Python program to create a Student class and make two objects from it.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Any other class: Teacher, Book or Car, with its own data.</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Can we make many objects from one class?</b><br>Yes. Here object1 and object2 are made from the Student class.</li><li><b>What is an attribute?</b><br>Data stored in an object, such as self.name.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch03/p17/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p02/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch03/p01/", "boxes": [{"code": "class Student:\n    def __init__(self, name):\n        self.name = name\n    def display(self):\n        print(\"Student Name:\", self.name)\n\nobject1 = Student(\"Ali\")\nobject2 = Student(\"Ahmed\")\nobject1.display()\nobject2.display()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Any other class</b><br>Teacher, Book or Car, with its own data.<pre class="vcode">class Teacher:
+    def __init__(self, name, subject):</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>Can we make many objects from one class?</b><br>Yes. Here object1 and object2 are made from the Student class.</li><li><b>What is an attribute?</b><br>Data stored in an object, such as self.name.</li></ol></details>
+<nav class="pager"><a href="../../../g12/ch03/p17/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch03/p02/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p01/", "boxes": [{"code": "class Student:\n    def __init__(self, name):\n        self.name = name\n    def display(self):\n        print(\"Student Name:\", self.name)\n\nobject1 = Student(\"Ali\")\nobject2 = Student(\"Ahmed\")\nobject1.display()\nobject2.display()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

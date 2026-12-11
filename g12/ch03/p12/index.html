@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Experiment 43 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Experiment 34 · Grade 12</p>
 <h1>Class with __init__</h1>
-<p class="tags"><span class="tag">Basic</span></p>
 <p class="statement">Write a Python program that makes a class Car with name and colour, makes two objects and displays them.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>When does __init__ run?</b><br>By itself, when a new object is made.</li><li><b>What is self?</b><br>It means the current object. Python sends it to the method by itself.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch03/p11/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p13/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch03/p12/", "boxes": [{"code": "class Car:\n    def __init__(self, name, colour):\n        self.name = name\n        self.colour = colour\n    def display(self):\n        print(\"Car:\", self.name, \" Colour:\", self.colour)\n\ncar1 = Car(\"Corolla\", \"White\")\ncar2 = Car(\"Civic\", \"Black\")\ncar1.display()\ncar2.display()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g12/ch03/p11/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch03/p13/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p12/", "boxes": [{"code": "class Car:\n    def __init__(self, name, colour):\n        self.name = name\n        self.colour = colour\n    def display(self):\n        print(\"Car:\", self.name, \" Colour:\", self.colour)\n\ncar1 = Car(\"Corolla\", \"White\")\ncar2 = Car(\"Civic\", \"Black\")\ncar1.display()\ncar2.display()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

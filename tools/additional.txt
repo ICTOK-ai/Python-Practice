@@ -1,0 +1,396 @@
+# Additional Questions: website only (board list, not in the textbook)
+
+@@ g11 ch02 p70
+kind: exp
+ap: yes
+title: Result card: percentage and grade
+statement: Write a Python program that takes obtained marks and total marks from the user and displays the percentage and grade.
+inputs: 440 ;; 550
+variants:
+- Other grade limits: change the numbers 80, 70, 60, 50 and 33.
+- Three subjects: take m1, m2 and m3, then obtained = m1 + m2 + m3 and total = 300.
+viva:
+Q: How is percentage calculated? || A: percentage = obtained / total * 100
+Q: Why is the order of conditions important here? || A: Python checks from the top. If 50 were checked first, a student with 90 would get grade C.
+Q: When will "Fail" be printed? || A: When the percentage is less than 33.
+code:
+obtained = int(input("Please enter obtained marks: "))
+total = int(input("Please enter total marks: "))
+percentage = obtained / total * 100
+print("Percentage:", percentage)
+if percentage >= 80:
+    print("Grade: A+")
+elif percentage >= 70:
+    print("Grade: A")
+elif percentage >= 60:
+    print("Grade: B")
+elif percentage >= 50:
+    print("Grade: C")
+elif percentage >= 33:
+    print("Grade: D")
+else:
+    print("Fail")
+
+@@ g11 ch04 p20
+kind: exp
+ap: yes
+title: Linked list
+statement: Write a Python program to create a linked list and visit all its nodes.
+viva:
+Q: What is a node? || A: A part of a linked list that keeps data and the link to the next node.
+Q: How do we know the list has ended? || A: The last node's link is None.
+code:
+# Each node is [data, position of the next node]
+nodes = [["Ali", 2], ["Usman", None], ["Sara", 1]]
+current = 0                          # start (head) node
+while current != None:
+    print("Visit", nodes[current][0])
+    current = nodes[current][1]      # go to the next node
+print("End of linked list")
+
+@@ g11 ch04 p21
+kind: exp
+ap: yes
+title: Search for a node in a tree
+statement: Write a Python program to search for a node in a tree.
+viva:
+Q: What is the root of a tree? || A: The top node. The tree starts from it.
+Q: Which search is used here? || A: Breadth first search (BFS). It checks the tree level by level with a queue.
+code:
+# children[n] is the list of children of node n
+children = [[1, 2, 3], [4, 5], [6], [7], [], [], [], []]
+target = 6
+queue = [0]                    # start from the root node 0
+found = False
+while len(queue) > 0 and found == False:
+    node = queue.pop(0)
+    print("Checking node", node)
+    if node == target:
+        print("Node", target, "found")
+        found = True
+    else:
+        queue = queue + children[node]
+
+@@ g11 ch04 p22
+kind: exp
+ap: yes
+title: Graph: a network of cities
+statement: Write a Python program to show a network of cities as a graph and visit all the cities.
+viva:
+Q: What are vertices and edges? || A: Vertices are the points (cities). Edges are the lines that join them (roads).
+Q: Why do we keep a visited list? || A: So that no city is visited two times.
+code:
+cities = ["Lahore", "Islamabad", "Peshawar", "Multan", "Karachi"]
+links = [[1, 3], [0, 2], [1], [0, 4], [3]]
+for i in range(len(cities)):
+    print(cities[i], "is linked to", end=" ")
+    for j in links[i]:
+        print(cities[j], end=" ")
+    print()
+# Visit all cities, starting from Lahore
+queue = [0]
+visited = [0]
+while len(queue) > 0:
+    city = queue.pop(0)
+    print("Visit", cities[city])
+    for j in links[city]:
+        if j not in visited:
+            visited.append(j)
+            queue.append(j)
+
+@@ g11 ch05 p02
+kind: exp
+ap: yes
+title: Bar chart of product sales
+statement: Write a Python program to draw a bar chart of product sales.
+note: Install Matplotlib once: open Command Prompt (not IDLE) and type: pip install matplotlib
+viva:
+Q: Which library is used to draw charts? || A: matplotlib (matplotlib.pyplot)
+Q: What does plt.show() do? || A: It opens the window that shows the chart.
+code:
+import matplotlib.pyplot as plt
+products = ["A", "B", "C", "D"]
+sales = [800, 1000, 600, 400]
+plt.bar(products, sales)
+plt.xlabel("Products")
+plt.ylabel("Sales")
+plt.title("Sales of Products")
+plt.show()
+
+@@ g11 ch05 p03
+kind: exp
+ap: yes
+title: Population and sample
+statement: Write a Python program to take a sample from a population of marks and compare their means.
+viva:
+Q: What is the difference between a population and a sample? || A: Population is the whole group. A sample is a small part of it.
+Q: What does random.sample(population, 5) do? || A: It picks 5 values at random from the population.
+code:
+import random
+import statistics
+population = [45, 67, 89, 72, 56, 91, 38, 64, 77, 83,
+              59, 70, 48, 95, 62, 81, 53, 74, 68, 86]
+sample = random.sample(population, 5)
+print("Population size:", len(population))
+print("Sample:", sample)
+print("Population mean:", statistics.mean(population))
+print("Sample mean:", statistics.mean(sample))
+
+@@ g11 ch05 p04
+kind: exp
+ap: yes
+title: Data scraping from HTML text
+statement: Write a Python program to collect city names from a piece of HTML text (data scraping).
+viva:
+Q: What is data scraping? || A: Taking useful data out of a web page.
+Q: What does split() do? || A: It cuts a string into parts at a given text and gives a list.
+code:
+html = "<ul><li>Lahore</li><li>Karachi</li><li>Quetta</li></ul>"
+cities = []
+parts = html.split("<li>")
+for part in parts:
+    if "</li>" in part:
+        city = part.split("</li>")[0]
+        cities.append(city)
+print("Cities found:", cities)
+print("Number of cities:", len(cities))
+
+@@ g12 ch03 p10
+kind: exp
+ap: yes
+title: Student result using a class
+statement: Write a Python program with a Student class that finds the total, percentage and grade of a student.
+variants:
+- Other subjects: change the marks list and the total (100 for each subject).
+viva:
+Q: What does sum(self.marks) give? || A: The total of all marks in the list.
+Q: Why does grade() call self.percentage()? || A: A method can use another method of the same object through self.
+code:
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+    def total(self):
+        return sum(self.marks)
+    def percentage(self):
+        return self.total() / 300 * 100
+    def grade(self):
+        if self.percentage() >= 80:
+            return "A+"
+        elif self.percentage() >= 60:
+            return "A"
+        else:
+            return "B"
+    def show(self):
+        print("Name:", self.name)
+        print("Total:", self.total())
+        print("Percentage:", self.percentage())
+        print("Grade:", self.grade())
+
+student1 = Student("Ayesha", [85, 78, 92])
+student1.show()
+
+@@ g12 ch04 p20
+kind: exp
+ap: yes
+title: SELECT with WHERE and ORDER BY
+statement: Write a Python program to show selected records using SELECT with WHERE and ORDER BY.
+viva:
+Q: What does WHERE do? || A: It picks only the rows that match a condition.
+Q: What does ORDER BY marks DESC do? || A: It arranges the rows from the highest marks to the lowest.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, marks INTEGER)""")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 78)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 85)")
+cursor.execute("INSERT INTO students VALUES (3, 'Talha', 28)")
+cursor.execute("INSERT INTO students VALUES (4, 'Iqra', 66)")
+connection.commit()
+cursor.execute("""SELECT name, marks FROM students
+    WHERE marks >= 33 ORDER BY marks DESC""")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+connection.close()
+
+@@ g12 ch04 p21
+kind: exp
+ap: yes
+title: Table with constraints
+statement: Write a Python program to create a table with constraints (PRIMARY KEY, NOT NULL, UNIQUE and CHECK).
+viva:
+Q: What is a constraint? || A: A rule on a column that stops wrong data from being stored.
+Q: What does UNIQUE do? || A: It does not allow the same value two times in that column.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS teachers")
+cursor.execute("""CREATE TABLE teachers
+    (id INTEGER PRIMARY KEY,
+     name TEXT NOT NULL,
+     email TEXT UNIQUE,
+     age INTEGER CHECK (age >= 20))""")
+cursor.execute("""INSERT INTO teachers VALUES
+    (1, 'Sana', 'sana@school.pk', 30)""")
+cursor.execute("""INSERT INTO teachers VALUES
+    (2, 'Kamran', 'kamran@school.pk', 41)""")
+connection.commit()
+cursor.execute("SELECT * FROM teachers")
+print(cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p22
+kind: exp
+ap: yes
+title: Two tables with a foreign key
+statement: Write a Python program to create two related tables with a foreign key.
+viva:
+Q: What is a foreign key? || A: A column in one table that refers to the primary key of another table.
+Q: Which is the parent table here? || A: classes. The students table refers to it with class_id.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("DROP TABLE IF EXISTS classes")
+cursor.execute("""CREATE TABLE classes
+    (class_id INTEGER PRIMARY KEY, class_name TEXT)""")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER,
+     FOREIGN KEY (class_id) REFERENCES classes (class_id))""")
+cursor.execute("INSERT INTO classes VALUES (1, 'ICS Part 1')")
+cursor.execute("INSERT INTO classes VALUES (2, 'ICS Part 2')")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 1)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 2)")
+connection.commit()
+cursor.execute("SELECT * FROM classes")
+print("Classes:", cursor.fetchall())
+cursor.execute("SELECT * FROM students")
+print("Students:", cursor.fetchall())
+connection.close()
+
+@@ g12 ch04 p23
+kind: exp
+ap: yes
+title: JOIN two tables
+statement: Write a Python program to join two tables with JOIN.
+viva:
+Q: What does JOIN do? || A: It joins rows of two tables that have a matching value.
+Q: Which columns match in this JOIN? || A: students.class_id and classes.class_id
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("DROP TABLE IF EXISTS classes")
+cursor.execute("""CREATE TABLE classes
+    (class_id INTEGER PRIMARY KEY, class_name TEXT)""")
+cursor.execute("""CREATE TABLE students
+    (id INTEGER PRIMARY KEY, name TEXT, class_id INTEGER)""")
+cursor.execute("INSERT INTO classes VALUES (1, 'ICS Part 1')")
+cursor.execute("INSERT INTO classes VALUES (2, 'ICS Part 2')")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan', 1)")
+cursor.execute("INSERT INTO students VALUES (2, 'Mahnoor', 2)")
+cursor.execute("INSERT INTO students VALUES (3, 'Talha', 1)")
+connection.commit()
+cursor.execute("""SELECT students.name, classes.class_name
+    FROM students JOIN classes
+    ON students.class_id = classes.class_id""")
+rows = cursor.fetchall()
+for row in rows:
+    print(row)
+connection.close()
+
+@@ g12 ch04 p24
+kind: exp
+ap: yes
+title: Handle a database error
+statement: Write a Python program to handle a database error using try and except.
+viva:
+Q: Why does the second INSERT give an error? || A: id is the primary key and id 1 is already used.
+Q: What does the except block do? || A: It runs when an error happens, so the program shows a message instead of stopping.
+code:
+import sqlite3
+connection = sqlite3.connect("college.db")
+cursor = connection.cursor()
+cursor.execute("DROP TABLE IF EXISTS students")
+cursor.execute("CREATE TABLE students (id INTEGER PRIMARY KEY, name TEXT)")
+cursor.execute("INSERT INTO students VALUES (1, 'Hassan')")
+connection.commit()
+try:
+    cursor.execute("INSERT INTO students VALUES (1, 'Talha')")
+    connection.commit()
+    print("Record added")
+except sqlite3.Error as e:
+    print("Database error:", e)
+connection.close()
+
+@@ g12 ch04 p25
+kind: exp
+ap: yes
+title: Input validation and access control
+statement: Write a Python program that lets only the admin enter marks, and accepts marks from 0 to 100 only.
+inputs: admin ;; ics2027 ;; 120
+viva:
+Q: What is access control? || A: Allowing only the right user (here the admin) to use the program.
+Q: What is input validation? || A: Checking the input before using it, such as marks from 0 to 100 only.
+code:
+username = input("Please enter username: ")
+password = input("Please enter password: ")
+if username == "admin" and password == "ics2027":
+    print("Access granted")
+    marks = int(input("Please enter marks: "))
+    if marks >= 0 and marks <= 100:
+        print("Marks saved:", marks)
+    else:
+        print("Invalid marks. Enter marks from 0 to 100.")
+else:
+    print("Access denied")
+
+@@ g12 ch07 p01
+kind: exp
+ap: yes
+title: Hypothesis test: t-test
+statement: Write a Python program to test whether a new teaching method improves marks using a t-test. (H0: mean = 70, H1: mean > 70)
+note: Install SciPy once: open Command Prompt (not IDLE) and type: pip install scipy
+viva:
+Q: What is the null hypothesis (H0)? || A: The claim that there is no change. Here: the mean is 70.
+Q: When do we reject H0? || A: When the p-value is less than alpha (0.05).
+code:
+from scipy import stats
+marks = [72, 75, 78, 74, 77, 80, 76, 79, 81, 78]
+alpha = 0.05
+result = stats.ttest_1samp(marks, 70, alternative="greater")
+print("t-value:", round(result.statistic, 2))
+print("p-value:", round(result.pvalue, 6))
+if result.pvalue < alpha:
+    print("Reject H0: the new method improves marks")
+else:
+    print("Accept H0: no improvement")
+
+@@ g12 ch07 p02
+kind: exp
+ap: yes
+title: Hypothesis test: chi-square
+statement: Write a Python program to check whether a die is fair using the chi-square test.
+note: Install SciPy once: open Command Prompt (not IDLE) and type: pip install scipy
+viva:
+Q: What do observed and expected mean? || A: Observed: how many times each face really came. Expected: how many times it should come if the die is fair.
+Q: What is alpha? || A: The level of significance, usually 0.05.
+code:
+from scipy import stats
+observed = [10, 12, 8, 14, 9, 7]
+expected = [10, 10, 10, 10, 10, 10]
+alpha = 0.05
+result = stats.chisquare(observed, expected)
+print("Chi-square value:", round(result.statistic, 2))
+print("p-value:", round(result.pvalue, 3))
+if result.pvalue < alpha:
+    print("Reject H0: the die is not fair")
+else:
+    print("Accept H0: the die is fair")

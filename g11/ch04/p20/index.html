@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linked list | Python Practice</title>
+<title>Linked list: create and visit all nodes | Python Practice</title>
 <meta name="description" content="Write a Python program to create a linked list and visit all its nodes.">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch04/">Grade 11, Ch 4: Computational Structures</a></nav>
-<p class="label">Experiment 34 · Grade 11</p>
-<h1>Linked list</h1>
-<p class="tags"><span class="tag">Additional Practice</span></p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
+<p class="label">Additional Question 2 · Grade 11</p>
+<h1>Linked list: create and visit all nodes</h1>
 <p class="statement">Write a Python program to create a linked list and visit all its nodes.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a node?</b><br>A part of a linked list that keeps data and the link to the next node.</li><li><b>How do we know the list has ended?</b><br>The last node&#x27;s link is None.</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch04/p12/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch04/p21/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch04/p20/", "boxes": [{"code": "# Each node is [data, position of the next node]\nnodes = [[\"Ali\", 2], [\"Usman\", None], [\"Sara\", 1]]\ncurrent = 0                          # start (head) node\nwhile current != None:\n    print(\"Visit\", nodes[current][0])\n    current = nodes[current][1]      # go to the next node\nprint(\"End of linked list\")\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g11/ch02/p70/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch04/p21/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch04/p20/", "boxes": [{"code": "# Each node is [data, position of the next node]\nnodes = [[\"Ali\", 2], [\"Usman\", None], [\"Sara\", 1]]\ncurrent = 0                          # start (head) node\nwhile current != None:\n    print(\"Visit\", nodes[current][0])\n    current = nodes[current][1]      # go to the next node\nprint(\"End of linked list\")\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

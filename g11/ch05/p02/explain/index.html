@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar chart of product sales: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program to draw a bar chart of product sales.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Bar chart of product sales</a> › Explanation</nav>
+<p class="label">Additional Question 5 · Grade 11 · Explanation</p>
+<h1>Bar chart of product sales: explained</h1>
+<p class="statement">Write a Python program to draw a bar chart of product sales.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>import matplotlib.pyplot as plt</code></div><div class="le">Brings in the module matplotlib.pyplot, so we can use its functions. We will call it by the short name plt.</div></li><li><div class="lc"><span class="ln">2</span><code>products = [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;]</code></div><div class="le">Stores a list of 4 items in the variable products.</div></li><li><div class="lc"><span class="ln">3</span><code>sales = [800, 1000, 600, 400]</code></div><div class="le">Stores a list of 4 items in the variable sales.</div></li><li><div class="lc"><span class="ln">4</span><code>plt.bar(products, sales)</code></div><div class="le">Runs plt.bar(products, sales). (plt.bar() draws a bar chart.)</div></li><li><div class="lc"><span class="ln">5</span><code>plt.xlabel(&quot;Products&quot;)</code></div><div class="le">Runs plt.xlabel(&#x27;Products&#x27;). (plt.xlabel() writes the name under the x-axis.)</div></li><li><div class="lc"><span class="ln">6</span><code>plt.ylabel(&quot;Sales&quot;)</code></div><div class="le">Runs plt.ylabel(&#x27;Sales&#x27;). (plt.ylabel() writes the name beside the y-axis.)</div></li><li><div class="lc"><span class="ln">7</span><code>plt.title(&quot;Sales of Products&quot;)</code></div><div class="le">Runs plt.title(&#x27;Sales of Products&#x27;). (plt.title() writes a heading on the chart.)</div></li><li><div class="lc"><span class="ln">8</span><code>plt.show()</code></div><div class="le">Runs plt.show(). (plt.show() shows the chart on the screen.)</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>import</code></dt><dd>import brings in a module (a file of ready-made functions) so that we can use it.</dd><dt><code>bar()</code></dt><dd>plt.bar() draws a bar chart.</dd><dt><code>show()</code></dt><dd>plt.show() shows the chart on the screen.</dd><dt><code>title()</code></dt><dd>plt.title() writes a heading on the chart.</dd><dt><code>xlabel()</code></dt><dd>plt.xlabel() writes the name under the x-axis.</dd><dt><code>ylabel()</code></dt><dd>plt.ylabel() writes the name beside the y-axis.</dd></dl>
+<h2>4. Dry run</h2><p>This program uses a library (such as a database or chart). Read the table above line by line, then press Run on the program page to see the result.</p>
+<nav class="pager"><a href="../../../../g11/ch04/p22/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch05/p03/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics of homework hours: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Statistics of homework hours</a> › Explanation</nav>
+<p class="label">Experiment 32 · Grade 11 · Explanation</p>
+<h1>Statistics of homework hours: explained</h1>
+<p class="statement">Write a Python program to find the mean, median, mode, variance and standard deviation of homework hours.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>import statistics</code></div><div class="le">Brings in the module statistics, so we can use its functions.</div></li><li><div class="lc"><span class="ln">2</span><code>hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]</code></div><div class="le">Stores a list of 10 items in the variable hours.</div></li><li><div class="lc"><span class="ln">3</span><code>print(&quot;Mean:&quot;, statistics.mean(hours))</code></div><div class="le">Shows the text &quot;Mean:&quot;, then the value of statistics.mean(hours) on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>print(&quot;Median:&quot;, statistics.median(hours))</code></div><div class="le">Shows the text &quot;Median:&quot;, then the value of statistics.median(hours) on the screen.</div></li><li><div class="lc"><span class="ln">5</span><code>print(&quot;Mode:&quot;, statistics.mode(hours))</code></div><div class="le">Shows the text &quot;Mode:&quot;, then the value of statistics.mode(hours) on the screen.</div></li><li><div class="lc"><span class="ln">6</span><code>print(&quot;Variance:&quot;, statistics.pvariance(hours))</code></div><div class="le">Shows the text &quot;Variance:&quot;, then the value of statistics.pvariance(hours) on the screen.</div></li><li><div class="lc"><span class="ln">7</span><code>print(&quot;Standard deviation:&quot;, statistics.pstdev(hours))</code></div><div class="le">Shows the text &quot;Standard deviation:&quot;, then the value of statistics.pstdev(hours) on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>import</code></dt><dd>import brings in a module (a file of ready-made functions) so that we can use it.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>mean()</code></dt><dd>statistics.mean() gives the average: add all values and divide by how many there are.</dd><dt><code>median()</code></dt><dd>statistics.median() gives the middle value after the values are put in order.</dd><dt><code>mode()</code></dt><dd>statistics.mode() gives the value that comes most often.</dd><dt><code>pstdev()</code></dt><dd>statistics.pstdev() gives the standard deviation: the square root of the variance.</dd><dt><code>pvariance()</code></dt><dd>statistics.pvariance() gives the variance: how far the values are spread from the mean.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>import statistics</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]</code></td><td><code>hours = [4, 6, 6, 7, 9, 10, 12, 12, 12, 14]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;Mean:&quot;, statistics.mean(hours))</code></td><td></td><td><samp>Mean: 9.2</samp></td></tr><tr><td><span class="ln">4</span> <code>print(&quot;Median:&quot;, statistics.median(hours))</code></td><td></td><td><samp>Median: 9.5</samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;Mode:&quot;, statistics.mode(hours))</code></td><td></td><td><samp>Mode: 12</samp></td></tr><tr><td><span class="ln">6</span> <code>print(&quot;Variance:&quot;, statistics.pvariance(hours))</code></td><td></td><td><samp>Variance: 9.96</samp></td></tr><tr><td><span class="ln">7</span> <code>print(&quot;Standard deviation:&quot;, statistics.pstdev(hours))</code></td><td></td><td><samp>Standard deviation: 3.1559467676119</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Mean: 9.2
+Median: 9.5
+Mode: 12
+Variance: 9.96
+Standard deviation: 3.1559467676119
+</pre>
+<nav class="pager"><a href="../../../../g11/ch05/p05/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g12/ch03/p11/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

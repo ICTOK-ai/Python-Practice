@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simplest inheritance: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program in which a Child class uses a method of its Parent class.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Simplest inheritance</a> › Explanation</nav>
+<p class="label">Experiment 43 · Grade 12 · Explanation</p>
+<h1>Simplest inheritance: explained</h1>
+<p class="statement">Write a Python program in which a Child class uses a method of its Parent class.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>class Parent:</code></div><div class="le">Defines a class (a blueprint for objects) named Parent.</div></li><li><div class="lc"><span class="ln">2</span><code>    def show(self):</code></div><div class="le">Defines a method named show() that every object of the class can use.</div></li><li><div class="lc"><span class="ln">3</span><code>        print(&quot;This method is in the Parent class&quot;)</code></div><div class="le">Shows the text &quot;This method is in the Parent class&quot; on the screen.</div></li><li><div class="lc"><span class="ln">5</span><code>class Child(Parent):</code></div><div class="le">Defines a class (a blueprint for objects) named Child. It is a child of Parent and gets all its methods.</div></li><li><div class="lc"><span class="ln">6</span><code>    pass</code></div><div class="le">Does nothing (a place holder).</div></li><li><div class="lc"><span class="ln">8</span><code>c = Child()</code></div><div class="le">Makes a new object of the class Child. The new object is stored in c.</div></li><li><div class="lc"><span class="ln">9</span><code>c.show()</code></div><div class="le">Runs c.show(). (plt.show() shows the chart on the screen.)</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>class</code></dt><dd>class is a blueprint (design) for making objects. Objects made from it have the same attributes and methods.</dd><dt><code>def</code></dt><dd>def makes (defines) a function: a named block of code we can use again and again by calling its name.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>self</code></dt><dd>self means &quot;this object&quot;. self.name is the name stored in this object.</dd><dt><code>show()</code></dt><dd>plt.show() shows the chart on the screen.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>class Parent:</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>class Child(Parent):</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">8</span> <code>c = Child()</code></td><td><code>c = object of Child</code></td><td><samp></samp></td></tr><tr><td><span class="ln">9</span> <code>c.show()</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;This method is in the Parent class&quot;)</code></td><td></td><td><samp>This method is in the Parent class</samp></td></tr></table></div><h3>Final output</h3><pre class="output">This method is in the Parent class
+</pre>
+<nav class="pager"><a href="../../../../g12/ch03/p18/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g12/ch03/p03/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

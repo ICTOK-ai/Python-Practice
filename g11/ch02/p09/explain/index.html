@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparison operators: explanation | Python Practice</title>
+<meta name="description" content="ICS Computer Science · Grade 11 &amp; 12 · Python practicals">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Comparison operators</a> › Explanation</nav>
+<p class="label">Extra practice · Grade 11 · Explanation</p>
+<h1>Comparison operators: explained</h1>
+
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code># Compare two numbers with all comparison operators</code></div><div class="le">A comment: a note for people. Python does not run it.</div></li><li><div class="lc"><span class="ln">2</span><code>a = int(input(&quot;Enter first number: &quot;))</code></div><div class="le">Shows the message &quot;Enter first number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in a.</div></li><li><div class="lc"><span class="ln">3</span><code>b = int(input(&quot;Enter second number: &quot;))</code></div><div class="le">Shows the message &quot;Enter second number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in b.</div></li><li><div class="lc"><span class="ln">5</span><code>print(a, &quot;&gt;&quot;, b, &quot;is&quot;, a &gt; b)</code></div><div class="le">Shows the value of a, then the text &quot;&gt;&quot;, then the value of b, then the text &quot;is&quot;, then the value of a &gt; b on the screen.</div></li><li><div class="lc"><span class="ln">6</span><code>print(a, &quot;&lt;&quot;, b, &quot;is&quot;, a &lt; b)</code></div><div class="le">Shows the value of a, then the text &quot;&lt;&quot;, then the value of b, then the text &quot;is&quot;, then the value of a &lt; b on the screen.</div></li><li><div class="lc"><span class="ln">7</span><code>print(a, &quot;==&quot;, b, &quot;is&quot;, a == b)</code></div><div class="le">Shows the value of a, then the text &quot;==&quot;, then the value of b, then the text &quot;is&quot;, then the value of a == b on the screen.</div></li><li><div class="lc"><span class="ln">8</span><code>print(a, &quot;!=&quot;, b, &quot;is&quot;, a != b)</code></div><div class="le">Shows the value of a, then the text &quot;!=&quot;, then the value of b, then the text &quot;is&quot;, then the value of a != b on the screen.</div></li><li><div class="lc"><span class="ln">9</span><code>print(a, &quot;&gt;=&quot;, b, &quot;is&quot;, a &gt;= b)</code></div><div class="le">Shows the value of a, then the text &quot;&gt;=&quot;, then the value of b, then the text &quot;is&quot;, then the value of a &gt;= b on the screen.</div></li><li><div class="lc"><span class="ln">10</span><code>print(a, &quot;&lt;=&quot;, b, &quot;is&quot;, a &lt;= b)</code></div><div class="le">Shows the value of a, then the text &quot;&lt;=&quot;, then the value of b, then the text &quot;is&quot;, then the value of a &lt;= b on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">2</span> <code>a = int(input(&quot;Enter first number: &quot;))</code></td><td><code>a = 7</code></td><td><samp>Enter first number: 7</samp></td></tr><tr><td><span class="ln">3</span> <code>b = int(input(&quot;Enter second number: &quot;))</code></td><td><code>b = 7</code></td><td><samp>Enter second number: 7</samp></td></tr><tr><td><span class="ln">5</span> <code>print(a, &quot;&gt;&quot;, b, &quot;is&quot;, a &gt; b)</code></td><td></td><td><samp>7 &gt; 7 is False</samp></td></tr><tr><td><span class="ln">6</span> <code>print(a, &quot;&lt;&quot;, b, &quot;is&quot;, a &lt; b)</code></td><td></td><td><samp>7 &lt; 7 is False</samp></td></tr><tr><td><span class="ln">7</span> <code>print(a, &quot;==&quot;, b, &quot;is&quot;, a == b)</code></td><td></td><td><samp>7 == 7 is True</samp></td></tr><tr><td><span class="ln">8</span> <code>print(a, &quot;!=&quot;, b, &quot;is&quot;, a != b)</code></td><td></td><td><samp>7 != 7 is False</samp></td></tr><tr><td><span class="ln">9</span> <code>print(a, &quot;&gt;=&quot;, b, &quot;is&quot;, a &gt;= b)</code></td><td></td><td><samp>7 &gt;= 7 is True</samp></td></tr><tr><td><span class="ln">10</span> <code>print(a, &quot;&lt;=&quot;, b, &quot;is&quot;, a &lt;= b)</code></td><td></td><td><samp>7 &lt;= 7 is True</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Enter first number: 7
+Enter second number: 7
+7 &gt; 7 is False
+7 &lt; 7 is False
+7 == 7 is True
+7 != 7 is False
+7 &gt;= 7 is True
+7 &lt;= 7 is True
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p56/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p10/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

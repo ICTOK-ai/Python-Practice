@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List of marks: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that makes a list of 5 marks. Show the first mark, add a mark, remove a mark, and show the number of marks and the total.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">List of marks</a> › Explanation</nav>
+<p class="label">Experiment 25 · Grade 11 · Explanation</p>
+<h1>List of marks: explained</h1>
+<p class="statement">Write a Python program that makes a list of 5 marks. Show the first mark, add a mark, remove a mark, and show the number of marks and the total.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>marks = [56, 72, 81, 45, 90]</code></div><div class="le">Stores a list of 5 items in the variable marks.</div></li><li><div class="lc"><span class="ln">2</span><code>print(&quot;Marks:&quot;, marks)</code></div><div class="le">Shows the text &quot;Marks:&quot;, then the value of marks on the screen.</div></li><li><div class="lc"><span class="ln">3</span><code>print(&quot;First mark:&quot;, marks[0])</code></div><div class="le">Shows the text &quot;First mark:&quot;, then the value of marks[0] on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>marks.append(66)</code></div><div class="le">Adds 66 to the end of the list marks.</div></li><li><div class="lc"><span class="ln">5</span><code>print(&quot;After append:&quot;, marks)</code></div><div class="le">Shows the text &quot;After append:&quot;, then the value of marks on the screen.</div></li><li><div class="lc"><span class="ln">6</span><code>marks.remove(45)</code></div><div class="le">Deletes 45 from the list marks.</div></li><li><div class="lc"><span class="ln">7</span><code>print(&quot;After remove:&quot;, marks)</code></div><div class="le">Shows the text &quot;After remove:&quot;, then the value of marks on the screen.</div></li><li><div class="lc"><span class="ln">8</span><code>print(&quot;Number of marks:&quot;, len(marks))</code></div><div class="le">Shows the text &quot;Number of marks:&quot;, then the value of len(marks) on the screen.</div></li><li><div class="lc"><span class="ln">9</span><code>print(&quot;Total marks:&quot;, sum(marks))</code></div><div class="le">Shows the text &quot;Total marks:&quot;, then the value of sum(marks) on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>append()</code></dt><dd>append(x) adds x to the end of a list.</dd><dt><code>len()</code></dt><dd>len() tells how many items are in a list, tuple or string.</dd><dt><code>remove()</code></dt><dd>remove(x) deletes the first item equal to x from the list.</dd><dt><code>sum()</code></dt><dd>sum() adds all the numbers in a list.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>marks = [56, 72, 81, 45, 90]</code></td><td><code>marks = [56, 72, 81, 45, 90]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>print(&quot;Marks:&quot;, marks)</code></td><td></td><td><samp>Marks: [56, 72, 81, 45, 90]</samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;First mark:&quot;, marks[0])</code></td><td></td><td><samp>First mark: 56</samp></td></tr><tr><td><span class="ln">4</span> <code>marks.append(66)</code></td><td><code>marks = [56, 72, 81, 45, 90, 66]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">5</span> <code>print(&quot;After append:&quot;, marks)</code></td><td></td><td><samp>After append: [56, 72, 81, 45, 90, 66]</samp></td></tr><tr><td><span class="ln">6</span> <code>marks.remove(45)</code></td><td><code>marks = [56, 72, 81, 90, 66]</code></td><td><samp></samp></td></tr><tr><td><span class="ln">7</span> <code>print(&quot;After remove:&quot;, marks)</code></td><td></td><td><samp>After remove: [56, 72, 81, 90, 66]</samp></td></tr><tr><td><span class="ln">8</span> <code>print(&quot;Number of marks:&quot;, len(marks))</code></td><td></td><td><samp>Number of marks: 5</samp></td></tr><tr><td><span class="ln">9</span> <code>print(&quot;Total marks:&quot;, sum(marks))</code></td><td></td><td><samp>Total marks: 365</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Marks: [56, 72, 81, 45, 90]
+First mark: 56
+After append: [56, 72, 81, 45, 90, 66]
+After remove: [56, 72, 81, 90, 66]
+Number of marks: 5
+Total marks: 365
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p53/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p54/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

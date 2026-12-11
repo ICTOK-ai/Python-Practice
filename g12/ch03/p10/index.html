@@ -9,23 +9,24 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch03/">Grade 12, Ch 3: Object-Oriented Programming using Python</a></nav>
-<p class="label">Experiment 52 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Additional Question 8 · Grade 12</p>
 <h1>Student result using a class</h1>
-<p class="tags"><span class="tag">Additional Practice</span></p>
 <p class="statement">Write a Python program with a Student class that finds the total, percentage and grade of a student.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Other subjects: change the marks list and the total (100 for each subject).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What does sum(self.marks) give?</b><br>The total of all marks in the list.</li><li><b>Why does grade() call self.percentage()?</b><br>A method can use another method of the same object through self.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch03/p18/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch03/p19/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch03/p10/", "boxes": [{"code": "class Student:\n    def __init__(self, name, marks):\n        self.name = name\n        self.marks = marks\n    def total(self):\n        return sum(self.marks)\n    def percentage(self):\n        return self.total() / 300 * 100\n    def grade(self):\n        if self.percentage() >= 80:\n            return \"A+\"\n        elif self.percentage() >= 60:\n            return \"A\"\n        else:\n            return \"B\"\n    def show(self):\n        print(\"Name:\", self.name)\n        print(\"Total:\", self.total())\n        print(\"Percentage:\", self.percentage())\n        print(\"Grade:\", self.grade())\n\nstudent1 = Student(\"Ayesha\", [85, 78, 92])\nstudent1.show()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li>Other subjects: change the marks list and the total (100 for each subject).</li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What does sum(self.marks) give?</b><br>The total of all marks in the list.</li><li><b>Why does grade() call self.percentage()?</b><br>A method can use another method of the same object through self.</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch05/p04/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch04/p20/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch03/p10/", "boxes": [{"code": "class Student:\n    def __init__(self, name, marks):\n        self.name = name\n        self.marks = marks\n    def total(self):\n        return sum(self.marks)\n    def percentage(self):\n        return self.total() / 300 * 100\n    def grade(self):\n        if self.percentage() >= 80:\n            return \"A+\"\n        elif self.percentage() >= 60:\n            return \"A\"\n        else:\n            return \"B\"\n    def show(self):\n        print(\"Name:\", self.name)\n        print(\"Total:\", self.total())\n        print(\"Percentage:\", self.percentage())\n        print(\"Grade:\", self.grade())\n\nstudent1 = Student(\"Ayesha\", [85, 78, 92])\nstudent1.show()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

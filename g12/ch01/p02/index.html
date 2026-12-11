@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Networking: check a network with ping and ipconfig (extra reading) | Python Practice</title>
+<meta name="description" content="Use the ping and ipconfig commands in Command Prompt to check a network connection.">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Additional Question 18 · Grade 12</p>
+<h1>Networking: check a network with ping and ipconfig (extra reading)</h1>
+<p class="statement">Use the ping and ipconfig commands in Command Prompt to check a network connection.</p>
+<div class="reading"><p class="note">Extra reading. This topic is not in the 2026-27 smart syllabus, so it will not come in the exam.</p>
+<h2>Open Command Prompt (Windows)</h2>
+<ul>
+<li>Press the Windows key, type cmd and press Enter. A black window opens.</li>
+</ul>
+<h2>1. ipconfig: see your computer&#x27;s network details</h2>
+<pre class="vcode">ipconfig</pre>
+<p>It shows your IPv4 Address (your computer&#x27;s address, such as 192.168.1.5), the Subnet Mask and the Default Gateway (the router&#x27;s address, such as 192.168.1.1).</p>
+<h2>2. ping: check whether another computer answers</h2>
+<pre class="vcode">ping 192.168.1.1</pre>
+<p>This sends 4 small test messages to the router. &quot;Reply from 192.168.1.1 ... time=2ms&quot; means the router answered and the connection is working. &quot;Request timed out&quot; means there was no answer.</p>
+<pre class="vcode">ping google.com</pre>
+<p>If google.com answers, your internet is working. The time (ms) shows how fast the answer came back.</p>
+<h2>What the results tell you</h2>
+<ul>
+<li>Router answers but google.com does not: the problem is in the internet connection from the company.</li>
+<li>Router does not answer: check the cable or Wi-Fi connection of your computer.</li>
+</ul>
+<h2>Viva questions</h2>
+<ul>
+<li>What does ping do? It checks whether another device answers on the network and how long the answer takes.</li>
+<li>What does ipconfig show? The IP address, subnet mask and default gateway of the computer.</li>
+<li>What is the default gateway? The router&#x27;s address; data for other networks goes through it.</li>
+</ul></div><nav class="pager"><a href="../../../g12/ch01/p01/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch01/p03/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

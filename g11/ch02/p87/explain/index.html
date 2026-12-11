@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Function with a parameter: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that makes a function greet(name) and calls it with different names. Also use a default value.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Function with a parameter</a> › Explanation</nav>
+<p class="label">Experiment 21 · Grade 11 · Explanation</p>
+<h1>Function with a parameter: explained</h1>
+<p class="statement">Write a Python program that makes a function greet(name) and calls it with different names. Also use a default value.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>def greet(name = &quot;Student&quot;):</code></div><div class="le">Defines a function named greet that receives name. The indented lines are its body; they run only when the function is called.</div></li><li><div class="lc"><span class="ln">2</span><code>    print(&quot;Hello&quot;, name)</code></div><div class="le">Shows the text &quot;Hello&quot;, then the value of name on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>greet(&quot;Ali&quot;)</code></div><div class="le">Calls (runs) the function greet(), sending &#x27;Ali&#x27; as name. The lines inside the function run now.</div></li><li><div class="lc"><span class="ln">5</span><code>greet(&quot;Sara&quot;)</code></div><div class="le">Calls (runs) the function greet(), sending &#x27;Sara&#x27; as name. The lines inside the function run now.</div></li><li><div class="lc"><span class="ln">6</span><code>greet()</code></div><div class="le">Calls (runs) the function greet(). The lines inside the function run now.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>def</code></dt><dd>def makes (defines) a function: a named block of code we can use again and again by calling its name.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>def greet(name = &quot;Student&quot;):</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>greet(&quot;Ali&quot;)</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>print(&quot;Hello&quot;, name)</code></td><td><code>name = &#x27;Ali&#x27;</code></td><td><samp>Hello Ali</samp></td></tr><tr><td><span class="ln">5</span> <code>greet(&quot;Sara&quot;)</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>print(&quot;Hello&quot;, name)</code></td><td><code>name = &#x27;Sara&#x27;</code></td><td><samp>Hello Sara</samp></td></tr><tr><td><span class="ln">6</span> <code>greet()</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>print(&quot;Hello&quot;, name)</code></td><td><code>name = &#x27;Student&#x27;</code></td><td><samp>Hello Student</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Hello Ali
+Hello Sara
+Hello Student
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p86/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p88/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

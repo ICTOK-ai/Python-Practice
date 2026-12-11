@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pass or Fail: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that takes marks from the user and displays Pass or Fail. (Pass marks are 33.)">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Pass or Fail</a> › Explanation</nav>
+<p class="label">Experiment 8 · Grade 11 · Explanation</p>
+<h1>Pass or Fail: explained</h1>
+<p class="statement">Write a Python program that takes marks from the user and displays Pass or Fail. (Pass marks are 33.)</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2 class="part-h">Using if-else</h2>
+<h2>1. The program line by line (Using if-else)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>marks = int(input(&quot;Please enter marks: &quot;))</code></div><div class="le">Shows the message &quot;Please enter marks: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in marks.</div></li><li><div class="lc"><span class="ln">2</span><code>if marks &gt;= 33:</code></div><div class="le">Checks whether marks is greater than or equal to 33. If this is True, the indented lines below run.</div></li><li><div class="lc"><span class="ln">3</span><code>    print(&quot;Pass&quot;)</code></div><div class="le">Shows the text &quot;Pass&quot; on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>else:</code></div><div class="le">else: runs the indented lines below when the condition(s) above were False.</div></li><li><div class="lc"><span class="ln">5</span><code>    print(&quot;Fail&quot;)</code></div><div class="le">Shows the text &quot;Fail&quot; on the screen.</div></li></ol>
+<h2>2. New words in this program (Using if-else)</h2><dl class="gloss"><dt><code>if</code></dt><dd>if runs the indented lines below it only when its condition is True.</dd><dt><code>else</code></dt><dd>else runs its lines when none of the conditions above were True.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>3. Flow diagram (Using if-else)</h2><p class="small">Follow the arrows from Start. A diamond asks a question: go down the True or False side.</p><div class="flow"><div class="fl-oval">Start</div><div class="fl-arrow">↓</div><div class="fl-io">Input marks</div><div class="fl-arrow">↓</div><div class="fl-dia"><span>marks &gt;= 33 ?</span></div><div class="fl-split"><div class="fl-col"><div class="fl-yes">True ↓</div><div class="fl-io">Print &#x27;Pass&#x27;</div></div><div class="fl-col"><div class="fl-no">False ↓</div><div class="fl-io">Print &#x27;Fail&#x27;</div></div></div><div class="fl-arrow">↓</div><div class="fl-oval">End</div></div>
+<h2>4. Dry run (Using if-else)</h2><p>A dry run follows the program step by step with the sample input <b>45</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>marks = int(input(&quot;Please enter marks: &quot;))</code></td><td><code>marks = 45</code></td><td><samp>Please enter marks: 45</samp></td></tr><tr><td><span class="ln">2</span> <code>if marks &gt;= 33:</code></td><td><b>marks &gt;= 33  →  True</b></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;Pass&quot;)</code></td><td></td><td><samp>Pass</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter marks: 45
+Pass
+</pre>
+<h2 class="part-h">Using short-hand if-else</h2>
+<h2>1. The program line by line (Using short-hand if-else)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>marks = int(input(&quot;Please enter marks: &quot;))</code></div><div class="le">Shows the message &quot;Please enter marks: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in marks.</div></li><li><div class="lc"><span class="ln">2</span><code>result = &quot;Pass&quot; if marks &gt;= 33 else &quot;Fail&quot;</code></div><div class="le">Short-hand if-else: if marks is greater than or equal to 33, result gets &#x27;Pass&#x27;, otherwise result gets &#x27;Fail&#x27;.</div></li><li><div class="lc"><span class="ln">3</span><code>print(result)</code></div><div class="le">Shows the value of result on the screen.</div></li></ol>
+<h2>2. New words in this program (Using short-hand if-else)</h2><dl class="gloss"><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>4. Dry run (Using short-hand if-else)</h2><p>A dry run follows the program step by step with the sample input <b>45</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>marks = int(input(&quot;Please enter marks: &quot;))</code></td><td><code>marks = 45</code></td><td><samp>Please enter marks: 45</samp></td></tr><tr><td><span class="ln">2</span> <code>result = &quot;Pass&quot; if marks &gt;= 33 else &quot;Fail&quot;</code></td><td><code>result = &#x27;Pass&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(result)</code></td><td></td><td><samp>Pass</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter marks: 45
+Pass
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p47/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p81/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

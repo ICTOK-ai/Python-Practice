@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMI (Body Mass Index): explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that takes weight and height from the user and calculates the BMI.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">BMI (Body Mass Index)</a> › Explanation</nav>
+<p class="label">Experiment 7 · Grade 11 · Explanation</p>
+<h1>BMI (Body Mass Index): explained</h1>
+<p class="statement">Write a Python program that takes weight and height from the user and calculates the BMI.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>weight = float(input(&quot;Please enter your weight in kg: &quot;))</code></div><div class="le">Shows the message &quot;Please enter your weight in kg: &quot; and waits for the user to type a value. float() changes it into a decimal number. The number is stored in weight.</div></li><li><div class="lc"><span class="ln">2</span><code>height = float(input(&quot;Please enter your height in metres: &quot;))</code></div><div class="le">Shows the message &quot;Please enter your height in metres: &quot; and waits for the user to type a value. float() changes it into a decimal number. The number is stored in height.</div></li><li><div class="lc"><span class="ln">3</span><code>bmi = weight / (height * height)</code></div><div class="le">Works out weight / (height * height) and stores the answer in bmi.</div></li><li><div class="lc"><span class="ln">4</span><code>print(&quot;Your BMI is&quot;, bmi)</code></div><div class="le">Shows the text &quot;Your BMI is&quot;, then the value of bmi on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>float()</code></dt><dd>float() changes a value into a decimal number, for example &quot;1.7&quot; becomes 1.7.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step with the sample input <b>60, 1.7</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>weight = float(input(&quot;Please enter your weight in kg: &quot;))</code></td><td><code>weight = 60.0</code></td><td><samp>Please enter your weight in kg: 60</samp></td></tr><tr><td><span class="ln">2</span> <code>height = float(input(&quot;Please enter your height in metres: &quot;))</code></td><td><code>height = 1.7</code></td><td><samp>Please enter your height in metres: 1.7</samp></td></tr><tr><td><span class="ln">3</span> <code>bmi = weight / (height * height)</code></td><td><code>bmi = 20.761245674740486</code></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>print(&quot;Your BMI is&quot;, bmi)</code></td><td></td><td><samp>Your BMI is 20.761245674740486</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter your weight in kg: 60
+Please enter your height in metres: 1.7
+Your BMI is 20.761245674740486
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p20/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p80/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

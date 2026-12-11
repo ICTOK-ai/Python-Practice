@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Function that returns a value: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that makes a function square(n) which returns the square of a number entered by the user.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Function that returns a value</a> › Explanation</nav>
+<p class="label">Experiment 22 · Grade 11 · Explanation</p>
+<h1>Function that returns a value: explained</h1>
+<p class="statement">Write a Python program that makes a function square(n) which returns the square of a number entered by the user.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2>1. The program line by line</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>def square(n):</code></div><div class="le">Defines a function named square that receives n. The indented lines are its body; they run only when the function is called.</div></li><li><div class="lc"><span class="ln">2</span><code>    return n * n</code></div><div class="le">Sends the value of n * n back to the line that called the function.</div></li><li><div class="lc"><span class="ln">4</span><code>num = int(input(&quot;Please enter a number: &quot;))</code></div><div class="le">Shows the message &quot;Please enter a number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in num.</div></li><li><div class="lc"><span class="ln">5</span><code>result = square(num)</code></div><div class="le">Calls (runs) the function square(), sending num as n. The value it returns is stored in result.</div></li><li><div class="lc"><span class="ln">6</span><code>print(&quot;Square of&quot;, num, &quot;is&quot;, result)</code></div><div class="le">Shows the text &quot;Square of&quot;, then the value of num, then the text &quot;is&quot;, then the value of result on the screen.</div></li></ol>
+<h2>2. New words in this program</h2><dl class="gloss"><dt><code>def</code></dt><dd>def makes (defines) a function: a named block of code we can use again and again by calling its name.</dd><dt><code>return</code></dt><dd>return sends a value back from a function to the line that called it.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>4. Dry run</h2><p>A dry run follows the program step by step with the sample input <b>6</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>def square(n):</code></td><td></td><td><samp></samp></td></tr><tr><td><span class="ln">4</span> <code>num = int(input(&quot;Please enter a number: &quot;))</code></td><td><code>num = 6</code></td><td><samp>Please enter a number: 6</samp></td></tr><tr><td><span class="ln">5</span> <code>result = square(num)</code></td><td><code>result = 36</code></td><td><samp></samp></td></tr><tr><td><span class="ln">2</span> <code>return n * n</code></td><td><code>n = 6</code></td><td><samp></samp></td></tr><tr><td><span class="ln">6</span> <code>print(&quot;Square of&quot;, num, &quot;is&quot;, result)</code></td><td></td><td><samp>Square of 6 is 36</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter a number: 6
+Square of 6 is 36
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p87/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p26/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>

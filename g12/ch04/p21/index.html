@@ -9,14 +9,15 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g12/ch04/">Grade 12, Ch 4: GUI and Databases</a></nav>
-<p class="label">Experiment 64 · Grade 12</p>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 12</nav>
+<p class="label">Additional Question 10 · Grade 12</p>
 <h1>Table with constraints</h1>
-<p class="tags"><span class="tag">Additional Practice</span></p>
 <p class="statement">Write a Python program to create a table with constraints (PRIMARY KEY, NOT NULL, UNIQUE and CHECK).</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
@@ -24,8 +25,8 @@
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
 <details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is a constraint?</b><br>A rule on a column that stops wrong data from being stored.</li><li><b>What does UNIQUE do?</b><br>It does not allow the same value two times in that column.</li></ol></details>
-<nav class="pager"><a href="../../../g12/ch04/p20/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g12/ch04/p22/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g12/ch04/p21/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS teachers\")\ncursor.execute(\"\"\"CREATE TABLE teachers\n    (id INTEGER PRIMARY KEY,\n     name TEXT NOT NULL,\n     email TEXT UNIQUE,\n     age INTEGER CHECK (age >= 20))\"\"\")\ncursor.execute(\"\"\"INSERT INTO teachers VALUES\n    (1, 'Sana', 'sana@school.pk', 30)\"\"\")\ncursor.execute(\"\"\"INSERT INTO teachers VALUES\n    (2, 'Kamran', 'kamran@school.pk', 41)\"\"\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM teachers\")\nprint(cursor.fetchall())\nconnection.close()\n", "file": ""}], "inputs": [], "module": ""};</script>
+<nav class="pager"><a href="../../../g12/ch04/p20/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g12/ch04/p22/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g12/ch04/p21/", "boxes": [{"code": "import sqlite3\nconnection = sqlite3.connect(\"college.db\")\ncursor = connection.cursor()\ncursor.execute(\"DROP TABLE IF EXISTS teachers\")\ncursor.execute(\"\"\"CREATE TABLE teachers\n    (id INTEGER PRIMARY KEY,\n     name TEXT NOT NULL,\n     email TEXT UNIQUE,\n     age INTEGER CHECK (age >= 20))\"\"\")\ncursor.execute(\"\"\"INSERT INTO teachers VALUES\n    (1, 'Sana', 'sana@school.pk', 30)\"\"\")\ncursor.execute(\"\"\"INSERT INTO teachers VALUES\n    (2, 'Kamran', 'kamran@school.pk', 41)\"\"\")\nconnection.commit()\ncursor.execute(\"SELECT * FROM teachers\")\nprint(cursor.fetchall())\nconnection.close()\n", "file": ""}], "inputs": []};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

@@ -9,23 +9,29 @@
 <link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a></header>
+<header class="top"><a href="../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../important/">Important programs</a></header>
 <main>
-<nav class="crumbs"><a href="../../../index.html">Home</a> › <a href="../../../g11/ch02/">Grade 11, Ch 2: Python Programming</a></nav>
+<nav class="crumbs"><a href="../../../index.html">Home</a> › Grade 11</nav>
 <p class="label">Experiment 7 · Grade 11</p>
 <h1>BMI (Body Mass Index)</h1>
-<p class="tags"><span class="tag book">See Grade 11 textbook, p. 25</span></p>
 <p class="statement">Write a Python program that takes weight and height from the user and calculates the BMI.</p>
 
+<p class="explain-link"><a href="explain/">📖 Explanation: every line explained, dry run and flow diagram</a></p>
 <p class="hint">This program asks for input. A small box will pop up: type your answer and press OK. Sample input: <b>60, 1.7</b>.</p>
 <section class="box" data-box="0">
 <div class="editor-wrap"><div class="gutter" aria-hidden="true"></div>
 <textarea class="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code"></textarea></div>
 <div class="buttons"><button class="run" data-act="run" disabled>&#9654; Run</button><button data-act="reset">Reset</button><button data-act="copy">Copy</button><span class="status"></span></div>
 <p class="saved"></p><h3 class="out-h">Output</h3><pre class="output" aria-live="polite"></pre></section>
-<div class="try"><b>Examiner may change it (variants):</b><ul><li>Show the BMI category: after the BMI, add if bmi &lt; 18.5: print(&quot;Underweight&quot;), elif bmi &lt; 25: print(&quot;Normal&quot;), else: print(&quot;Overweight&quot;).</li></ul><span class="small">Try these changes in the code above and run it again.</span></div><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the formula of BMI?</b><br>BMI = weight / (height x height), with weight in kg and height in metres.</li><li><b>Why do we use float() here?</b><br>Weight and height can have decimals, such as 1.7.</li><li><b>How can we show the BMI with only 2 decimal places?</b><br>Use round(): print(&quot;Your BMI is&quot;, round(bmi, 2)).</li></ol></details>
-<nav class="pager"><a href="../../../g11/ch02/p20/">&larr; Previous</a><a href="../../../index.html">All experiments</a><a href="../../../g11/ch02/p80/">Next &rarr;</a></nav>
-<script>const PAGE = {"key": "g11/ch02/p47/", "boxes": [{"code": "weight = float(input(\"Please enter your weight in kg: \"))\nheight = float(input(\"Please enter your height in metres: \"))\nbmi = weight / (height * height)\nprint(\"Your BMI is\", bmi)\n", "file": ""}], "inputs": ["60", "1.7"], "module": ""};</script>
+<section class="variants"><h2>Other Variants of this Program</h2><ol><li><b>Show the BMI category</b><br>Add these lines after the BMI is printed.<pre class="vcode">if bmi &lt; 18.5:
+    print(&quot;Underweight&quot;)
+elif bmi &lt; 25:
+    print(&quot;Normal&quot;)
+else:
+    print(&quot;Overweight&quot;)</pre></li></ol><p class="small">Change the code above in the same way and press Run to try a variant.</p></section><details class="viva"><summary>Viva voce questions</summary><ol><li><b>What is the formula of BMI?</b><br>BMI = weight / (height x height), with weight in kg and height in metres.</li><li><b>Why do we use float() here?</b><br>Weight and height can have decimals, such as 1.7.</li><li><b>How can we show the BMI with only 2 decimal places?</b><br>Use round(): print(&quot;Your BMI is&quot;, round(bmi, 2)).</li></ol></details>
+<nav class="pager"><a href="../../../g11/ch02/p20/">&larr; Previous</a><a href="../../../index.html">All programs</a><a href="../../../g11/ch02/p80/">Next &rarr;</a></nav>
+<script>const PAGE = {"key": "g11/ch02/p47/", "boxes": [{"code": "weight = float(input(\"Please enter your weight in kg: \"))\nheight = float(input(\"Please enter your height in metres: \"))\nbmi = weight / (height * height)\nprint(\"Your BMI is\", bmi)\n", "file": ""}], "inputs": ["60", "1.7"]};</script>
 <script src="../../../assets/runner.js"></script>
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Even or odd: explanation | Python Practice</title>
+<meta name="description" content="Write a Python program that takes a number from the user and checks whether it is even or odd.">
+<link rel="stylesheet" href="../../../../assets/style.css">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top"><a href="../../../../index.html" class="brand"><span class="logo">&gt;_</span> Python Practice</a>
+<a class="toplink" href="../../../../important/">Important programs</a></header>
+<main>
+<nav class="crumbs"><a href="../../../../index.html">Home</a> › <a href="../">Even or odd</a> › Explanation</nav>
+<p class="label">Experiment 5 · Grade 11 · Explanation</p>
+<h1>Even or odd: explained</h1>
+<p class="statement">Write a Python program that takes a number from the user and checks whether it is even or odd.</p>
+<p><a class="back-btn" href="../">&larr; Back to the program (Run it there)</a></p>
+<h2 class="part-h">Using if-else</h2>
+<h2>1. The program line by line (Using if-else)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>n = int(input(&quot;Please enter a number: &quot;))</code></div><div class="le">Shows the message &quot;Please enter a number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in n.</div></li><li><div class="lc"><span class="ln">2</span><code>if n % 2 == 0:</code></div><div class="le">Checks whether n divides exactly by 2 (the remainder of n ÷ 2 is 0). If this is True, the indented lines below run.</div></li><li><div class="lc"><span class="ln">3</span><code>    print(&quot;Number is even&quot;)</code></div><div class="le">Shows the text &quot;Number is even&quot; on the screen.</div></li><li><div class="lc"><span class="ln">4</span><code>else:</code></div><div class="le">else: runs the indented lines below when the condition(s) above were False.</div></li><li><div class="lc"><span class="ln">5</span><code>    print(&quot;Number is odd&quot;)</code></div><div class="le">Shows the text &quot;Number is odd&quot; on the screen.</div></li></ol>
+<h2>2. New words in this program (Using if-else)</h2><dl class="gloss"><dt><code>if</code></dt><dd>if runs the indented lines below it only when its condition is True.</dd><dt><code>%</code></dt><dd>% gives the remainder after dividing. 7 % 2 is 1, 8 % 2 is 0.</dd><dt><code>else</code></dt><dd>else runs its lines when none of the conditions above were True.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>3. Flow diagram (Using if-else)</h2><p class="small">Follow the arrows from Start. A diamond asks a question: go down the True or False side.</p><div class="flow"><div class="fl-oval">Start</div><div class="fl-arrow">↓</div><div class="fl-io">Input n</div><div class="fl-arrow">↓</div><div class="fl-dia"><span>n % 2 == 0 ?</span></div><div class="fl-split"><div class="fl-col"><div class="fl-yes">True ↓</div><div class="fl-io">Print &#x27;Number is even&#x27;</div></div><div class="fl-col"><div class="fl-no">False ↓</div><div class="fl-io">Print &#x27;Number is odd&#x27;</div></div></div><div class="fl-arrow">↓</div><div class="fl-oval">End</div></div>
+<h2>4. Dry run (Using if-else)</h2><p>A dry run follows the program step by step with the sample input <b>8</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>n = int(input(&quot;Please enter a number: &quot;))</code></td><td><code>n = 8</code></td><td><samp>Please enter a number: 8</samp></td></tr><tr><td><span class="ln">2</span> <code>if n % 2 == 0:</code></td><td><b>n % 2 == 0  →  True</b></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;Number is even&quot;)</code></td><td></td><td><samp>Number is even</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter a number: 8
+Number is even
+</pre>
+<h2 class="part-h">Using short-hand if-else</h2>
+<h2>1. The program line by line (Using short-hand if-else)</h2><ol class="lines"><li><div class="lc"><span class="ln">1</span><code>n = int(input(&quot;Please enter a number: &quot;))</code></div><div class="le">Shows the message &quot;Please enter a number: &quot; and waits for the user to type a value. int() changes it into a whole number. The number is stored in n.</div></li><li><div class="lc"><span class="ln">2</span><code>result = &quot;even&quot; if n % 2 == 0 else &quot;odd&quot;</code></div><div class="le">Short-hand if-else: if n divides exactly by 2 (the remainder of n ÷ 2 is 0), result gets &#x27;even&#x27;, otherwise result gets &#x27;odd&#x27;.</div></li><li><div class="lc"><span class="ln">3</span><code>print(&quot;Number is&quot;, result)</code></div><div class="le">Shows the text &quot;Number is&quot;, then the value of result on the screen.</div></li></ol>
+<h2>2. New words in this program (Using short-hand if-else)</h2><dl class="gloss"><dt><code>%</code></dt><dd>% gives the remainder after dividing. 7 % 2 is 1, 8 % 2 is 0.</dd><dt><code>print()</code></dt><dd>print() shows text or values on the screen. Items separated by commas are shown with a space between them.</dd><dt><code>input()</code></dt><dd>input() shows a message, waits for the user to type something and press Enter, and gives back what was typed. The value is always text.</dd><dt><code>int()</code></dt><dd>int() changes a value into a whole number, for example the text &quot;17&quot; becomes the number 17.</dd></dl>
+<h2>4. Dry run (Using short-hand if-else)</h2><p>A dry run follows the program step by step with the sample input <b>8</b>, like the computer does. "Check" shows the answer of a condition. "Variables" shows what changed.</p><div class="tablewrap"><table class="dry"><tr><th>Line and code</th><th>Check / variables</th><th>Output</th></tr><tr><td><span class="ln">1</span> <code>n = int(input(&quot;Please enter a number: &quot;))</code></td><td><code>n = 8</code></td><td><samp>Please enter a number: 8</samp></td></tr><tr><td><span class="ln">2</span> <code>result = &quot;even&quot; if n % 2 == 0 else &quot;odd&quot;</code></td><td><code>result = &#x27;even&#x27;</code></td><td><samp></samp></td></tr><tr><td><span class="ln">3</span> <code>print(&quot;Number is&quot;, result)</code></td><td></td><td><samp>Number is even</samp></td></tr></table></div><h3>Final output</h3><pre class="output">Please enter a number: 8
+Number is even
+</pre>
+<nav class="pager"><a href="../../../../g11/ch02/p61/explain/">&larr; Previous</a><a href="../../../../index.html">All programs</a><a href="../../../../g11/ch02/p20/explain/">Next &rarr;</a></nav>
+</main>
+<footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
+</body>
+</html>
