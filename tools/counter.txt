@@ -1,1 +1,2 @@
 # GoatCounter site code (the part before .goatcounter.com). Leave empty to switch counting off.
+ictok-ai
