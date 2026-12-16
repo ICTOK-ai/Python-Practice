@@ -35,6 +35,29 @@ SITE_TAGLINE = "ICS Computer Science · Grade 11 & 12 · Python practicals"
 GRADES = {"g11": "Grade 11", "g12": "Grade 12"}
 
 
+def counter_code():
+    """GoatCounter site code from tools/counter.txt (empty = no visitor counting)."""
+    try:
+        with open(T("counter.txt")) as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#"):
+                    return line
+    except OSError:
+        pass
+    return ""
+
+
+def counter_script():
+    code = counter_code()
+    if not code:
+        return ""
+    # Counts unique visitors per page with GoatCounter (no cookies, no IP addresses stored).
+    # The path is sent without the /Python-Practice prefix, so the counts continue after a move to an own domain.
+    return ('<script>window.goatcounter = {path: function (p) { return location.pathname.replace(/^\\/Python-Practice(?=\\/)/, "") || "/"; }};</script>\n'
+            f'<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n')
+
+
 # ---------------------------------------------------------------- parsing
 def parse_blocks(path):
     """@@ <grade> <ch> <p> blocks (notebook format). Other @@ blocks are skipped."""
@@ -194,7 +217,7 @@ def page(title, body, depth, description=""):
 {body}
 </main>
 <footer>Free practice site for students. Programs run in your own browser; your changes stay on your device.</footer>
-</body>
+{counter_script()}</body>
 </html>
 """
 
